@@ -410,6 +410,35 @@
       return remoteRatings.some((r) => r.video_id === v.id && r.starred);
     }
 
+    const JSON_EXAMPLE = `[\n` +
+      `  {\n` +
+      `    "id": "oe9PCgONfd0",\n` +
+      `    "title": "These Kati Rolls are One of India's Best Street Foods | Street Eats | Bon Appétit",\n` +
+      `    "channel": "Bon Appétit",\n` +
+      `    "duration": "09:32",\n` +
+      `    "scope": "city",\n` +
+      `    "placeId": "delhi",\n` +
+      `    "stateId": "delhi",\n` +
+      `    "locationLabel": "New Zaika Kathi Roll, Delhi",\n` +
+      `    "lat": 28.6139,\n` +
+      `    "lon": 77.2090,\n` +
+      `    "tags": ["food", "neighborhood", "culture"]\n` +
+      `  },\n` +
+      `  {\n` +
+      `    "id": "l6IgZaqzuPg",\n` +
+      `    "title": "How 700 Kg Of Legendary Gulab Halwa Is Handmade Every Day In India | Big Batches | Food Insider",\n` +
+      `    "channel": "Insider Food",\n` +
+      `    "duration": "08:21",\n` +
+      `    "scope": "location",\n` +
+      `    "placeId": "pali",\n` +
+      `    "stateId": "rajasthan",\n` +
+      `    "locationLabel": "Pali, Rajasthan",\n` +
+      `    "lat": 25.7711,\n` +
+      `    "lon": 73.3234,\n` +
+      `    "tags": ["food", "craft", "culture"]\n` +
+      `  }\n` +
+      `]`;
+
     function buildStatePrompt(stateId) {
       const stName = stateId === 'india' ? 'General Indian history, geography, & culture' : (stateById.get(stateId)?.name || stateId);
       const existingTitles = videos
@@ -421,7 +450,7 @@
         `Prioritize: NHK World, DW Documentary, ARTE, France 24, BBC Reel, Sahapedia, Eater, Bon Appétit, National Geographic, Atlas Obscura, Smithsonian, PBS, CNA Insider.\n` +
         `Exclude: reaction vlogs, "24 hours in", clickbait street-food vlogs, silent 4K walking tours.\n\n` +
         (existingTitles ? `Skip these already in my catalog:\n${existingTitles}\n\n` : '') +
-        `Return ONLY a valid JSON array with fields: id, title, channel, duration, scope ("state"|"city"|"location"), placeId ("${stateId}"), stateId ("${stateId}"), locationLabel, lat, lon, tags.`;
+        `Return ONLY a valid JSON array matching this exact output style:\n\n${JSON_EXAMPLE}`;
     }
 
     function buildStarredPrompt() {
@@ -431,7 +460,8 @@
       return `Based on my favorite India documentaries below, find 12 similar high-quality YouTube documentaries, series episodes, or cultural films about India from these same channels or production styles:\n\n` +
         `Favorite channels: ${channels.join(', ') || 'NHK World, DW Documentary, BBC Reel, ARTE, Sahapedia'}\n` +
         (sampleTitles ? `Favorite titles:\n${sampleTitles}\n\n` : '\n') +
-        `Exclude reaction vlogs, clickbait street-food vlogs, and silent walking tours. Return ONLY a valid JSON array matching the India Explorer schema (id, title, channel, duration, scope, placeId, stateId, locationLabel, lat, lon, tags).`;
+        `Exclude reaction vlogs, clickbait street-food vlogs, and silent walking tours.\n` +
+        `Return ONLY a valid JSON array matching this exact output style:\n\n${JSON_EXAMPLE}`;
     }
 
     function openPlayer(v) {
