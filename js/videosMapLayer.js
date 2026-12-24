@@ -153,12 +153,20 @@ export async function initVideosMapLayer(app) {
 
   function render() {
     pinsGroup.selectAll('*').remove();
-    if (!videosVisible || app.getState().mode === '1911') return;
+    const visibleVids = videosVisible
+      ? mappedVideos.filter((v) => {
+          if (filterAllowedIds) return filterAllowedIds.has(v.id);
+          return app.storage ? !app.storage.isHidden(v.id) : true;
+        })
+      : [];
 
-    const visibleVids = mappedVideos.filter((v) => {
-      if (filterAllowedIds) return filterAllowedIds.has(v.id);
-      return app.storage ? !app.storage.isHidden(v.id) : true;
-    });
+    if (app.setActiveMediaPins) {
+      if (videosVisible) app.setActiveMediaPins('youtube', visibleVids);
+      else if (app.getActiveMediaPins?.().type === 'youtube') app.setActiveMediaPins(null, []);
+    }
+
+    // When a Landmarks layer is active, landmarksLayer renders unified merged clusters
+    if (!videosVisible || app.getState().mode === '1911' || app.isLandmarksLayerOn?.()) return;
     if (!visibleVids.length) return;
 
     const k = ctx.getTransform().k || 1;
@@ -294,6 +302,7 @@ export async function initVideosMapLayer(app) {
     renderPulse();
   });
   app.on('storage:changed', render);
+  app.on('landmarksLayer:toggled', render);
   app.on('videos:filterChanged', ({ visibleIds, isFiltered }) => {
     filterAllowedIds = isFiltered ? new Set(visibleIds) : null;
     if (videosVisible) render();

@@ -130,6 +130,27 @@ function createApp() {
     emit('quiz:stateChanged', { active: state.quizActive });
   }
 
+  let activeMediaPins = { type: null, items: [] };
+  let landmarksLayerOn = false;
+
+  function setActiveMediaPins(type, items) {
+    activeMediaPins = { type, items: Array.isArray(items) ? items : [] };
+    emit('mediaPins:changed', activeMediaPins);
+  }
+
+  function getActiveMediaPins() {
+    return activeMediaPins;
+  }
+
+  function setLandmarksLayerOn(on) {
+    landmarksLayerOn = Boolean(on);
+    emit('landmarksLayer:toggled', { on: landmarksLayerOn });
+  }
+
+  function isLandmarksLayerOn() {
+    return landmarksLayerOn;
+  }
+
   function registerMapContext(ctx) {
     mapContext = ctx;
   }
@@ -291,6 +312,10 @@ function createApp() {
     markInfoRendererRegistered,
     loadJSON,
     getCloudVideoCount: () => cloudVideoCount,
+    setActiveMediaPins,
+    getActiveMediaPins,
+    setLandmarksLayerOn,
+    isLandmarksLayerOn,
     el,
     renderFallbackInfo,
   };

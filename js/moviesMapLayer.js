@@ -96,11 +96,17 @@ export async function initMoviesMapLayer(app) {
 
   function render() {
     pinsGroup.selectAll('*').remove();
-    if (!moviesVisible || app.getState().mode === '1911') return;
+    const activeList = moviesVisible
+      ? (filterAllowedIds ? mappedMovies.filter((m) => filterAllowedIds.has(m.id)) : mappedMovies)
+      : [];
 
-    const activeList = filterAllowedIds
-      ? mappedMovies.filter((m) => filterAllowedIds.has(m.id))
-      : mappedMovies;
+    if (app.setActiveMediaPins) {
+      if (moviesVisible) app.setActiveMediaPins('movies', activeList);
+      else if (app.getActiveMediaPins?.().type === 'movies') app.setActiveMediaPins(null, []);
+    }
+
+    // When a Landmarks layer is active, landmarksLayer renders unified merged clusters
+    if (!moviesVisible || app.getState().mode === '1911' || app.isLandmarksLayerOn?.()) return;
     if (!activeList.length) return;
 
     const k = ctx.getTransform().k || 1;
@@ -240,6 +246,7 @@ export async function initMoviesMapLayer(app) {
     previewMovie = m || null;
     renderPulse();
   });
+  app.on('landmarksLayer:toggled', render);
   app.on('mode:changed', () => {
     hoveredKey = null;
     previewMovie = null;

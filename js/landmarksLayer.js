@@ -199,11 +199,21 @@ export async function initLandmarksLayer(app) {
 
   function renderUnifiedLandmarks() {
     clusterGroup.selectAll('*').remove();
-    if ((!unescoVisible && !stateLmVisible) || app.getState().mode === '1911') return;
+    const landmarksOn = unescoVisible || stateLmVisible;
+    if (app.setLandmarksLayerOn) app.setLandmarksLayerOn(landmarksOn);
+    if (!landmarksOn || app.getState().mode === '1911') return;
 
     const activeItems = [];
-    if (unescoVisible) activeItems.push(...unescoSites);
-    if (stateLmVisible) activeItems.push(...nonUnescoSites);
+    if (unescoVisible) activeItems.push(...unescoSites.map((s) => ({ ...s, _kind: 'landmark' })));
+    if (stateLmVisible) activeItems.push(...nonUnescoSites.map((s) => ({ ...s, _kind: 'landmark' })));
+
+    // Merge active Media pins (YouTube OR Movies) into the same cluster pass so nothing overlaps!
+    const media = app.getActiveMediaPins ? app.getActiveMediaPins() : { type: null, items: [] };
+    if (media && Array.isArray(media.items) && media.items.length > 0) {
+      for (const m of media.items) {
+        activeItems.push({ ...m, _kind: media.type });
+      }
+    }
     if (!activeItems.length) return;
 
     const k = ctx.getTransform().k || 1;
@@ -226,11 +236,20 @@ export async function initLandmarksLayer(app) {
       const hasCityAnchor = Boolean(d.city);
 
       if (count > 1 || hasCityAnchor) {
+        const lmsInCluster = d.items.filter((i) => i._kind === 'landmark');
+        const vidsInCluster = d.items.filter((i) => i._kind === 'youtube');
+        const movsInCluster = d.items.filter((i) => i._kind === 'movies');
+
+        // Priority color: City > UNESCO > State Landmark > YouTube > Movie
         const badgeFill = hasCityAnchor
           ? getCityColor(d.city)
-          : d.items.some((i) => i.unesco)
+          : lmsInCluster.some((i) => i.unesco)
             ? '#b45309'
-            : '#0f766e';
+            : lmsInCluster.length > 0
+              ? '#0f766e'
+              : vidsInCluster.length > 0
+                ? '#9f1239'
+                : '#5b21b6';
 
         g.append('circle')
           .attr('class', 'unesco-cluster-circle')
@@ -242,8 +261,8 @@ export async function initLandmarksLayer(app) {
           .style('font-size', `${(10 * labelScale).toFixed(2)}px`)
           .text(String(count));
 
-        const tipPrefix = hasCityAnchor ? `${d.city.name} (${count}): ` : `Landmarks (${count}): `;
-        const tipText = tipPrefix + d.items.map((i) => i.name).join(' · ');
+        const tipPrefix = hasCityAnchor ? `${d.city.name} (${count}): ` : `Cluster (${count}): `;
+        const tipText = tipPrefix + d.items.map((i) => i.name || i.title).join(' · ');
 
         g.on('pointerenter', () => {
           hoveredKey = key;
@@ -259,20 +278,55 @@ export async function initLandmarksLayer(app) {
           })
           .on('click', (event) => {
             event.stopPropagation();
-            const [lon, lat] = ctx.projection.invert([d.px, d.py]);
-            const nextScale = Math.min(12, Math.max(k * 2.1, 4.8));
             activeFocus = null;
             renderFocusedPin();
-            app.emit('landmark:clusterSelected', {
-              items: d.items,
-              cityId: d.city?.id || null,
-              lon,
-              lat,
-              nextScale,
-            });
+            if (vidsInCluster.length > 0 || movsInCluster.length > 0) {
+              app.emit('cluster:open', {
+                title: hasCityAnchor ? `${d.city.name} (${count})` : `${count} Clustered Items`,
+                landmarks: lmsInCluster,
+                videos: vidsInCluster,
+                movies: movsInCluster,
+                cityId: d.city?.id || null,
+              });
+            } else {
+              const [lon, lat] = ctx.projection.invert([d.px, d.py]);
+              const nextScale = Math.min(12, Math.max(k * 2.1, 4.8));
+              app.emit('landmark:clusterSelected', {
+                items: lmsInCluster,
+                cityId: d.city?.id || null,
+                lon,
+                lat,
+                nextScale,
+              });
+            }
           });
       } else {
         const site = d.items[0];
+        if (site._kind === 'youtube') {
+          const r = 7.4 * invScale;
+          g.append('circle').attr('class', 'video-pin-circle').attr('r', r);
+          const tri = r * 0.45;
+          g.append('path').attr('class', 'video-pin-play').attr('d', `M ${-tri * 0.6} ${-tri} L ${tri * 1.15} 0 L ${-tri * 0.6} ${tri} Z`);
+          g.on('pointerenter', () => showTooltip(`▶ ${site.title}`))
+            .on('pointerleave', hideTooltip)
+            .on('click', (event) => {
+              event.stopPropagation();
+              app.emit('sidebar:openTab', { tab: 'videos', highlightVideoId: site.id });
+            });
+          return;
+        }
+        if (site._kind === 'movies') {
+          const r = 7.2 * invScale;
+          g.append('circle').attr('class', 'movie-pin-circle').attr('r', r);
+          g.append('text').attr('class', 'movie-pin-glyph').style('font-size', `${(8 * labelScale).toFixed(2)}px`).text('M');
+          g.on('pointerenter', () => showTooltip(`🎬 ${site.title} (${site.year})`))
+            .on('pointerleave', hideTooltip)
+            .on('click', (event) => {
+              event.stopPropagation();
+              app.emit('sidebar:openTab', { tab: 'movies', clusterMovieIds: [site.id] });
+            });
+          return;
+        }
         const size = (site.unesco ? 6 : 5.4) * invScale;
         if (site.iconicIcon && k >= 4.0) {
           // Phase 9 hook: render modernist iconic SVG/PNG landmark icon when unclustered & zoomed in
@@ -542,6 +596,7 @@ export async function initLandmarksLayer(app) {
 
   app.on('map:zoomChanged', renderAll);
   app.on('layers:changed', renderUnifiedLandmarks);
+  app.on('mediaPins:changed', renderUnifiedLandmarks);
   app.on('mode:changed', () => {
     hoveredKey = null;
     activeFocus = null;
