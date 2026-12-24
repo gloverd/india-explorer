@@ -1,0 +1,546 @@
+// Optional Landmarks Overlay Layer (Unified Clustering: UNESCO Diamonds + State Landmark Squares + City-Anchored Clusters)
+// Completely isolated from locked js/mapEngine.js — mounts into getOverlayGroup('landmarks')
+// and appends its own "Landmarks" section into #layer-panel.
+
+const CLUSTER_SCREEN_PX = 24;
+const NEAR_CITY_PX = 20;
+const SHOW_STANDALONE_LABEL_ZOOM = 2.0;
+const SHOW_CITY_LABEL_ZOOM = 3.2;
+
+const TIER_COLORS = {
+  1: '#b91c1c',
+  2: '#1d4ed8',
+  3: '#0f766e',
+};
+
+export async function initLandmarksLayer(app) {
+  const ctx = app.getMapContext();
+  if (!ctx) return;
+
+  const places = await app.loadJSON('data/places.json');
+  const layerGroup = ctx.getOverlayGroup('landmarks');
+  const clusterGroup = layerGroup.append('g').attr('class', 'landmarks-cluster-group');
+  const tempStateGroup = layerGroup.append('g').attr('class', 'temp-state-lm-group');
+  const previewGroup = layerGroup.append('g').attr('class', 'preview-group');
+  const focusGroup = layerGroup.append('g').attr('class', 'focused-landmark-group');
+
+  const tooltipEl = document.getElementById('map-tooltip');
+  const layerPanel = document.getElementById('layer-panel');
+  const d3 = window.d3;
+
+  let unescoVisible = false;
+  let unescoLabels = true;
+  let stateLmVisible = false;
+  let stateLmLabels = false;
+  let tempStateId = null;
+  let hoveredKey = null;
+  let activeFocus = null;
+  let previewCityId = null;
+  let previewLandmark = null;
+  let tooltipTimer = null;
+
+  const cityById = new Map(places.cities.map((c) => [c.id, c]));
+  const unescoSites = [];
+  const nonUnescoSites = [];
+  const allByState = new Map();
+
+  for (const st of places.states) {
+    const list = [];
+    for (const lm of st.landmarks || []) {
+      if (typeof lm.lat !== 'number' || typeof lm.lon !== 'number') continue;
+      const [px, py] = ctx.projection([lm.lon, lm.lat]);
+      const obj = {
+        id: `${st.id}:${lm.name}`,
+        name: lm.name,
+        description: lm.description || null,
+        wikipedia: lm.wikipedia || null,
+        image: lm.image || null,
+        stateId: st.id,
+        stateName: st.name,
+        city: lm.city || null,
+        cityId: lm.cityId || null,
+        unesco: Boolean(lm.unesco),
+        unescoYear: lm.unescoYear || null,
+        lat: lm.lat,
+        lon: lm.lon,
+        px,
+        py,
+      };
+      list.push(obj);
+      if (obj.unesco) unescoSites.push(obj);
+      else nonUnescoSites.push(obj);
+    }
+    allByState.set(st.id, list);
+  }
+
+  const cityPoints = places.cities.map((c) => {
+    const [px, py] = ctx.projection([c.lon, c.lat]);
+    return { ...c, px, py };
+  });
+
+  function findNearestVisibleCity(px, py, k) {
+    const { layers } = app.getState();
+    let best = null;
+    let bestDist = NEAR_CITY_PX;
+    for (const c of cityPoints) {
+      if (!layers.cityPins[c.tier]) continue;
+      const d = Math.hypot((c.px - px) * k, (c.py - py) * k);
+      if (d < bestDist) {
+        bestDist = d;
+        best = c;
+      }
+    }
+    return best;
+  }
+
+  function isNearMappedCity(px, py, k) {
+    return cityPoints.some((c) => Math.hypot((c.px - px) * k, (c.py - py) * k) < NEAR_CITY_PX);
+  }
+
+  // Unified greedy screen-space clustering across ALL active landmark subcategories
+  function buildClusters(items, k) {
+    const clusters = [];
+    for (const s of items) {
+      let target = null;
+      for (const cl of clusters) {
+        if (Math.hypot((cl.px - s.px) * k, (cl.py - s.py) * k) < CLUSTER_SCREEN_PX) {
+          target = cl;
+          break;
+        }
+      }
+      if (target) {
+        const n = target.items.length;
+        target.px = (target.px * n + s.px) / (n + 1);
+        target.py = (target.py * n + s.py) / (n + 1);
+        target.items.push(s);
+      } else {
+        clusters.push({ px: s.px, py: s.py, items: [s] });
+      }
+    }
+
+    // If a cluster overlaps a visible mapped city, snap it to that city's position & tier color
+    for (const cl of clusters) {
+      const city = findNearestVisibleCity(cl.px, cl.py, k);
+      if (city) {
+        cl.city = city;
+        cl.px = city.px;
+        cl.py = city.py;
+      } else {
+        cl.city = null;
+      }
+    }
+    return clusters;
+  }
+
+  function drawLandmarkShape(g, isUnesco, size, extraClass = '') {
+    if (isUnesco) {
+      g.append('path')
+        .attr('class', `unesco-diamond ${extraClass}`.trim())
+        .attr('d', `M 0 ${-size} L ${size} 0 L 0 ${size} L ${-size} 0 Z`);
+    } else {
+      const side = size * 1.48;
+      g.append('rect')
+        .attr('class', `state-lm-square ${extraClass}`.trim())
+        .attr('x', -side / 2)
+        .attr('y', -side / 2)
+        .attr('width', side)
+        .attr('height', side)
+        .attr('rx', size * 0.2);
+    }
+  }
+
+  function showTooltip(text) {
+    clearTimeout(tooltipTimer);
+    if (!tooltipEl || app.getState().quizActive) return;
+    tooltipEl.textContent = text;
+    tooltipEl.hidden = false;
+    tooltipTimer = setTimeout(() => {
+      if (hoveredKey && !app.getState().quizActive) {
+        tooltipEl.textContent = text;
+        tooltipEl.hidden = false;
+      }
+    }, 85);
+  }
+
+  function hideTooltip() {
+    clearTimeout(tooltipTimer);
+    if (!tooltipEl) return;
+    tooltipEl.hidden = true;
+  }
+
+  function renderUnifiedLandmarks() {
+    clusterGroup.selectAll('*').remove();
+    if ((!unescoVisible && !stateLmVisible) || app.getState().mode === '1911') return;
+
+    const activeItems = [];
+    if (unescoVisible) activeItems.push(...unescoSites);
+    if (stateLmVisible) activeItems.push(...nonUnescoSites);
+    if (!activeItems.length) return;
+
+    const k = ctx.getTransform().k || 1;
+    const invScale = 1 / Math.pow(k, 0.75);
+    const labelScale = 1 / Math.pow(k, 0.72);
+    const cityLabelsOn = Boolean(app.getState().layers.cityLabels);
+    const clusters = buildClusters(activeItems, k);
+
+    const nodes = clusterGroup
+      .selectAll('g.landmark-cluster-node')
+      .data(clusters)
+      .join('g')
+      .attr('class', 'unesco-pin')
+      .attr('transform', (d) => `translate(${d.px}, ${d.py})`);
+
+    nodes.each(function (d) {
+      const g = d3.select(this);
+      const count = d.items.length;
+      const key = d.items.map((i) => i.id).join('|');
+      const hasCityAnchor = Boolean(d.city);
+
+      if (count > 1 || hasCityAnchor) {
+        const badgeFill = hasCityAnchor
+          ? TIER_COLORS[d.city.tier] || '#b45309'
+          : d.items.some((i) => i.unesco)
+            ? '#b45309'
+            : '#0f766e';
+
+        g.append('circle')
+          .attr('class', 'unesco-cluster-circle')
+          .attr('r', (count >= 4 ? 11.8 : count > 1 ? 10.2 : 8.8) * invScale)
+          .style('fill', badgeFill);
+
+        g.append('text')
+          .attr('class', 'unesco-cluster-count')
+          .style('font-size', `${(10 * labelScale).toFixed(2)}px`)
+          .text(String(count));
+
+        const tipPrefix = hasCityAnchor ? `${d.city.name} (${count}): ` : `Landmarks (${count}): `;
+        const tipText = tipPrefix + d.items.map((i) => i.name).join(' · ');
+
+        g.on('pointerenter', () => {
+          hoveredKey = key;
+          showTooltip(tipText);
+        })
+          .on('pointermove', () => {
+            if (!tooltipEl.hidden) return;
+            showTooltip(tipText);
+          })
+          .on('pointerleave', () => {
+            if (hoveredKey === key) hoveredKey = null;
+            hideTooltip();
+          })
+          .on('click', (event) => {
+            event.stopPropagation();
+            const [lon, lat] = ctx.projection.invert([d.px, d.py]);
+            const nextScale = Math.min(12, Math.max(k * 2.1, 4.8));
+            activeFocus = null;
+            renderFocusedPin();
+            app.emit('landmark:clusterSelected', {
+              items: d.items,
+              cityId: d.city?.id || null,
+              lon,
+              lat,
+              nextScale,
+            });
+          });
+      } else {
+        const site = d.items[0];
+        const size = (site.unesco ? 6 : 5.4) * invScale;
+        drawLandmarkShape(g, site.unesco, size);
+
+        const labelEnabled = site.unesco ? unescoLabels : stateLmLabels;
+        const nearCity = isNearMappedCity(site.px, site.py, k);
+        const shouldShowLabel =
+          labelEnabled &&
+          (nearCity
+            ? (!cityLabelsOn && k >= SHOW_STANDALONE_LABEL_ZOOM) || k >= SHOW_CITY_LABEL_ZOOM
+            : k >= SHOW_STANDALONE_LABEL_ZOOM);
+
+        const labelEl = g
+          .append('text')
+          .attr('class', site.unesco ? 'unesco-label' : 'state-lm-label')
+          .attr('y', size + 9.5 * labelScale)
+          .style('font-size', `${(9.4 * labelScale).toFixed(2)}px`)
+          .style('display', shouldShowLabel ? null : 'none')
+          .text(site.name.replace(/ Group of Monuments| Complex| National Park/g, ''));
+
+        g.on('pointerenter', () => {
+          hoveredKey = key;
+          labelEl.style('display', null);
+          const yr = site.unescoYear ? ` (${site.unescoYear})` : '';
+          showTooltip(`${site.unesco ? 'UNESCO: ' : ''}${site.name}${yr} · ${site.stateName}`);
+        })
+          .on('pointerleave', () => {
+            if (hoveredKey === key) hoveredKey = null;
+            if (!shouldShowLabel) labelEl.style('display', 'none');
+            hideTooltip();
+          })
+          .on('click', (event) => {
+            event.stopPropagation();
+            app.emit('landmark:focus', site);
+          });
+      }
+    });
+  }
+
+  // Temporary "Show on map" toggle scoped to the currently viewed state
+  function renderTempState() {
+    tempStateGroup.selectAll('*').remove();
+    if (!tempStateId || app.getState().mode === '1911') return;
+    const items = allByState.get(tempStateId) || [];
+    if (!items.length) return;
+
+    const k = ctx.getTransform().k || 1;
+    const invScale = 1 / Math.pow(k, 0.75);
+    const labelScale = 1 / Math.pow(k, 0.72);
+    const size = 6.0 * invScale;
+
+    const nodes = tempStateGroup
+      .selectAll('g.temp-lm-node')
+      .data(items)
+      .join('g')
+      .attr('class', 'unesco-pin')
+      .attr('transform', (d) => `translate(${d.px}, ${d.py})`);
+
+    nodes.each(function (site, idx) {
+      const g = d3.select(this);
+      drawLandmarkShape(g, site.unesco, size);
+
+      const tooCloseToPrev = items.some((other, oi) => {
+        if (oi >= idx) return false;
+        return Math.hypot((other.px - site.px) * k, (other.py - site.py) * k) < 34;
+      });
+      const showLabel = k >= 2.2 && !tooCloseToPrev;
+
+      const labelEl = g
+        .append('text')
+        .attr('class', site.unesco ? 'unesco-label' : 'state-lm-label')
+        .attr('y', size + 9.5 * labelScale)
+        .style('font-size', `${(9.4 * labelScale).toFixed(2)}px`)
+        .style('display', showLabel ? null : 'none')
+        .text(site.name.replace(/ Group of Monuments| Complex| National Park/g, ''));
+
+      g.on('pointerenter', () => {
+        hoveredKey = site.id;
+        labelEl.style('display', null);
+        showTooltip(`${site.unesco ? 'UNESCO: ' : ''}${site.name}`);
+      })
+        .on('pointerleave', () => {
+          if (hoveredKey === site.id) hoveredKey = null;
+          if (!showLabel) labelEl.style('display', 'none');
+          hideTooltip();
+        })
+        .on('click', (event) => {
+          event.stopPropagation();
+          app.emit('landmark:focus', site);
+        });
+    });
+  }
+
+  function renderPreview() {
+    previewGroup.selectAll('*').remove();
+    if (app.getState().mode === '1911') return;
+
+    const k = ctx.getTransform().k || 1;
+    const invScale = 1 / Math.pow(k, 0.75);
+    const labelScale = 1 / Math.pow(k, 0.72);
+
+    if (previewCityId) {
+      const city = cityById.get(previewCityId);
+      if (city) {
+        const [px, py] = ctx.projection([city.lon, city.lat]);
+        const r = (city.tier === 1 ? 6.2 : city.tier === 2 ? 4.8 : 3.8) * invScale;
+        const g = previewGroup
+          .append('g')
+          .attr('class', 'preview-city-pin')
+          .attr('transform', `translate(${px}, ${py})`)
+          .style('pointer-events', 'none');
+
+        g.append('circle')
+          .attr('class', 'preview-city-halo')
+          .attr('r', r + 5.5 * invScale);
+
+        g.append('circle')
+          .attr('class', `preview-city-dot tier-${city.tier}`)
+          .attr('r', r + 1.2 * invScale);
+
+        g.append('text')
+          .attr('class', 'preview-city-label')
+          .attr('x', (r + 5) * invScale)
+          .attr('y', 3 * labelScale)
+          .style('font-size', `${(13.2 * labelScale).toFixed(2)}px`)
+          .text(city.name);
+      }
+    }
+
+    if (previewLandmark && typeof previewLandmark.lat === 'number' && typeof previewLandmark.lon === 'number') {
+      const [px, py] = ctx.projection([previewLandmark.lon, previewLandmark.lat]);
+      const size = 7.2 * invScale;
+      const g = previewGroup
+        .append('g')
+        .attr('class', 'preview-landmark-pin')
+        .attr('transform', `translate(${px}, ${py})`)
+        .style('pointer-events', 'none');
+
+      g.append('circle')
+        .attr('class', previewLandmark.unesco ? 'focused-landmark-halo' : 'preview-sq-halo')
+        .attr('r', 12 * invScale);
+
+      drawLandmarkShape(g, Boolean(previewLandmark.unesco), size, 'is-preview');
+
+      g.append('text')
+        .attr('class', previewLandmark.unesco ? 'unesco-label is-focused' : 'state-lm-label is-focused')
+        .attr('y', size + 11 * labelScale)
+        .style('font-size', `${(10.8 * labelScale).toFixed(2)}px`)
+        .text(previewLandmark.name);
+    }
+  }
+
+  function renderFocusedPin() {
+    focusGroup.selectAll('*').remove();
+    if (!activeFocus || app.getState().mode === '1911') return;
+    if (typeof activeFocus.lat !== 'number' || typeof activeFocus.lon !== 'number') return;
+
+    const k = ctx.getTransform().k || 1;
+    const invScale = 1 / Math.pow(k, 0.75);
+    const labelScale = 1 / Math.pow(k, 0.72);
+    const [px, py] = ctx.projection([activeFocus.lon, activeFocus.lat]);
+    const size = 7.4 * invScale;
+
+    const g = focusGroup
+      .append('g')
+      .attr('class', 'focused-landmark-pin')
+      .attr('transform', `translate(${px}, ${py})`);
+
+    g.append('circle')
+      .attr('class', activeFocus.unesco ? 'focused-landmark-halo' : 'preview-sq-halo')
+      .attr('r', 12 * invScale);
+
+    drawLandmarkShape(g, Boolean(activeFocus.unesco), size, 'is-focused');
+
+    g.append('text')
+      .attr('class', activeFocus.unesco ? 'unesco-label is-focused' : 'state-lm-label is-focused')
+      .attr('y', size + 11.5 * labelScale)
+      .style('font-size', `${(11.2 * labelScale).toFixed(2)}px`)
+      .text(activeFocus.name);
+  }
+
+  function renderAll() {
+    renderUnifiedLandmarks();
+    renderTempState();
+    renderPreview();
+    renderFocusedPin();
+  }
+
+  // Append "Landmarks" section with right-aligned "Labels" column directly into #layer-panel
+  if (layerPanel) {
+    const cbUnescoLbl = app.el('input', {
+      type: 'checkbox',
+      checked: unescoLabels,
+      disabled: !unescoVisible,
+      title: 'Show UNESCO labels',
+      onChange: (e) => {
+        unescoLabels = e.target.checked;
+        renderUnifiedLandmarks();
+      },
+    });
+    const cbUnesco = app.el('input', {
+      type: 'checkbox',
+      checked: unescoVisible,
+      onChange: (e) => {
+        unescoVisible = e.target.checked;
+        cbUnescoLbl.disabled = !unescoVisible;
+        renderUnifiedLandmarks();
+      },
+    });
+
+    const cbStateLmLbl = app.el('input', {
+      type: 'checkbox',
+      checked: stateLmLabels,
+      disabled: !stateLmVisible,
+      title: 'Show State Landmark labels',
+      onChange: (e) => {
+        stateLmLabels = e.target.checked;
+        renderUnifiedLandmarks();
+      },
+    });
+    const cbStateLm = app.el('input', {
+      type: 'checkbox',
+      checked: stateLmVisible,
+      onChange: (e) => {
+        stateLmVisible = e.target.checked;
+        cbStateLmLbl.disabled = !stateLmVisible;
+        renderUnifiedLandmarks();
+      },
+    });
+
+    const section = app.el(
+      'div',
+      { className: 'layer-section' },
+      app.el('div', { className: 'layer-header-row' },
+        app.el('h3', { className: 'layer-section-title' }, 'Landmarks'),
+        app.el('span', { className: 'layer-col-label' }, 'Labels')
+      ),
+      app.el('div', { className: 'layer-row-split' },
+        app.el('label', { className: 'layer-row' },
+          cbUnesco,
+          app.el('span', { className: 'pin-swatch', style: 'background:#d97706; transform:rotate(45deg); border-radius:1px;' }),
+          `UNESCO (${unescoSites.length})`
+        ),
+        cbUnescoLbl
+      ),
+      app.el('div', { className: 'layer-row-split' },
+        app.el('label', { className: 'layer-row' },
+          cbStateLm,
+          app.el('span', { className: 'pin-swatch', style: 'background:#0f766e; border-radius:2px;' }),
+          `State Landmarks (${nonUnescoSites.length})`
+        ),
+        cbStateLmLbl
+      )
+    );
+    layerPanel.append(section);
+  }
+
+  app.on('map:zoomChanged', renderAll);
+  app.on('layers:changed', renderUnifiedLandmarks);
+  app.on('mode:changed', () => {
+    hoveredKey = null;
+    activeFocus = null;
+    tempStateId = null;
+    previewCityId = null;
+    previewLandmark = null;
+    renderAll();
+  });
+  app.on('place:selected', (sel) => {
+    if (!sel) {
+      activeFocus = null;
+      renderFocusedPin();
+    }
+  });
+  app.on('landmarks:tempState', ({ stateId }) => {
+    tempStateId = stateId || null;
+    renderTempState();
+  });
+  app.on('preview:city', (payload) => {
+    previewCityId = payload?.id || null;
+    renderPreview();
+  });
+  app.on('preview:landmark', (payload) => {
+    previewLandmark = payload || null;
+    renderPreview();
+  });
+  app.on('landmark:clearFocus', () => {
+    activeFocus = null;
+    renderFocusedPin();
+  });
+  app.on('landmark:focus', (lm) => {
+    if (app.getState().mode === '1911') return;
+    activeFocus = lm;
+    previewLandmark = null;
+    renderPreview();
+    renderFocusedPin();
+    if (typeof lm.lon === 'number' && typeof lm.lat === 'number') {
+      const k = Math.max(ctx.getTransform().k || 1, 5.0);
+      app.emit('map:zoomToCoords', { lon: lm.lon, lat: lm.lat, scale: Math.min(k, 7.5) });
+    }
+  });
+}

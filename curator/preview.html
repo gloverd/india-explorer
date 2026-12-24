@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Explorer — Standalone Video Curator</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --muted: #f0f2f5;
+      --ink: #18212f;
+      --ink-muted: #5a6577;
+      --border: #dde3ec;
+      --accent: #c25934;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --warn: #92400e;
+      --warn-bg: #fef3c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    h1 { margin: 0; font-size: 1.1rem; }
+    .sub { margin: 2px 0 0; font-size: 0.8rem; color: var(--ink-muted); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button, .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 7px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); color: var(--accent); }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button.primary:hover { opacity: 0.9; color: #fff; }
+    button.approve { background: var(--ok-bg); border-color: #86efac; color: var(--ok); }
+    button.reject { background: var(--muted); color: var(--ink-muted); }
+    button.block { background: var(--danger-bg); border-color: #fca5a5; color: var(--danger); }
+    main { max-width: 1120px; margin: 0 auto; padding: 18px 20px 60px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .panel h2 { margin: 0 0 8px; font-size: 0.92rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); }
+    textarea {
+      width: 100%;
+      min-height: 92px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      resize: vertical;
+    }
+    .stats { font-size: 0.84rem; color: var(--ink-muted); display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .grid { display: flex; flex-direction: column; gap: 14px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      overflow: hidden;
+    }
+    .card.is-approved { border-color: #4ade80; box-shadow: 0 0 0 2px var(--ok-bg); }
+    .card.is-rejected { opacity: 0.48; }
+    .card.is-filtered { border-color: #fcd34d; background: #fffdf5; }
+    .media {
+      background: #0f172a;
+      aspect-ratio: 16 / 9;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .media img, .media iframe { width: 100%; height: 100%; object-fit: cover; border: none; display: block; }
+    .play-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0.35);
+      color: #fff;
+      font-size: 2rem;
+      cursor: pointer;
+      border: none;
+    }
+    .body { padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+    .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .fields label { display: flex; flex-direction: column; gap: 3px; font-size: 0.72rem; font-weight: 700; color: var(--ink-muted); }
+    .fields input, .fields select {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 7px;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .fields .span-2 { grid-column: span 2; }
+    .fields .span-3 { grid-column: span 3; }
+    .badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--muted);
+      color: var(--ink-muted);
+    }
+    .badge.pref { background: var(--ok-bg); color: var(--ok); }
+    .badge.warn { background: var(--warn-bg); color: var(--warn); }
+    .badge.dup { background: var(--danger-bg); color: var(--danger); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }
+    @media (max-width: 820px) {
+      .card { grid-template-columns: 1fr; }
+      .fields { grid-template-columns: 1fr 1fr; }
+      .fields .span-3 { grid-column: span 2; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>India Explorer — Video Curator</h1>
+      <p class="sub">Standalone local triage tool (zero coupling to index.html)</p>
+    </div>
+    <div class="btn-row">
+      <button id="btn-save-prefs" type="button">Save preferences.json</button>
+      <button id="btn-download-videos" class="primary" type="button">Download Updated videos.json</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>1. Load Candidate Videos or Paste YouTube URLs</h2>
+      <p class="sub" style="margin-bottom:8px;">
+        Paste a JSON array matching <code>README_PROMPT.md</code>, OR paste plain YouTube URLs (one per line).
+      </p>
+      <textarea id="input-area" placeholder='Paste JSON batch or YouTube URLs (e.g. https://www.youtube.com/watch?v=...)'></textarea>
+      <div class="btn-row" style="margin-top:8px;">
+        <button id="btn-parse" class="primary" type="button">Load Batch</button>
+        <input id="file-batch" type="file" accept=".json,application/json" hidden />
+        <button id="btn-pick-file" type="button">Open JSON File…</button>
+        <label class="sub" style="display:inline-flex; align-items:center; gap:5px; margin-left:auto; cursor:pointer;">
+          <input id="chk-show-filtered" type="checkbox" /> Show blocked / rejected / duplicates
+        </label>
+      </div>
+    </section>
+
+    <section class="panel" id="stats-bar">
+      <div class="stats">
+        <span>Candidates: <strong id="st-total">0</strong></span>
+        <span>Pending save: <strong id="st-approved">0</strong></span>
+        <span>Existing in videos.json: <strong id="st-existing">0</strong></span>
+        <span>Blocked channels: <strong id="st-blocked">0</strong></span>
+        <button id="btn-approve-all" class="approve" type="button" style="margin-left:auto;">Approve All Visible</button>
+      </div>
+      <div id="st-breakdown" class="sub" style="margin-top:6px;"></div>
+      <div id="st-pending" class="sub" style="margin-top:4px; color:#15803d; font-weight:600;"></div>
+      <div id="st-notice" class="sub" style="margin-top:6px;" hidden></div>
+    </section>
+
+    <div class="grid" id="cards"></div>
+  </main>
+
+  <script type="module">
+    const CURATOR_KEY = 'india_explorer_curator_v1';
+    let prefs = {
+      version: 1,
+      preferredChannels: [],
+      blockedChannels: [],
+      blockedTitlePatterns: [],
+      rejectedVideoIds: [],
+    };
+    let existingVideos = [];
+    let pendingApproved = []; // persists across multiple pasted batches until saved
+    let candidates = [];
+    let showFiltered = false;
+
+    const $ = (id) => document.getElementById(id);
+
+    function saveCuratorState() {
+      try {
+        localStorage.setItem(CURATOR_KEY, JSON.stringify({
+          pendingApproved,
+          blockedChannels: prefs.blockedChannels,
+          rejectedVideoIds: prefs.rejectedVideoIds,
+        }));
+      } catch {}
+    }
+
+    function loadCuratorState() {
+      try {
+        const raw = JSON.parse(localStorage.getItem(CURATOR_KEY) || '{}');
+        if (Array.isArray(raw.pendingApproved)) pendingApproved = raw.pendingApproved;
+        if (Array.isArray(raw.blockedChannels)) {
+          prefs.blockedChannels = [...new Set([...prefs.blockedChannels, ...raw.blockedChannels])];
+        }
+        if (Array.isArray(raw.rejectedVideoIds)) {
+          prefs.rejectedVideoIds = [...new Set([...prefs.rejectedVideoIds, ...raw.rejectedVideoIds])];
+        }
+      } catch {}
+    }
+
+    function showNotice(msg, isOk = true) {
+      const el = $('st-notice');
+      el.hidden = !msg;
+      el.style.color = isOk ? '#15803d' : '#b91c1c';
+      el.textContent = msg;
+    }
+
+    function normalizeVideoObj(v) {
+      const out = {
+        id: v.id,
+        title: String(v.title || '').trim(),
+        channel: String(v.channel || '').trim(),
+        duration: String(v.duration || '').trim(),
+        scope: v.scope || 'general',
+        placeId: String(v.placeId || 'india').trim(),
+        tags: Array.isArray(v.tags)
+          ? v.tags
+          : String(v.tags || '').split(',').map((t) => t.trim().toLowerCase()).filter(Boolean),
+      };
+      if (String(v.stateId || '').trim()) out.stateId = String(v.stateId).trim();
+      if (String(v.locationLabel || '').trim()) out.locationLabel = String(v.locationLabel).trim();
+      const lat = parseFloat(v.lat);
+      const lon = parseFloat(v.lon);
+      if (Number.isFinite(lat) && Number.isFinite(lon)) {
+        out.lat = lat;
+        out.lon = lon;
+      }
+      return out;
+    }
+
+    function approveVideo(v) {
+      if (!pendingApproved.some((p) => p.id === v.id) && !existingVideos.some((e) => e.id === v.id)) {
+        pendingApproved.push(normalizeVideoObj(v));
+      }
+      candidates = candidates.filter((c) => c.id !== v.id);
+      saveCuratorState();
+    }
+
+    function extractYouTubeId(input) {
+      const s = String(input || '').trim();
+      if (/^[A-Za-z0-9_-]{11}$/.test(s)) return s;
+      try {
+        const u = new URL(s);
+        if (u.hostname.includes('youtu.be')) return u.pathname.slice(1, 12);
+        const v = u.searchParams.get('v');
+        if (v && /^[A-Za-z0-9_-]{11}$/.test(v)) return v;
+        const m = u.pathname.match(/\/(?:embed|shorts|live)\/([A-Za-z0-9_-]{11})/);
+        if (m) return m[1];
+      } catch {}
+      return null;
+    }
+
+    async function loadDefaults() {
+      const bdEl = $('st-breakdown');
+      if (location.protocol === 'file:') {
+        bdEl.style.color = '#b91c1c';
+        bdEl.textContent = '⚠ Opened via file:// — browser blocks reading ../data/videos.json. Open http://localhost:8000/curator/preview.html instead.';
+        return;
+      }
+      try {
+        const r = await fetch('./preferences.json', { cache: 'no-store' });
+        if (r.ok) prefs = { ...prefs, ...(await r.json()) };
+      } catch (err) {
+        console.warn('Could not load preferences.json:', err);
+      }
+      try {
+        const r = await fetch('../data/videos.json', { cache: 'no-store' });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const parsed = await r.json();
+        if (!Array.isArray(parsed)) throw new Error('videos.json is not a JSON array');
+        existingVideos = parsed;
+      } catch (err) {
+        bdEl.style.color = '#b91c1c';
+        bdEl.textContent = `⚠ Failed to read ../data/videos.json: ${err.message}`;
+        return;
+      }
+      loadCuratorState();
+      updateStats();
+    }
+
+    function checkFlags(v) {
+      const flags = [];
+      const ch = (v.channel || '').toLowerCase();
+      if (prefs.blockedChannels.some((b) => b.toLowerCase() === ch && ch)) {
+        flags.push({ kind: 'dup', text: 'Blocked channel' });
+      }
+      if (prefs.preferredChannels.some((p) => ch.includes(p.toLowerCase()) && ch)) {
+        flags.push({ kind: 'pref', text: 'Preferred channel' });
+      }
+      if (prefs.rejectedVideoIds.includes(v.id)) {
+        flags.push({ kind: 'warn', text: 'Previously rejected' });
+      }
+      if (existingVideos.some((ev) => ev.id === v.id)) {
+        flags.push({ kind: 'dup', text: 'Already in videos.json' });
+      }
+      if (pendingApproved.some((pv) => pv.id === v.id)) {
+        flags.push({ kind: 'pref', text: 'Already pending save' });
+      }
+      for (const pat of prefs.blockedTitlePatterns || []) {
+        try {
+          if (new RegExp(pat, 'i').test(v.title || '')) {
+            flags.push({ kind: 'warn', text: `Matches filter: ${pat}` });
+            break;
+          }
+        } catch {}
+      }
+      return flags;
+    }
+
+    function parseInput(raw) {
+      const trimmed = raw.trim();
+      if (!trimmed) return [];
+      if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
+        const parsed = JSON.parse(trimmed);
+        const arr = Array.isArray(parsed) ? parsed : [parsed];
+        return arr.map((item) => {
+          const id = extractYouTubeId(item.id || item.url);
+          if (!id) return null;
+          return {
+            id,
+            title: item.title || `YouTube Video (${id})`,
+            channel: item.channel || '',
+            duration: item.duration || '',
+            scope: item.scope || 'general',
+            placeId: item.placeId || 'india',
+            stateId: item.stateId || '',
+            locationLabel: item.locationLabel || '',
+            lat: typeof item.lat === 'number' ? item.lat : '',
+            lon: typeof item.lon === 'number' ? item.lon : '',
+            tags: Array.isArray(item.tags) ? item.tags.join(', ') : (item.tags || 'culture'),
+          };
+        }).filter(Boolean);
+      }
+      // Plain URLs (one per line)
+      const lines = trimmed.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      return lines.map((line) => {
+        const id = extractYouTubeId(line);
+        if (!id) return null;
+        return {
+          id,
+          title: `YouTube Video (${id})`,
+          channel: '',
+          duration: '',
+          scope: 'general',
+          placeId: 'india',
+          stateId: '',
+          locationLabel: '',
+          lat: '',
+          lon: '',
+          tags: 'culture',
+        };
+      }).filter(Boolean);
+    }
+
+    function fmtPlace(slug) {
+      return String(slug || 'india')
+        .split('-')
+        .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+        .join(' ');
+    }
+
+    function buildBreakdown(list) {
+      const counts = new Map();
+      for (const v of list) {
+        const key = v.scope === 'general' || v.placeId === 'india'
+          ? 'india'
+          : (v.stateId || v.placeId || 'india');
+        counts.set(key, (counts.get(key) || 0) + 1);
+      }
+      return [...counts.entries()]
+        .sort((a, b) => (a[0] === 'india' ? -1 : b[0] === 'india' ? 1 : b[1] - a[1] || a[0].localeCompare(b[0])))
+        .map(([k, n]) => `${fmtPlace(k)}(${n})`)
+        .join(', ');
+    }
+
+    function updateStats() {
+      $('st-total').textContent = String(candidates.length);
+      $('st-approved').textContent = String(pendingApproved.length);
+      $('st-existing').textContent = String(existingVideos.length);
+      $('st-blocked').textContent = String(prefs.blockedChannels.length);
+
+      const bdEl = $('st-breakdown');
+      if (!existingVideos.length) {
+        bdEl.textContent = 'Existing catalog is empty (0 videos loaded from ../data/videos.json).';
+      } else {
+        bdEl.textContent = `Loaded from videos.json (${existingVideos.length}): ${buildBreakdown(existingVideos)}`;
+      }
+
+      const pdEl = $('st-pending');
+      if (!pendingApproved.length) {
+        pdEl.textContent = 'Pending save (0): approve videos from one or more batches, then click Download Updated videos.json.';
+      } else {
+        pdEl.textContent = `Pending save (${pendingApproved.length}): ${buildBreakdown(pendingApproved)}`;
+      }
+    }
+
+    function makeCard(v) {
+      const flags = checkFlags(v);
+      const isFiltered = flags.some((f) => f.kind === 'dup' || f.kind === 'warn');
+
+      const card = document.createElement('article');
+      card.className = `card${isFiltered ? ' is-filtered' : ''}`;
+
+      // Lazy thumbnail -> click to load YouTube embed
+      const media = document.createElement('div');
+      media.className = 'media';
+      const img = document.createElement('img');
+      img.src = `https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg`;
+      img.alt = v.title;
+      const play = document.createElement('button');
+      play.className = 'play-overlay';
+      play.type = 'button';
+      play.textContent = '▶';
+      play.title = 'Load YouTube preview';
+      play.onclick = () => {
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(v.id)}?autoplay=1&rel=0`;
+        iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        media.replaceChildren(iframe);
+      };
+      media.append(img, play);
+
+      const body = document.createElement('div');
+      body.className = 'body';
+
+      const flagRow = document.createElement('div');
+      flagRow.style.cssText = 'display:flex; flex-wrap:wrap; gap:6px; align-items:center;';
+      const idBadge = document.createElement('span');
+      idBadge.className = 'badge';
+      idBadge.textContent = v.id;
+      flagRow.append(idBadge);
+      flags.forEach((f) => {
+        const b = document.createElement('span');
+        b.className = `badge ${f.kind}`;
+        b.textContent = f.text;
+        flagRow.append(b);
+      });
+      const ytLink = document.createElement('a');
+      ytLink.href = `https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}`;
+      ytLink.target = '_blank';
+      ytLink.rel = 'noopener noreferrer';
+      ytLink.style.cssText = 'margin-left:auto; font-size:0.75rem; color:var(--accent);';
+      ytLink.textContent = 'Open YouTube ↗';
+      flagRow.append(ytLink);
+
+      const fields = document.createElement('div');
+      fields.className = 'fields';
+      const addField = (label, el, span = '') => {
+        const wrap = document.createElement('label');
+        if (span) wrap.className = span;
+        wrap.append(document.createTextNode(label), el);
+        fields.append(wrap);
+      };
+      const mkInput = (key, ph = '') => {
+        const inp = document.createElement('input');
+        inp.value = v[key] ?? '';
+        inp.placeholder = ph;
+        inp.oninput = () => { v[key] = inp.value; };
+        return inp;
+      };
+      const scopeSel = document.createElement('select');
+      ['general', 'state', 'city', 'location'].forEach((sc) => {
+        const o = document.createElement('option');
+        o.value = sc;
+        o.textContent = sc;
+        o.selected = v.scope === sc;
+        scopeSel.append(o);
+      });
+      scopeSel.onchange = () => { v.scope = scopeSel.value; };
+
+      addField('Title', mkInput('title'), 'span-2');
+      addField('Duration', mkInput('duration', '14:20'));
+      addField('Channel', mkInput('channel', 'DW Documentary'));
+      addField('Scope', scopeSel);
+      addField('placeId (india / state / city)', mkInput('placeId', 'india'));
+      addField('Tags (comma-separated)', mkInput('tags', 'history, architecture'), 'span-2');
+      addField('Location Label (opt.)', mkInput('locationLabel', 'Konark Sun Temple'));
+      addField('Lat (opt.)', mkInput('lat', '19.8876'));
+      addField('Lon (opt.)', mkInput('lon', '86.0945'));
+      addField('stateId (opt.)', mkInput('stateId', 'odisha'));
+
+      const actions = document.createElement('div');
+      actions.className = 'actions';
+      const btnApprove = document.createElement('button');
+      btnApprove.className = 'approve';
+      btnApprove.textContent = 'Approve';
+      btnApprove.onclick = () => {
+        approveVideo(v);
+        showNotice(`✓ Approved "${v.title}" — ${pendingApproved.length} pending save.`);
+        render();
+      };
+
+      const btnReject = document.createElement('button');
+      btnReject.className = 'reject';
+      btnReject.textContent = 'Reject (Video)';
+      btnReject.onclick = () => {
+        if (!prefs.rejectedVideoIds.includes(v.id)) prefs.rejectedVideoIds.push(v.id);
+        candidates = candidates.filter((c) => c.id !== v.id);
+        saveCuratorState();
+        render();
+      };
+
+      const btnBlock = document.createElement('button');
+      btnBlock.className = 'block';
+      btnBlock.textContent = 'Reject + Block Channel';
+      btnBlock.onclick = () => {
+        if (!prefs.rejectedVideoIds.includes(v.id)) prefs.rejectedVideoIds.push(v.id);
+        if (v.channel && !prefs.blockedChannels.includes(v.channel)) {
+          prefs.blockedChannels.push(v.channel);
+        }
+        candidates = candidates.filter((c) => c.id !== v.id);
+        saveCuratorState();
+        render();
+      };
+
+      actions.append(btnApprove, btnReject, btnBlock);
+      body.append(flagRow, fields, actions);
+      card.append(media, body);
+      return card;
+    }
+
+    function render() {
+      const container = $('cards');
+      container.replaceChildren();
+      candidates.forEach((v) => {
+        const flags = checkFlags(v);
+        const blocked = flags.some((f) =>
+          f.text === 'Blocked channel' ||
+          f.text === 'Previously rejected' ||
+          f.text === 'Already in videos.json' ||
+          f.text === 'Already pending save'
+        );
+        if (!showFiltered && blocked) return;
+        container.append(makeCard(v));
+      });
+      updateStats();
+    }
+
+    async function saveJsonFile(filename, dataObj) {
+      const content = JSON.stringify(dataObj, null, 2);
+      if (window.showSaveFilePicker) {
+        try {
+          const handle = await window.showSaveFilePicker({
+            suggestedName: filename,
+            types: [{ description: 'JSON file', accept: { 'application/json': ['.json'] } }],
+          });
+          const writable = await handle.createWritable();
+          await writable.write(content);
+          await writable.close();
+          return;
+        } catch (err) {
+          if (err.name === 'AbortError') return;
+        }
+      }
+      const blob = new Blob([content], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    $('btn-parse').onclick = () => {
+      try {
+        const incoming = parseInput($('input-area').value);
+        candidates = incoming;
+        $('input-area').value = '';
+        showNotice(`Loaded ${incoming.length} candidate video(s). Review below or approve to add to your pending save queue.`);
+        render();
+      } catch (err) {
+        alert('Could not parse input: ' + err.message);
+      }
+    };
+    $('btn-pick-file').onclick = () => $('file-batch').click();
+    $('file-batch').onchange = async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      $('input-area').value = await file.text();
+      $('btn-parse').click();
+      e.target.value = '';
+    };
+    $('chk-show-filtered').onchange = (e) => {
+      showFiltered = e.target.checked;
+      render();
+    };
+    $('btn-approve-all').onclick = () => {
+      const toApprove = candidates.filter((v) => {
+        const flags = checkFlags(v);
+        const blocked = flags.some((f) =>
+          f.text === 'Blocked channel' ||
+          f.text === 'Previously rejected' ||
+          f.text === 'Already in videos.json' ||
+          f.text === 'Already pending save'
+        );
+        return showFiltered || !blocked;
+      });
+      toApprove.forEach((v) => approveVideo(v));
+      if (toApprove.length > 0) {
+        showNotice(`✓ Approved ${toApprove.length} video(s) into Pending Save (${pendingApproved.length} total) — paste another batch above or click Download Updated videos.json.`);
+      } else {
+        showNotice('No visible unapproved videos in this batch.', false);
+      }
+      render();
+    };
+    $('btn-save-prefs').onclick = () => saveJsonFile('preferences.json', prefs);
+    $('btn-download-videos').onclick = () => {
+      if (pendingApproved.length === 0) {
+        const proceed = confirm('0 videos are in Pending Save. Nothing new will be added to videos.json. Continue anyway?');
+        if (!proceed) return;
+      }
+      const existingIds = new Set(existingVideos.map((e) => e.id));
+      const merged = [...existingVideos, ...pendingApproved.filter((a) => !existingIds.has(a.id))];
+      saveJsonFile('videos.json', merged).then(() => {
+        existingVideos = merged;
+        pendingApproved = [];
+        saveCuratorState();
+        showNotice(`✓ Saved ${merged.length} total videos to videos.json. Pending queue cleared.`);
+        updateStats();
+      });
+    };
+
+    loadDefaults();
+  </script>
+</body>
+</html>

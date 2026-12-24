@@ -1,0 +1,5057 @@
+{
+  "regions": {
+    "north": {
+      "label": "North",
+      "color": "#8cb4dc"
+    },
+    "south": {
+      "label": "South",
+      "color": "#84c7ae"
+    },
+    "east": {
+      "label": "East",
+      "color": "#ebc17b"
+    },
+    "west": {
+      "label": "West",
+      "color": "#e59883"
+    },
+    "central": {
+      "label": "Central",
+      "color": "#b4a3d4"
+    },
+    "northeast": {
+      "label": "Northeast",
+      "color": "#86c5cf"
+    }
+  },
+  "states": [
+    {
+      "id": "andaman-nicobar",
+      "topoName": "Andaman and Nicobar",
+      "name": "Andaman & Nicobar Islands",
+      "shortName": "A&N Islands",
+      "region": "south",
+      "capital": "port-blair",
+      "labelOffset": [
+        0,
+        12
+      ],
+      "transliteration": "Aṇḍamān aur Nikobār Dvīpsamūh",
+      "devanagari": "अंडमान और निकोबार द्वीपसमूह",
+      "localScript": {
+        "label": "Bengali",
+        "text": "আন্দামান ও নিকোবর"
+      },
+      "historicalNames": [
+        "Kālā Pānī (colonial penal colony)",
+        "Andaman Islands"
+      ],
+      "population": "~380K (2011 census)",
+      "languages": [
+        "Hindi",
+        "English",
+        "Bengali",
+        "Tamil",
+        "Telugu",
+        "Nicobarese"
+      ],
+      "religions": "Hinduism 69.4%, Christianity 21.3%, Islam 8.5%",
+      "summary": [
+        "An archipelago of more than 570 islands spanning the Bay of Bengal, the Andaman and Nicobar Islands sit closer to Southeast Asia than to mainland India. Dense tropical rainforest, coral reefs, and volcanic outcrops like Barren Island define the landscape.",
+        "The islands carry layered heritage, from indigenous Andamanese and Nicobarese communities to the colonial-era Cellular Jail in Port Blair, which now stands as a national memorial to India's independence movement."
+      ],
+      "landmarks": [
+        {
+          "name": "Cellular Jail",
+          "city": "Port Blair",
+          "lat": 11.6736,
+          "lon": 92.7478,
+          "cityId": "port-blair",
+          "description": "Infamous British colonial prison in Port Blair used to exile Indian independence activists; now a national memorial.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Cellular_Jail",
+          "image": "assets/landmarks/cellular-jail.jpg"
+        },
+        {
+          "name": "Radhanagar Beach",
+          "city": "Swaraj Dweep",
+          "lat": 11.984,
+          "lon": 92.9508,
+          "description": "Crescent-shaped white-sand beach on Swaraj Dweep (Havelock Island), celebrated for turquoise shallows and rainforest backdrop.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Radhanagar_Beach",
+          "image": "assets/landmarks/radhanagar-beach.jpg"
+        },
+        {
+          "name": "Barren Island Volcano",
+          "city": "Andaman Sea",
+          "lat": 12.2778,
+          "lon": 93.8583,
+          "description": "India's only confirmed active volcano, rising steeply from the Andaman Sea east of Port Blair.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+          "image": "assets/landmarks/barren-island-volcano.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-andaman-nicobar.jpg"
+    },
+    {
+      "id": "andhra-pradesh",
+      "topoName": "Andhra Pradesh",
+      "name": "Andhra Pradesh",
+      "shortName": "Andhra Pradesh",
+      "region": "south",
+      "capital": "vijayawada",
+      "labelOffset": [
+        -14,
+        18
+      ],
+      "transliteration": "Āndhra Pradeś",
+      "devanagari": "आंध्र प्रदेश",
+      "localScript": {
+        "label": "Telugu",
+        "text": "ఆంధ్రప్రదేశ్"
+      },
+      "historicalNames": [
+        "Trilinga Desha",
+        "Madras Presidency (part)"
+      ],
+      "population": "~49.6M (2011 post-bifurcation est.)",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 90.9%, Islam 7.3%, Christianity 1.4%",
+      "summary": [
+        "Stretching along India's southeastern Bay of Bengal coast, Andhra Pradesh blends fertile river deltas of the Krishna and Godavari with the rugged Eastern Ghats. It is the heartland of Telugu literature, Kuchipudi classical dance, and vibrant spicy coastal cuisine.",
+        "Known historically for maritime trade and Buddhist centers such as Amaravati, the state today balances major pilgrimage hubs like Tirupati with industrial ports including Visakhapatnam."
+      ],
+      "landmarks": [
+        {
+          "name": "Tirumala Venkateswara Temple",
+          "city": "Tirupati",
+          "lat": 13.6833,
+          "lon": 79.3472,
+          "description": "One of the world's most visited pilgrimage temples, perched across seven hills near Tirupati in classic Dravidian style.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",
+          "image": "assets/landmarks/tirumala-venkateswara-temple.jpg"
+        },
+        {
+          "name": "Borra Caves",
+          "city": "Visakhapatnam",
+          "lat": 18.2804,
+          "lon": 83.0384,
+          "cityId": "visakhapatnam",
+          "description": "Millions-of-years-old limestone karst caves in the Ananthagiri Hills adorned with dramatic stalactite and stalagmite formations.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Borra_Caves",
+          "image": "assets/landmarks/borra-caves.jpg"
+        },
+        {
+          "name": "Undavalli Caves",
+          "city": "Vijayawada",
+          "lat": 16.4969,
+          "lon": 80.5818,
+          "cityId": "vijayawada",
+          "description": "Fourth-to-fifth-century rock-cut sandstone cave temples near Vijayawada featuring a monumental reclining Vishnu sculpture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Undavalli_Caves",
+          "image": "assets/landmarks/undavalli-caves.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-andhra-pradesh.jpg"
+    },
+    {
+      "id": "arunachal-pradesh",
+      "topoName": "Arunachal Pradesh",
+      "name": "Arunachal Pradesh",
+      "shortName": "Arunachal",
+      "region": "northeast",
+      "capital": "itanagar",
+      "labelOffset": [
+        4,
+        -4
+      ],
+      "transliteration": "Aruṇācal Pradeś",
+      "devanagari": "अरुणाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "अरुणाचल प्रदेश"
+      },
+      "historicalNames": [
+        "NEFA (North-East Frontier Agency)"
+      ],
+      "population": "~1.4M (2011 census)",
+      "languages": [
+        "English",
+        "Nyishi",
+        "Adi",
+        "Monpa",
+        "Apatani",
+        "Hindi"
+      ],
+      "religions": "Christianity 30.3%, Hinduism 29.0%, Donyi-Polo & others 26.2%, Buddhism 11.8%",
+      "summary": [
+        "India's easternmost state, nicknamed the 'Land of the Dawn-Lit Mountains,' rises from Brahmaputra foothills into snowbound Eastern Himalayan passes. More than twenty major tribes preserve distinct languages, weaving traditions, and harvest festivals.",
+        "Home to the historic Tawang Monastery and high-altitude valleys like Ziro, Arunachal Pradesh is also one of the country's richest biodiversity hotspots."
+      ],
+      "landmarks": [
+        {
+          "name": "Tawang Monastery",
+          "city": "Tawang",
+          "lat": 27.5861,
+          "lon": 91.8594,
+          "description": "India's largest Buddhist monastery, founded in 1680 atop a Himalayan ridge overlooking the Tawang Chu valley.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tawang_Monastery",
+          "image": "assets/landmarks/tawang-monastery.jpg"
+        },
+        {
+          "name": "Ziro Valley",
+          "city": "Ziro",
+          "lat": 27.5949,
+          "lon": 93.8384,
+          "description": "High-altitude pine-ringed plateau home to the Apatani people, renowned for integrated wet-rice and fish farming.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ziro",
+          "image": "assets/landmarks/ziro-valley.jpg"
+        },
+        {
+          "name": "Sela Pass",
+          "city": "West Kameng",
+          "lat": 27.5035,
+          "lon": 92.1043,
+          "description": "Dramatic 4,170-meter mountain pass linking Tawang to the rest of Arunachal Pradesh amid alpine lakes and prayer flags.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sela_Pass",
+          "image": "assets/landmarks/sela-pass.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-arunachal-pradesh.jpg"
+    },
+    {
+      "id": "assam",
+      "topoName": "Assam",
+      "name": "Assam",
+      "shortName": "Assam",
+      "region": "northeast",
+      "capital": "guwahati",
+      "labelOffset": [
+        6,
+        -2
+      ],
+      "transliteration": "Asam",
+      "devanagari": "असम",
+      "localScript": {
+        "label": "Assamese",
+        "text": "অসম"
+      },
+      "historicalNames": [
+        "Kāmarūpa",
+        "Prāgjyotiṣapura",
+        "Ahom Kingdom"
+      ],
+      "population": "~31.2M (2011 census)",
+      "languages": [
+        "Assamese",
+        "Bengali",
+        "Bodo"
+      ],
+      "religions": "Hinduism 61.5%, Islam 34.2%, Christianity 3.7%",
+      "summary": [
+        "Anchored by the sweeping Brahmaputra River valley, Assam is the gateway to Northeast India. Lush tea gardens, river islands like Majuli, and monsoon floodplains define its geography and agricultural rhythm.",
+        "Historically ruled for six centuries by the Ahom dynasty, Assam maintains a distinctive cultural identity celebrated through Bihu festivals, Sattriya dance, silk weaving, and the conservation success of Kaziranga National Park."
+      ],
+      "landmarks": [
+        {
+          "name": "Kaziranga National Park",
+          "lat": 26.5775,
+          "lon": 93.1711,
+          "unesco": true,
+          "unescoYear": 1985,
+          "description": "UNESCO-listed Brahmaputra floodplain reserve harboring roughly two-thirds of the world's greater one-horned rhinoceroses.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+          "image": "assets/landmarks/kaziranga-national-park.jpg"
+        },
+        {
+          "name": "Manas Wildlife Sanctuary",
+          "lat": 26.6594,
+          "lon": 91.0011,
+          "unesco": true,
+          "unescoYear": 1985,
+          "description": "Biodiverse Himalayan foothill biosphere reserve and tiger sanctuary straddling the India–Bhutan border.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Manas_National_Park",
+          "image": "assets/landmarks/manas-wildlife-sanctuary.jpg"
+        },
+        {
+          "name": "Moidams (Ahom Mound-Burial System)",
+          "lat": 26.9472,
+          "lon": 94.8639,
+          "unesco": true,
+          "unescoYear": 2024,
+          "description": "Royal mound-burial vaults of the Tai-Ahom dynasty in Charaideo, inscribed as a UNESCO World Heritage Site in 2024.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Moidam",
+          "image": "assets/landmarks/moidams-ahom-mound-burial-system.jpg"
+        },
+        {
+          "name": "Kamakhya Temple",
+          "city": "Guwahati",
+          "lat": 26.1664,
+          "lon": 91.7055,
+          "cityId": "guwahati",
+          "description": "Revered Shakti Peetha perched on Nilachal Hill above Guwahati, central to Assamese tantric traditions and Ambubachi Mela.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+          "image": "assets/landmarks/kamakhya-temple.jpg"
+        },
+        {
+          "name": "Majuli River Island",
+          "city": "Majuli",
+          "lat": 26.9504,
+          "lon": 94.1657,
+          "description": "One of the world's largest river islands on the Brahmaputra, famed for Neo-Vaishnavite satra monasteries and mask-making.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Majuli",
+          "image": "assets/landmarks/majuli-river-island.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-assam.jpg"
+    },
+    {
+      "id": "bihar",
+      "topoName": "Bihar",
+      "name": "Bihar",
+      "shortName": "Bihar",
+      "region": "east",
+      "capital": "patna",
+      "transliteration": "Bihār",
+      "devanagari": "बिहार",
+      "localScript": {
+        "label": "Hindi / Maithili",
+        "text": "बिहार"
+      },
+      "historicalNames": [
+        "Magadha",
+        "Pāṭaliputra"
+      ],
+      "population": "~104.1M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Bhojpuri",
+        "Maithili",
+        "Magahi",
+        "Urdu"
+      ],
+      "religions": "Hinduism 82.7%, Islam 16.9%",
+      "summary": [
+        "Set across the fertile Gangetic plain in eastern India, Bihar was the cradle of ancient empires including the Maurya and Gupta dynasties. Both Buddhism and Jainism took deep root here, making it a global pilgrimage corridor.",
+        "Its living traditions include Mithila (Madhubani) painting, Chhath Puja on the riverbanks, and the legacy of Nalanda—one of the ancient world's great residential universities."
+      ],
+      "landmarks": [
+        {
+          "name": "Mahabodhi Temple Complex",
+          "city": "Bodh Gaya",
+          "lat": 24.6959,
+          "lon": 84.9914,
+          "unesco": true,
+          "unescoYear": 2002,
+          "cityId": "bodh-gaya",
+          "description": "Sacred Buddhist complex marking where Siddhartha Gautama attained enlightenment under the Bodhi Tree.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+          "image": "assets/landmarks/mahabodhi-temple-complex.jpg"
+        },
+        {
+          "name": "Nalanda Mahavihara Ruins",
+          "lat": 25.1357,
+          "lon": 85.4439,
+          "unesco": true,
+          "unescoYear": 2016,
+          "description": "Ruins of the ancient residential university (5th–12th century CE) that drew scholars from across Asia.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nalanda",
+          "image": "assets/landmarks/nalanda-mahavihara-ruins.jpg"
+        },
+        {
+          "name": "Golghar",
+          "city": "Patna",
+          "lat": 25.6207,
+          "lon": 85.1394,
+          "cityId": "patna",
+          "description": "Beehive-shaped 1786 granary on Patna's riverfront offering sweeping views across the Ganga plain.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Golghar",
+          "image": "assets/landmarks/golghar.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-bihar.jpg"
+    },
+    {
+      "id": "chandigarh",
+      "topoName": "Chandigarh",
+      "name": "Chandigarh",
+      "shortName": "Chandigarh",
+      "region": "north",
+      "capital": "chandigarh",
+      "hideLabelAtDefault": true,
+      "transliteration": "Caṇḍīgaṛh",
+      "devanagari": "चंडीगढ़",
+      "localScript": {
+        "label": "Punjabi (Gurmukhi)",
+        "text": "ਚੰਡੀਗੜ੍ਹ"
+      },
+      "historicalNames": [
+        "Designed post-Partition (1950s)"
+      ],
+      "population": "~1.06M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Punjabi",
+        "English"
+      ],
+      "religions": "Hinduism 80.8%, Sikhism 13.1%, Islam 4.9%",
+      "summary": [
+        "A union territory serving as the shared capital of both Punjab and Haryana, Chandigarh is India's most famous planned modernist city, laid out in numbered sectors by architect Le Corbusier.",
+        "Wide tree-lined boulevards, the UNESCO-listed Capitol Complex, and Sukhna Lake give it a distinctly orderly urban rhythm at the foothills of the Shivalik range."
+      ],
+      "landmarks": [
+        {
+          "name": "Capitol Complex (Le Corbusier)",
+          "city": "Chandigarh",
+          "lat": 30.758,
+          "lon": 76.8053,
+          "unesco": true,
+          "unescoYear": 2016,
+          "cityId": "chandigarh",
+          "description": "UNESCO-listed modernist civic ensemble in Sector 1 designed by Le Corbusier, including the Secretariat, High Court, and Open Hand.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+          "image": "assets/landmarks/capitol-complex-le-corbusier.jpg"
+        },
+        {
+          "name": "Rock Garden of Chandigarh",
+          "city": "Chandigarh",
+          "lat": 30.7525,
+          "lon": 76.8101,
+          "cityId": "chandigarh",
+          "description": "Sprawling sculpture park created secretly by Nek Chand entirely from recycled ceramics, bangles, and industrial waste.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rock_Garden_of_Chandigarh",
+          "image": "assets/landmarks/rock-garden-of-chandigarh.jpg"
+        },
+        {
+          "name": "Sukhna Lake",
+          "city": "Chandigarh",
+          "lat": 30.7421,
+          "lon": 76.8188,
+          "cityId": "chandigarh",
+          "description": "Rain-fed Shivalik foothill reservoir framing a quiet promenade and bird habitat on Chandigarh's northern edge.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sukhna_Lake",
+          "image": "assets/landmarks/sukhna-lake.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-chandigarh.jpg"
+    },
+    {
+      "id": "chhattisgarh",
+      "topoName": "Chhattisgarh",
+      "name": "Chhattisgarh",
+      "shortName": "Chhattisgarh",
+      "region": "central",
+      "capital": "raipur",
+      "labelOffset": [
+        -4,
+        6
+      ],
+      "transliteration": "Chattīsgaṛh",
+      "devanagari": "छत्तीसगढ़",
+      "localScript": {
+        "label": "Hindi / Chhattisgarhi",
+        "text": "छत्तीसगढ़"
+      },
+      "historicalNames": [
+        "Dakṣiṇa Kośala"
+      ],
+      "population": "~25.5M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Chhattisgarhi",
+        "Gondi"
+      ],
+      "religions": "Hinduism 93.2%, Islam 2.0%, Christianity 1.9%",
+      "summary": [
+        "Carved out of Madhya Pradesh in 2000, Chhattisgarh spans lush forested plateaus, river basins, and mineral-rich highlands in central India. Rice cultivation in the central plain earned it the nickname 'Rice Bowl of Central India.'",
+        "Its southern Bastar region is renowned for vibrant tribal craft traditions including bell-metal Dhokra casting, wooden carving, and dramatic waterfalls like Chitrakote."
+      ],
+      "landmarks": [
+        {
+          "name": "Chitrakote Falls",
+          "city": "Bastar",
+          "lat": 19.2072,
+          "lon": 81.7001,
+          "description": "Broad horseshoe waterfall on the Indravati River in Bastar, often called India's widest during the monsoon.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chitrakote_Falls",
+          "image": "assets/landmarks/chitrakote-falls.jpg"
+        },
+        {
+          "name": "Bhoramdeo Temple",
+          "city": "Kawardha",
+          "lat": 22.1157,
+          "lon": 81.1494,
+          "description": "Eleventh-century sandstone Shiva temple set amid the Maikal Hills, admired for finely carved Nagara sculpture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple",
+          "image": "assets/landmarks/bhoramdeo-temple.jpg"
+        },
+        {
+          "name": "Sirpur Archaeological Site",
+          "city": "Mahasamund",
+          "lat": 21.3418,
+          "lon": 82.1818,
+          "description": "Archaeological complex on the Mahanadi River preserving brick Buddhist viharas, Hindu shrines, and Jain ruins.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sirpur,_Chhattisgarh",
+          "image": "assets/landmarks/sirpur-archaeological-site.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-chhattisgarh.jpg"
+    },
+    {
+      "id": "dadra-nagar-haveli-daman-diu",
+      "topoName": "Dadra and Nagar Haveli and Daman and Diu",
+      "name": "Dadra & Nagar Haveli and Daman & Diu",
+      "shortName": "DNH & DD",
+      "region": "west",
+      "capital": "daman",
+      "hideLabelAtDefault": true,
+      "transliteration": "Dādarā aur Nagar Havelī tathā Daman aur Dīu",
+      "devanagari": "दादरा और नगर हवेली तथा दमन और दीव",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "દાદરા અને નગર હવેલી"
+      },
+      "historicalNames": [
+        "Estado da Índia (Portuguese territories)"
+      ],
+      "population": "~586K (2011 census)",
+      "languages": [
+        "Gujarati",
+        "Hindi",
+        "Marathi",
+        "Portuguese (heritage)"
+      ],
+      "religions": "Hinduism 92.4%, Islam 5.8%, Christianity 1.4%",
+      "summary": [
+        "Formed by merging two former Portuguese enclaves along the Arabian Sea and inland Western Ghats foothills in 2020, this western union territory blends coastal fortresses, quiet beaches, and forested tribal villages.",
+        "Daman and Diu preserve centuries-old Indo-Portuguese churches, sea forts, and pastel-colored streets surrounded by Gujarat."
+      ],
+      "landmarks": [
+        {
+          "name": "Diu Fort",
+          "city": "Diu",
+          "lat": 20.7141,
+          "lon": 70.996,
+          "description": "Sixteenth-century Portuguese coastal citadel surrounded on three sides by the Arabian Sea at the tip of Diu island.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Diu_Fort",
+          "image": "assets/landmarks/diu-fort.jpg"
+        },
+        {
+          "name": "St. Jerome Fort",
+          "city": "Daman",
+          "lat": 20.4139,
+          "lon": 72.8336,
+          "cityId": "daman",
+          "description": "Compact Portuguese-era stone fortification in Nani Daman housing the historic Church of Our Lady of the Sea.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Fort_of_St._Jerome"
+        }
+      ],
+      "coverImage": "assets/covers/state-dadra-nagar-haveli-daman-diu.jpg"
+    },
+    {
+      "id": "delhi",
+      "topoName": "Delhi",
+      "name": "Delhi (NCT)",
+      "shortName": "Delhi",
+      "region": "north",
+      "capital": "delhi",
+      "hideLabelAtDefault": true,
+      "transliteration": "Dillī (Rāṣṭrīya Rājadhānī Kṣetra)",
+      "devanagari": "दिल्ली",
+      "localScript": {
+        "label": "Urdu",
+        "text": "دہلی"
+      },
+      "historicalNames": [
+        "Indraprastha",
+        "Shahjahanabad",
+        "Imperial Delhi"
+      ],
+      "population": "~16.8M NCT / ~32M NCR metro",
+      "languages": [
+        "Hindi",
+        "Punjabi",
+        "Urdu",
+        "English"
+      ],
+      "religions": "Hinduism 81.7%, Islam 12.9%, Sikhism 3.4%, Jainism 1.1%",
+      "summary": [
+        "Sitting on the banks of the Yamuna River, the National Capital Territory of Delhi has served as the seat of empires for over a millennium—from the Delhi Sultanate and Mughals to British India and the modern Republic.",
+        "Its urban fabric pairs the dense lanes and culinary heritage of Old Delhi (Shahjahanabad) with the broad ceremonial avenues of Lutyens' New Delhi, three UNESCO World Heritage Sites, and a bustling modern metro network."
+      ],
+      "landmarks": [
+        {
+          "name": "Red Fort Complex",
+          "city": "New Delhi",
+          "lat": 28.6562,
+          "lon": 77.241,
+          "unesco": true,
+          "unescoYear": 2007,
+          "cityId": "delhi",
+          "description": "Red sandstone imperial citadel built by Shah Jahan in 1648, anchoring Old Delhi's Mughal street grid.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Red_Fort",
+          "image": "assets/landmarks/red-fort-complex.jpg"
+        },
+        {
+          "name": "Qutub Minar & Monuments",
+          "city": "New Delhi",
+          "lat": 28.5245,
+          "lon": 77.1855,
+          "unesco": true,
+          "unescoYear": 1993,
+          "cityId": "delhi",
+          "description": "Soaring 72.5-meter fluted sandstone victory tower begun in 1199, surrounded by early Sultanate monuments.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Qutb_Minar",
+          "image": "assets/landmarks/qutub-minar-monuments.jpg"
+        },
+        {
+          "name": "Humayun's Tomb",
+          "city": "New Delhi",
+          "lat": 28.5933,
+          "lon": 77.2507,
+          "unesco": true,
+          "unescoYear": 1993,
+          "cityId": "delhi",
+          "description": "First grand Mughal garden-tomb in India (1570), directly inspiring the architectural blueprint of the Taj Mahal.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+          "image": "assets/landmarks/humayun-s-tomb.jpg"
+        },
+        {
+          "name": "Red Fort (Lal Qila)",
+          "city": "New Delhi",
+          "lat": 28.6562,
+          "lon": 77.241,
+          "cityId": "delhi",
+          "description": "Red sandstone imperial citadel built by Shah Jahan in 1648, anchoring Old Delhi's Mughal street grid.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Red_Fort",
+          "image": "assets/landmarks/red-fort-complex.jpg"
+        },
+        {
+          "name": "India Gate",
+          "city": "New Delhi",
+          "lat": 28.6129,
+          "lon": 77.2295,
+          "cityId": "delhi",
+          "description": "42-meter sandstone war memorial anchoring the ceremonial axis of Lutyens' New Delhi.",
+          "wikipedia": "https://en.wikipedia.org/wiki/India_Gate",
+          "image": "assets/landmarks/india-gate.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-delhi.jpg"
+    },
+    {
+      "id": "goa",
+      "topoName": "Goa",
+      "name": "Goa",
+      "shortName": "Goa",
+      "region": "west",
+      "capital": "panaji",
+      "labelOffset": [
+        -18,
+        2
+      ],
+      "transliteration": "Govā",
+      "devanagari": "गोवा",
+      "localScript": {
+        "label": "Konkani",
+        "text": "गोंय"
+      },
+      "historicalNames": [
+        "Gomantaka",
+        "Velha Goa (Portuguese India)"
+      ],
+      "population": "~1.46M (2011 census)",
+      "languages": [
+        "Konkani",
+        "Marathi",
+        "English",
+        "Hindi"
+      ],
+      "religions": "Hinduism 66.1%, Christianity 25.1%, Islam 8.3%",
+      "summary": [
+        "India's smallest state by area occupies a lush strip of the Konkan coast between the Western Ghats and the Arabian Sea. Centuries of Portuguese rule layered baroque churches, azulejo tiles, and distinctive cuisine atop ancient Konkani roots.",
+        "Beyond its beaches, Goa's interior harbors spice plantations, laterite temples, quiet river islands, and historic Latin Quarter neighborhoods in Panaji."
+      ],
+      "landmarks": [
+        {
+          "name": "Churches and Convents of Goa",
+          "lat": 15.5009,
+          "lon": 73.9116,
+          "unesco": true,
+          "unescoYear": 1986,
+          "city": "Panaji",
+          "cityId": "panaji",
+          "description": "UNESCO ensemble in Old Goa led by the Basilica of Bom Jesus, showcasing Baroque and Manueline architecture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa",
+          "image": "assets/landmarks/churches-and-convents-of-goa.jpg"
+        },
+        {
+          "name": "Basilica of Bom Jesus",
+          "city": "Old Goa",
+          "lat": 15.5009,
+          "lon": 73.9116,
+          "description": "Notable landmark (Basilica of Bom Jesus) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus",
+          "image": "assets/landmarks/basilica-of-bom-jesus.jpg"
+        },
+        {
+          "name": "Dudhsagar Falls",
+          "city": "Sonaulim",
+          "lat": 15.3144,
+          "lon": 74.3143,
+          "description": "Four-tiered waterfall cascading 310 meters through the forested Western Ghats along the Goa–Karnataka border.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dudhsagar_Falls",
+          "image": "assets/landmarks/dudhsagar-falls.jpg"
+        },
+        {
+          "name": "Fort Aguada",
+          "city": "Candolim",
+          "lat": 15.492,
+          "lon": 73.7737,
+          "description": "Well-preserved 17th-century Portuguese laterite fort and lighthouse guarding the Mandovi estuary.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Fort_Aguada",
+          "image": "assets/landmarks/fort-aguada.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-goa.jpg"
+    },
+    {
+      "id": "gujarat",
+      "topoName": "Gujarat",
+      "name": "Gujarat",
+      "shortName": "Gujarat",
+      "region": "west",
+      "capital": "ahmedabad",
+      "labelOffset": [
+        -8,
+        4
+      ],
+      "transliteration": "Gujarāt",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Gurjaradeśa",
+        "Saurashtra / Kathiawar"
+      ],
+      "population": "~60.4M (2011 census)",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers.",
+        "Steeped in Indus Valley archaeology (Lothal, Dholavira), stepwell architecture, Jain pilgrimage towns, and Mahatma Gandhi's legacy, Gujarat is equally famed for its textiles, vegetarian thali cuisine, and mercantile heritage."
+      ],
+      "landmarks": [
+        {
+          "name": "Rani ki Vav (Queen's Stepwell)",
+          "lat": 23.8589,
+          "lon": 72.1017,
+          "unesco": true,
+          "unescoYear": 2014,
+          "description": "Intricately sculpted seven-story subterranean stepwell in Patan built as an inverted temple in the 11th century.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+          "image": "assets/landmarks/rani-ki-vav-queen-s-stepwell.jpg"
+        },
+        {
+          "name": "Historic City of Ahmadabad",
+          "city": "Ahmedabad",
+          "lat": 23.0225,
+          "lon": 72.587,
+          "unesco": true,
+          "unescoYear": 2017,
+          "cityId": "ahmedabad",
+          "description": "India's first UNESCO World Heritage City, celebrated for its walled pol housing clusters and Indo-Islamic mosques.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Historic_City_of_Ahmadabad",
+          "image": "assets/landmarks/historic-city-of-ahmadabad.jpg"
+        },
+        {
+          "name": "Champaner-Pavagadh Park",
+          "lat": 22.4856,
+          "lon": 73.5326,
+          "unesco": true,
+          "unescoYear": 2004,
+          "description": "UNESCO archaeological park uniting prehistoric hill sites, Sultanate mosques, and Kalika Mata temple.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Champaner-Pavagadh_Archaeological_Park",
+          "image": "assets/landmarks/champaner-pavagadh-park.jpg"
+        },
+        {
+          "name": "Dholavira (Harappan City)",
+          "lat": 23.8867,
+          "lon": 70.2125,
+          "unesco": true,
+          "unescoYear": 2021,
+          "description": "Remarkably planned Harappan metropolis in the Rann of Kutch featuring advanced stone water-harvesting reservoirs.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dholavira",
+          "image": "assets/landmarks/dholavira-harappan-city.jpg"
+        },
+        {
+          "name": "Great Rann of Kutch",
+          "city": "Kutch",
+          "lat": 23.7337,
+          "lon": 69.8597,
+          "description": "Vast seasonal salt desert stretching across northern Gujarat, transformed into a blinding white expanse after monsoon.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Great_Rann_of_Kutch",
+          "image": "assets/landmarks/great-rann-of-kutch.jpg"
+        },
+        {
+          "name": "Gir National Park",
+          "city": "Junagadh",
+          "lat": 21.1243,
+          "lon": 70.8242,
+          "description": "Dry deciduous forest and scrubland serving as the last wild refuge of the Asiatic lion.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gir_National_Park",
+          "image": "assets/landmarks/gir-national-park.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-gujarat.jpg"
+    },
+    {
+      "id": "haryana",
+      "topoName": "Haryana",
+      "name": "Haryana",
+      "shortName": "Haryana",
+      "region": "north",
+      "capital": "chandigarh",
+      "labelOffset": [
+        -8,
+        2
+      ],
+      "transliteration": "Hariyāṇā",
+      "devanagari": "हरियाणा",
+      "localScript": {
+        "label": "Hindi / Haryanvi",
+        "text": "हरियाणा"
+      },
+      "historicalNames": [
+        "Brahmāvarta",
+        "Punjab (pre-1966)"
+      ],
+      "population": "~25.4M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Haryanvi",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 87.5%, Islam 7.0%, Sikhism 4.9%",
+      "summary": [
+        "Wrapping around three sides of Delhi, Haryana lies across the historic plains of the Indo-Gangetic divide. Sites such as Kurukshetra and Rakhigarhi tie the state to both ancient epics and the Indus Valley Civilization.",
+        "One of India's leading agricultural states since the Green Revolution, Haryana also hosts fast-growing technology and manufacturing hubs such as Gurugram inside the National Capital Region."
+      ],
+      "landmarks": [
+        {
+          "name": "Brahma Sarovar",
+          "city": "Kurukshetra",
+          "lat": 29.9695,
+          "lon": 76.8266,
+          "description": "Ancient monumental water tank in Kurukshetra revered in Hindu tradition and illuminated during solar eclipses.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Brahma_Sarovar",
+          "image": "assets/landmarks/brahma-sarovar.jpg"
+        },
+        {
+          "name": "Rakhigarhi Indus Site",
+          "city": "Hisar",
+          "lat": 29.2903,
+          "lon": 76.1124,
+          "description": "One of the largest known Indus Valley Civilization settlements, revealing urban planning and craft workshops.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rakhigarhi",
+          "image": "assets/landmarks/rakhigarhi-indus-site.jpg"
+        },
+        {
+          "name": "Pinjore Gardens",
+          "city": "Panchkula",
+          "lat": 30.7939,
+          "lon": 76.9144,
+          "description": "Seven-terraced 17th-century Mughal garden complex in the Shivalik foothills near Chandigarh.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yadavindra_Gardens",
+          "image": "assets/landmarks/pinjore-gardens.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-haryana.jpg"
+    },
+    {
+      "id": "himachal-pradesh",
+      "topoName": "Himachal Pradesh",
+      "name": "Himachal Pradesh",
+      "shortName": "Himachal",
+      "region": "north",
+      "capital": "shimla",
+      "transliteration": "Himācal Pradeś",
+      "devanagari": "हिमाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi / Pahari",
+        "text": "हिमाचल प्रदेश"
+      },
+      "historicalNames": [
+        "Punjab Hill States"
+      ],
+      "population": "~6.9M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Pahari",
+        "Kangri",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 95.2%, Islam 2.2%, Buddhism 1.1%",
+      "summary": [
+        "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain.",
+        "Colonial hill stations such as Shimla, Tibetan Buddhist centers around Dharamshala, and mountain temples give the state a serene blend of Pahari and Himalayan cultures."
+      ],
+      "landmarks": [
+        {
+          "name": "Great Himalayan National Park",
+          "lat": 31.7376,
+          "lon": 77.5236,
+          "unesco": true,
+          "unescoYear": 2014,
+          "description": "UNESCO alpine park spanning deep river valleys, glaciers, and endangered fauna like the snow leopard.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Great_Himalayan_National_Park",
+          "image": "assets/landmarks/great-himalayan-national-park.jpg"
+        },
+        {
+          "name": "Kalka–Shimla Railway",
+          "city": "Shimla",
+          "lat": 31.1048,
+          "lon": 77.1734,
+          "unesco": true,
+          "unescoYear": 2008,
+          "cityId": "shimla",
+          "description": "Narrow-gauge mountain railway climbing 1,400 meters over 102 tunnels and stone viaducts to Shimla.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kalka%E2%80%93Shimla_railway",
+          "image": "assets/landmarks/kalka-shimla-railway.jpg"
+        },
+        {
+          "name": "Key Monastery",
+          "city": "Spiti Valley",
+          "lat": 32.2977,
+          "lon": 78.0119,
+          "description": "Thousand-year-old hilltop Tibetan Buddhist monastery perched above the stark Spiti River valley.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Key_Monastery",
+          "image": "assets/landmarks/key-monastery.jpg"
+        },
+        {
+          "name": "The Ridge & Christ Church",
+          "city": "Shimla",
+          "lat": 31.1044,
+          "lon": 77.1757,
+          "cityId": "shimla",
+          "description": "Neo-Gothic 1857 hilltop church overlooking Shimla's Ridge, one of North India's oldest churches.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+          "image": "assets/landmarks/the-ridge-christ-church.jpg"
+        },
+        {
+          "name": "Hadimba Devi Temple",
+          "city": "Manali",
+          "lat": 32.2484,
+          "lon": 77.1806,
+          "description": "Distinctive four-tiered pagoda-style wooden temple set amid giant deodar cedars in Manali.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple",
+          "image": "assets/landmarks/hadimba-devi-temple.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-himachal-pradesh.jpg"
+    },
+    {
+      "id": "jammu-kashmir",
+      "topoName": "Jammu and Kashmir",
+      "name": "Jammu & Kashmir",
+      "shortName": "J&K",
+      "region": "north",
+      "capital": "srinagar",
+      "transliteration": "Jammū aur Kaśmīr",
+      "devanagari": "जम्मू और कश्मीर",
+      "localScript": {
+        "label": "Urdu",
+        "text": "جموں و کشمیر"
+      },
+      "historicalNames": [
+        "Kāśmīra"
+      ],
+      "population": "~12.5M (2011 combined UT region)",
+      "languages": [
+        "Kashmiri",
+        "Dogri",
+        "Urdu",
+        "Hindi"
+      ],
+      "religions": "Islam 68.3%, Hinduism 28.4%, Sikhism 1.9%",
+      "summary": [
+        "Celebrated for centuries for the alpine Vale of Kashmir, Jammu and Kashmir unites two distinct geographic zones: the sub-tropical plains and foothills of Jammu, and the snow-ringed basin of Srinagar and the Jhelum River.",
+        "Its craft traditions—Pashmina weaving, walnut wood carving, papier-mâché, and saffron cultivation—sit alongside Mughal gardens, wooden houseboats, and revered Hindu and Sufi shrines."
+      ],
+      "landmarks": [
+        {
+          "name": "Dal Lake & Houseboats",
+          "city": "Srinagar",
+          "lat": 34.1112,
+          "lon": 74.8685,
+          "cityId": "srinagar",
+          "description": "Iconic urban alpine lake in Srinagar framed by Zabarwan peaks, cedar houseboats, and floating gardens.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dal_Lake",
+          "image": "assets/landmarks/dal-lake-houseboats.jpg"
+        },
+        {
+          "name": "Shalimar Bagh",
+          "city": "Srinagar",
+          "lat": 34.1492,
+          "lon": 74.8728,
+          "cityId": "srinagar",
+          "description": "Terraced Mughal pleasure garden built by Emperor Jahangir along Dal Lake's eastern shore.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shalimar_Bagh,_Srinagar",
+          "image": "assets/landmarks/shalimar-bagh.jpg"
+        },
+        {
+          "name": "Vaishno Devi Temple",
+          "city": "Katra",
+          "lat": 33.0308,
+          "lon": 74.949,
+          "description": "Mountain cave shrine high in the Trikuta Hills, among India's most visited pilgrimage trails.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vaishno_Devi"
+        }
+      ],
+      "coverImage": "assets/covers/state-jammu-kashmir.jpg"
+    },
+    {
+      "id": "jharkhand",
+      "topoName": "Jharkhand",
+      "name": "Jharkhand",
+      "shortName": "Jharkhand",
+      "region": "east",
+      "capital": "ranchi",
+      "transliteration": "Jhārkhaṇḍ",
+      "devanagari": "झारखंड",
+      "localScript": {
+        "label": "Ol Chiki (Santali)",
+        "text": "ᱡᱷᱟᱨᱠᱷᱚᱸᱰ"
+      },
+      "historicalNames": [
+        "Chota Nagpur Plateau",
+        "Bihar (pre-2000)"
+      ],
+      "population": "~33.0M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Santali",
+        "Bengali",
+        "Nagpuri",
+        "Mundari"
+      ],
+      "religions": "Hinduism 67.8%, Islam 14.5%, Sarna & others 12.8%, Christianity 4.3%",
+      "summary": [
+        "Situated on the forested Chota Nagpur Plateau in eastern India, Jharkhand—literally 'Land of Forests'—contains rich mineral reserves, rolling hills, waterfalls, and deep Sal forests.",
+        "Home to large Adivasi communities including the Santal, Munda, and Oraon peoples, the state balances rich ecological and tribal heritage with early industrial hubs such as Jamshedpur."
+      ],
+      "landmarks": [
+        {
+          "name": "Hundru Falls",
+          "city": "Ranchi",
+          "lat": 23.4501,
+          "lon": 85.6669,
+          "cityId": "ranchi",
+          "description": "Dramatic 98-meter cascade where the Subarnarekha River drops off the Chota Nagpur Plateau edge.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hundru_Falls",
+          "image": "assets/landmarks/hundru-falls.jpg"
+        },
+        {
+          "name": "Baidyanath Dham",
+          "city": "Deoghar",
+          "lat": 24.4925,
+          "lon": 86.7,
+          "description": "Revered Jyotirlinga temple complex in Deoghar attracting millions of pilgrims during Shravan.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Baidyanath_Temple",
+          "image": "assets/landmarks/baidyanath-dham.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-jharkhand.jpg"
+    },
+    {
+      "id": "karnataka",
+      "topoName": "Karnataka",
+      "name": "Karnataka",
+      "shortName": "Karnataka",
+      "region": "south",
+      "capital": "bengaluru",
+      "labelOffset": [
+        -4,
+        6
+      ],
+      "transliteration": "Karnāṭaka",
+      "devanagari": "कर्नाटक",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಕರ್ನಾಟಕ"
+      },
+      "historicalNames": [
+        "Mysore State (pre-1973)",
+        "Karnata"
+      ],
+      "population": "~61.1M (2011 census)",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi.",
+        "Centuries of Chalukya, Hoysala, and Vijayanagara patronage left behind intricate temple sculpture, while modern Bengaluru has established Karnataka as India's premier technology and research center."
+      ],
+      "landmarks": [
+        {
+          "name": "Group of Monuments at Hampi",
+          "city": "Hampi",
+          "lat": 15.335,
+          "lon": 76.46,
+          "unesco": true,
+          "unescoYear": 1986,
+          "cityId": "hampi",
+          "description": "Monumental boulder-strewn capital of the 14th–16th century Vijayanagara Empire along the Tungabhadra River.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hampi",
+          "image": "assets/landmarks/group-of-monuments-at-hampi.jpg"
+        },
+        {
+          "name": "Group of Monuments at Pattadakal",
+          "lat": 15.9481,
+          "lon": 75.8167,
+          "unesco": true,
+          "unescoYear": 1987,
+          "description": "UNESCO temple complex showcasing harmonious Chalukya blending of northern Nagara and southern Dravidian styles.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pattadakal",
+          "image": "assets/landmarks/group-of-monuments-at-pattadakal.jpg"
+        },
+        {
+          "name": "Sacred Ensembles of the Hoysalas",
+          "lat": 13.213,
+          "lon": 75.9946,
+          "unesco": true,
+          "unescoYear": 2023,
+          "description": "Intricately star-planned 12th–13th century soapstone temples at Belur, Halebidu, and Somanathapura.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sacred_Ensembles_of_the_Hoysalas",
+          "image": "assets/landmarks/sacred-ensembles-of-the-hoysalas.jpg"
+        },
+        {
+          "name": "Virupaksha Temple",
+          "city": "Hampi",
+          "lat": 15.335,
+          "lon": 76.46,
+          "cityId": "hampi",
+          "description": "Notable landmark (Virupaksha Temple) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Virupaksha_Temple",
+          "image": "assets/landmarks/virupaksha-temple.jpg"
+        },
+        {
+          "name": "Mysore Palace",
+          "city": "Mysuru",
+          "lat": 12.3052,
+          "lon": 76.6552,
+          "cityId": "mysuru",
+          "description": "Opulent Indo-Saracenic royal residence in Mysuru illuminated by nearly 100,000 bulbs on Sunday evenings.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mysore_Palace",
+          "image": "assets/landmarks/mysore-palace.jpg"
+        },
+        {
+          "name": "Hoysaleswara Temple",
+          "city": "Halebidu",
+          "lat": 13.213,
+          "lon": 75.9946,
+          "description": "Notable landmark (Hoysaleswara Temple) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hoysaleswara_Temple",
+          "image": "assets/landmarks/hoysaleswara-temple.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-karnataka.jpg"
+    },
+    {
+      "id": "kerala",
+      "topoName": "Kerala",
+      "name": "Kerala",
+      "shortName": "Kerala",
+      "region": "south",
+      "capital": "thiruvananthapuram",
+      "labelOffset": [
+        -18,
+        4
+      ],
+      "transliteration": "Kēraḷa",
+      "devanagari": "केरल",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കേരളം"
+      },
+      "historicalNames": [
+        "Malabar",
+        "Travancore & Cochin"
+      ],
+      "population": "~33.4M (2011 census)",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators.",
+        "Millennia of Indian Ocean spice trade created a deeply pluralistic society, home to ancient Jewish synagogues, early Christian churches, historic mosques, Kathakali dance-drama, and distinctive coconut-rich cuisine."
+      ],
+      "landmarks": [
+        {
+          "name": "Western Ghats (Nilgiri–Periyar)",
+          "lat": 9.4622,
+          "lon": 77.2368,
+          "unesco": true,
+          "unescoYear": 2012,
+          "description": "Ancient mountain chain recognized as a UNESCO biodiversity hotspot older than the Himalayas.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Western_Ghats",
+          "image": "assets/landmarks/western-ghats-nilgiri-periyar.jpg"
+        },
+        {
+          "name": "Alleppey Backwaters",
+          "city": "Alappuzha",
+          "lat": 9.4981,
+          "lon": 76.3388,
+          "description": "Serene labyrinth of palm-lined lagoons, canals, and lakes explored aboard traditional kettuvallam houseboats.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kerala_backwaters",
+          "image": "assets/landmarks/alleppey-backwaters.jpg"
+        },
+        {
+          "name": "Chinese Fishing Nets",
+          "city": "Kochi",
+          "lat": 9.9679,
+          "lon": 76.2428,
+          "cityId": "kochi",
+          "description": "Cantilevered shore-operated fishing rigs lining Fort Kochi, introduced through medieval Indian Ocean trade.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chinese_fishing_nets",
+          "image": "assets/landmarks/chinese-fishing-nets.jpg"
+        },
+        {
+          "name": "Padmanabhaswamy Temple",
+          "city": "Thiruvananthapuram",
+          "lat": 8.4828,
+          "lon": 76.9435,
+          "cityId": "thiruvananthapuram",
+          "description": "Historic Travancore temple in Thiruvananthapuram blending Kerala and Dravidian architectural forms.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+          "image": "assets/landmarks/padmanabhaswamy-temple.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-kerala.jpg"
+    },
+    {
+      "id": "ladakh",
+      "topoName": "Ladakh",
+      "name": "Ladakh",
+      "shortName": "Ladakh",
+      "region": "north",
+      "capital": "leh",
+      "transliteration": "Laddākh",
+      "devanagari": "लद्दाख",
+      "localScript": {
+        "label": "Tibetan (Bhoti)",
+        "text": "ལ་དྭགས"
+      },
+      "historicalNames": [
+        "Maryul",
+        "Little Tibet"
+      ],
+      "population": "~274K (2011 census)",
+      "languages": [
+        "Ladakhi",
+        "Tibetan",
+        "Hindi",
+        "Urdu",
+        "Balti"
+      ],
+      "religions": "Islam 46.4%, Buddhism 39.7%, Hinduism 12.1%",
+      "summary": [
+        "India's highest-altitude union territory occupies the trans-Himalayan rain shadow of the Karakoram and Zanskar ranges. Stark ochre valleys, glacial lakes like Pangong Tso, and crisp high-altitude skies define its dramatic terrain.",
+        "Long positioned along ancient Silk Route branches between Tibet, Central Asia, and Kashmir, Ladakh is renowned for cliffside Buddhist monasteries, vibrant masked Tsechu festivals, and resilient oasis agriculture."
+      ],
+      "landmarks": [
+        {
+          "name": "Pangong Tso Lake",
+          "city": "Changthang",
+          "lat": 33.7595,
+          "lon": 78.6674,
+          "description": "High-altitude endorheic salt lake shifting between cobalt, teal, and violet hues at 4,225 meters.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pangong_Tso",
+          "image": "assets/landmarks/pangong-tso-lake.jpg"
+        },
+        {
+          "name": "Thiksey Monastery",
+          "city": "Leh",
+          "lat": 34.0566,
+          "lon": 77.6666,
+          "cityId": "leh",
+          "description": "Twelve-story tiered Tibetan Buddhist monastery mirroring the layout of Lhasa's Potala Palace.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thiksey_Monastery",
+          "image": "assets/landmarks/thiksey-monastery.jpg"
+        },
+        {
+          "name": "Leh Palace",
+          "city": "Leh",
+          "lat": 34.166,
+          "lon": 77.5861,
+          "cityId": "leh",
+          "description": "Seventeenth-century nine-story mud-brick royal palace looming dramatically above Leh's old town.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Leh_Palace",
+          "image": "assets/landmarks/leh-palace.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-ladakh.jpg"
+    },
+    {
+      "id": "lakshadweep",
+      "topoName": "Lakshadweep",
+      "name": "Lakshadweep",
+      "shortName": "Lakshadweep",
+      "region": "south",
+      "capital": "kavaratti",
+      "labelOffset": [
+        -20,
+        10
+      ],
+      "transliteration": "Lakṣadvīp",
+      "devanagari": "लक्षद्वीप",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "ലക്ഷദ്വീപ്"
+      },
+      "historicalNames": [
+        "Laccadive, Minicoy & Amindivi Islands"
+      ],
+      "population": "~64K (2011 census)",
+      "languages": [
+        "Malayalam",
+        "Mahl (Minicoy)"
+      ],
+      "religions": "Islam 96.6%, Hinduism 2.8%",
+      "summary": [
+        "An archipelago of 36 coral atolls and islets scattered across the Arabian Sea west of Kerala, Lakshadweep features shallow turquoise lagoons, white sandbars, and fragile marine ecosystems.",
+        "Only ten islands are inhabited, with traditional livelihoods centered on coconut cultivation, tuna fishing, and coir craft."
+      ],
+      "landmarks": [
+        {
+          "name": "Bangaram Atoll",
+          "city": "Bangaram",
+          "lat": 10.9375,
+          "lon": 72.2881,
+          "description": "Uninhabited coral atoll ringed by shallow turquoise lagoon waters in the Arabian Sea.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bangaram_Atoll"
+        },
+        {
+          "name": "Minicoy Lighthouse",
+          "city": "Minicoy",
+          "lat": 8.2683,
+          "lon": 73.0226,
+          "description": "Historic 1885 British-built lighthouse guiding ships across the Nine Degree Channel.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Minicoy_Island",
+          "image": "assets/landmarks/minicoy-lighthouse.jpg"
+        }
+      ]
+    },
+    {
+      "id": "madhya-pradesh",
+      "topoName": "Madhya Pradesh",
+      "name": "Madhya Pradesh",
+      "shortName": "Madhya Pradesh",
+      "region": "central",
+      "capital": "bhopal",
+      "transliteration": "Madhya Pradeś",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Avanti",
+        "Malwa",
+        "Central Provinces"
+      ],
+      "population": "~72.6M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh.",
+        "Its extraordinary architectural heritage spans prehistoric rock shelters at Bhimbetka, the Buddhist stupas of Sanchi, the intricately carved temples of Khajuraho, and the fort-palace complexes of Gwalior, Orchha, and Mandu."
+      ],
+      "landmarks": [
+        {
+          "name": "Great Stupa at Sanchi",
+          "lat": 23.4793,
+          "lon": 77.7399,
+          "unesco": true,
+          "unescoYear": 1989,
+          "description": "Oldest surviving stone Buddhist stupa ensemble in India, originally commissioned by Emperor Ashoka.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sanchi",
+          "image": "assets/landmarks/great-stupa-at-sanchi.jpg"
+        },
+        {
+          "name": "Khajuraho Group of Monuments",
+          "city": "Khajuraho",
+          "lat": 24.8318,
+          "lon": 79.9199,
+          "unesco": true,
+          "unescoYear": 1986,
+          "cityId": "khajuraho",
+          "description": "Medieval Chandela sandstone temples celebrated for soaring spires and exquisitely carved sculpture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+          "image": "assets/landmarks/khajuraho-group-of-monuments.jpg"
+        },
+        {
+          "name": "Rock Shelters of Bhimbetka",
+          "lat": 22.9372,
+          "lon": 77.6124,
+          "unesco": true,
+          "unescoYear": 2003,
+          "description": "UNESCO sandstone rock shelters preserving prehistoric cave paintings dating back tens of thousands of years.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+          "image": "assets/landmarks/rock-shelters-of-bhimbetka.jpg"
+        },
+        {
+          "name": "Bhimbetka Rock Shelters",
+          "city": "Raisen",
+          "lat": 22.9372,
+          "lon": 77.6124,
+          "description": "UNESCO sandstone rock shelters preserving prehistoric cave paintings dating back tens of thousands of years.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+          "image": "assets/landmarks/rock-shelters-of-bhimbetka.jpg"
+        },
+        {
+          "name": "Gwalior Fort",
+          "city": "Gwalior",
+          "lat": 26.2313,
+          "lon": 78.1695,
+          "description": "Towering hilltop citadel admired for its bright blue-tiled Man Singh Palace and ancient rock-cut statues.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gwalior_Fort",
+          "image": "assets/landmarks/gwalior-fort.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-madhya-pradesh.jpg"
+    },
+    {
+      "id": "maharashtra",
+      "topoName": "Maharashtra",
+      "name": "Maharashtra",
+      "shortName": "Maharashtra",
+      "region": "west",
+      "capital": "mumbai",
+      "labelOffset": [
+        0,
+        4
+      ],
+      "transliteration": "Mahārāṣṭra",
+      "devanagari": "महाराष्ट्र",
+      "localScript": {
+        "label": "Marathi",
+        "text": "महाराष्ट्र"
+      },
+      "historicalNames": [
+        "Bombay Presidency (part)",
+        "Dakṣiṇāpatha"
+      ],
+      "population": "~112.4M (2011 census)",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry.",
+        "It boasts world-renowned rock-cut cave sanctuaries at Ajanta and Ellora, hill forts linked to the Maratha Empire, vibrant Marathi literary and theater traditions, and dynamic urban centers anchored by Mumbai and Pune."
+      ],
+      "landmarks": [
+        {
+          "name": "Ajanta Caves",
+          "lat": 20.5519,
+          "lon": 75.7033,
+          "unesco": true,
+          "unescoYear": 1983,
+          "city": "Chhatrapati Sambhajinagar",
+          "cityId": "sambhajinagar",
+          "description": "Thirty rock-cut Buddhist cave sanctuaries carved into a horseshoe gorge, famed for luminous ancient murals.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ajanta_Caves",
+          "image": "assets/landmarks/ajanta-caves.jpg"
+        },
+        {
+          "name": "Ellora Caves",
+          "lat": 20.0268,
+          "lon": 75.178,
+          "unesco": true,
+          "unescoYear": 1983,
+          "city": "Chhatrapati Sambhajinagar",
+          "cityId": "sambhajinagar",
+          "description": "Monumental rock-cut complex uniting Buddhist, Hindu, and Jain shrines, crowned by the monolithic Kailasa Temple.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves"
+        },
+        {
+          "name": "Elephanta Caves",
+          "city": "Mumbai",
+          "lat": 18.9633,
+          "lon": 72.9315,
+          "unesco": true,
+          "unescoYear": 1987,
+          "cityId": "mumbai",
+          "description": "Island basalt cave temples off Mumbai centered on a colossal three-headed Trimurti Shiva sculpture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Elephanta_Caves",
+          "image": "assets/landmarks/elephanta-caves.jpg"
+        },
+        {
+          "name": "Chhatrapati Shivaji Maharaj Terminus",
+          "city": "Mumbai",
+          "lat": 18.9398,
+          "lon": 72.8355,
+          "unesco": true,
+          "unescoYear": 2004,
+          "cityId": "mumbai",
+          "description": "Grand Victorian Gothic–Indo-Saracenic railway station completed in 1887, still a bustling commuter hub.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus",
+          "image": "assets/landmarks/chhatrapati-shivaji-maharaj-terminus.jpg"
+        },
+        {
+          "name": "Victorian Gothic & Art Deco Ensembles",
+          "city": "Mumbai",
+          "lat": 18.9296,
+          "lon": 72.8295,
+          "unesco": true,
+          "unescoYear": 2018,
+          "cityId": "mumbai",
+          "description": "UNESCO cluster pairing 19th-century neo-Gothic civic landmarks with sweeping 1930s Art Deco facades.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Victorian_Gothic_and_Art_Deco_Ensembles_of_Mumbai",
+          "image": "assets/landmarks/victorian-gothic-art-deco-ensembles.jpg"
+        },
+        {
+          "name": "Gateway of India",
+          "city": "Mumbai",
+          "lat": 18.922,
+          "lon": 72.8347,
+          "cityId": "mumbai",
+          "description": "Basalt triumphal arch overlooking the Arabian Sea built in 1924 to commemorate the 1911 royal visit.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gateway_of_India",
+          "image": "assets/landmarks/gateway-of-india.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-maharashtra.jpg"
+    },
+    {
+      "id": "manipur",
+      "topoName": "Manipur",
+      "name": "Manipur",
+      "shortName": "Manipur",
+      "region": "northeast",
+      "capital": "imphal",
+      "labelOffset": [
+        18,
+        0
+      ],
+      "transliteration": "Maṇipur",
+      "devanagari": "मणिपुर",
+      "localScript": {
+        "label": "Meitei Mayek",
+        "text": "ꯃꯅꯤꯄꯨꯔ"
+      },
+      "historicalNames": [
+        "Kangleipak"
+      ],
+      "population": "~2.9M (2011 census)",
+      "languages": [
+        "Meitei (Manipuri)",
+        "English",
+        "Tangkhul",
+        "Thadou"
+      ],
+      "religions": "Hinduism 41.4%, Christianity 41.3%, Islam 8.4%, Sanamahi 7.8%",
+      "summary": [
+        "Ringed by forested hills in India's far northeast, Manipur centers on the oval Imphal Valley and Loktak Lake—famous for its floating vegetation islands called phumdis and the world's only floating national park.",
+        "The state is celebrated for classical Manipuri dance, handloom textiles, and its enduring connection to modern polo (Sagol Kangjei)."
+      ],
+      "landmarks": [
+        {
+          "name": "Loktak Lake & Keibul Lamjao",
+          "city": "Bishnupur",
+          "lat": 24.5345,
+          "lon": 93.8165,
+          "description": "Northeast India's largest freshwater lake, dotted with floating vegetation islands called phumdis.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Loktak_Lake",
+          "image": "assets/landmarks/loktak-lake-keibul-lamjao.jpg"
+        },
+        {
+          "name": "Kangla Fort",
+          "city": "Imphal",
+          "lat": 24.8081,
+          "lon": 93.9422,
+          "cityId": "imphal",
+          "description": "Ancient seat of Manipur's rulers along the Imphal River, rich in archaeological and ceremonial heritage.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kangla_Fort",
+          "image": "assets/landmarks/kangla-fort.jpg"
+        }
+      ]
+    },
+    {
+      "id": "meghalaya",
+      "topoName": "Meghalaya",
+      "name": "Meghalaya",
+      "shortName": "Meghalaya",
+      "region": "northeast",
+      "capital": "shillong",
+      "labelOffset": [
+        -10,
+        6
+      ],
+      "transliteration": "Meghālaya",
+      "devanagari": "मेघालय",
+      "localScript": {
+        "label": "Khasi / English",
+        "text": "Meghalaya"
+      },
+      "historicalNames": [
+        "Assam (pre-1972)"
+      ],
+      "population": "~3.0M (2011 census)",
+      "languages": [
+        "English",
+        "Khasi",
+        "Garo",
+        "Pnar"
+      ],
+      "religions": "Christianity 74.6%, Hinduism 11.5%, Islam 4.4%, Indigenous faiths 8.7%",
+      "summary": [
+        "Meaning 'Abode of Clouds,' Meghalaya rises over the Khasi, Jaintia, and Garo Hills above the plains of Bangladesh. Towns like Cherrapunji and Mawsynram receive some of the heaviest monsoon rainfall on Earth.",
+        "Distinctive matrilineal societies, living root bridges woven from rubber-fig roots over misty gorges, and deep limestone caves give the state a character unlike anywhere else in India."
+      ],
+      "landmarks": [
+        {
+          "name": "Double-Decker Living Root Bridge",
+          "city": "Nongriat",
+          "lat": 25.2512,
+          "lon": 91.6714,
+          "description": "Centuries-old suspension bridges woven organically from living rubber-fig tree roots across monsoon gorges.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Living_root_bridge",
+          "image": "assets/landmarks/double-decker-living-root-bridge.jpg"
+        },
+        {
+          "name": "Nohkalikai Falls",
+          "city": "Cherrapunji",
+          "lat": 25.2757,
+          "lon": 91.686,
+          "description": "India's tallest plunge waterfall dropping dramatically into a turquoise pool near Cherrapunji.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nohkalikai_Falls",
+          "image": "assets/landmarks/nohkalikai-falls.jpg"
+        },
+        {
+          "name": "Umiam Lake",
+          "city": "Shillong",
+          "lat": 25.6621,
+          "lon": 91.8944,
+          "cityId": "shillong",
+          "description": "Expansive pine-ringed reservoir nestled in the hills just north of Shillong.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Umiam_Lake",
+          "image": "assets/landmarks/umiam-lake.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-meghalaya.jpg"
+    },
+    {
+      "id": "mizoram",
+      "topoName": "Mizoram",
+      "name": "Mizoram",
+      "shortName": "Mizoram",
+      "region": "northeast",
+      "capital": "aizawl",
+      "labelOffset": [
+        10,
+        14
+      ],
+      "transliteration": "Mizoram",
+      "devanagari": "मिज़ोरम",
+      "localScript": {
+        "label": "Mizo",
+        "text": "Mizoram"
+      },
+      "historicalNames": [
+        "Lushai Hills"
+      ],
+      "population": "~1.1M (2011 census)",
+      "languages": [
+        "Mizo",
+        "English"
+      ],
+      "religions": "Christianity 87.2%, Buddhism 8.5%, Hinduism 2.7%",
+      "summary": [
+        "A steep, emerald landscape of parallel north-south ridges and deep river valleys, Mizoram borders both Myanmar and Bangladesh. Hilltop towns like Aizawl cling dramatically to narrow mountain crests.",
+        "Known for strong community cohesion (Tlawmngaihna), high literacy, bamboo dance traditions such as Cheraw, and misty pine forests."
+      ],
+      "landmarks": [
+        {
+          "name": "Phawngpui (Blue Mountain)",
+          "city": "Lawngtlai",
+          "lat": 22.6331,
+          "lon": 93.0389,
+          "description": "Mizoram's highest peak ('Blue Mountain'), famed for wild orchids, cliffs, and panoramic ridge views.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Phawngpui",
+          "image": "assets/landmarks/phawngpui-blue-mountain.jpg"
+        },
+        {
+          "name": "Vantawng Falls",
+          "city": "Serchhip",
+          "lat": 23.2571,
+          "lon": 92.7524,
+          "description": "Tallest uninterrupted waterfall in Mizoram plunging 229 meters through dense bamboo forest.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vantawng_Falls",
+          "image": "assets/landmarks/vantawng-falls.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nagaland",
+      "topoName": "Nagaland",
+      "name": "Nagaland",
+      "shortName": "Nagaland",
+      "region": "northeast",
+      "capital": "kohima",
+      "labelOffset": [
+        20,
+        -2
+      ],
+      "transliteration": "Nāgālainḍ",
+      "devanagari": "नागालैंड",
+      "localScript": {
+        "label": "English",
+        "text": "Nagaland"
+      },
+      "historicalNames": [
+        "Naga Hills"
+      ],
+      "population": "~2.0M (2011 census)",
+      "languages": [
+        "English",
+        "Nagamese",
+        "Ao",
+        "Angami",
+        "Sema",
+        "Konyak"
+      ],
+      "religions": "Christianity 87.9%, Hinduism 8.7%, Islam 2.5%",
+      "summary": [
+        "Rising sharply along India's border with Myanmar, Nagaland is home to sixteen major tribes, each with distinctive woven shawls, folk music, architecture, and seasonal harvest festivals.",
+        "The state gained global attention through the annual Hornbill Festival near Kohima and its terraced hillside villages such as Khonoma."
+      ],
+      "landmarks": [
+        {
+          "name": "Kisama Heritage Village",
+          "city": "Kohima",
+          "lat": 25.6033,
+          "lon": 94.1135,
+          "cityId": "kohima",
+          "description": "Hillside cultural village hosting the annual Hornbill Festival showcasing Nagaland's sixteen major tribes.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+          "image": "assets/landmarks/kisama-heritage-village.jpg"
+        },
+        {
+          "name": "Dzukou Valley",
+          "city": "Kohima",
+          "lat": 25.554,
+          "lon": 94.0725,
+          "cityId": "kohima",
+          "description": "High-altitude valley straddling Nagaland and Manipur carpeted in bamboo and seasonal wild lilies.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dz%C3%BCkou_Valley",
+          "image": "assets/landmarks/dzukou-valley.jpg"
+        }
+      ]
+    },
+    {
+      "id": "odisha",
+      "topoName": "Odisha",
+      "name": "Odisha",
+      "shortName": "Odisha",
+      "region": "east",
+      "capital": "bhubaneswar",
+      "transliteration": "Oḍiśā",
+      "devanagari": "ओडिशा",
+      "localScript": {
+        "label": "Odia",
+        "text": "ଓଡ଼ିଶା"
+      },
+      "historicalNames": [
+        "Kalinga",
+        "Utkala",
+        "Orissa (pre-2011)"
+      ],
+      "population": "~42.0M (2011 census)",
+      "languages": [
+        "Odia",
+        "Sambalpuri",
+        "Hindi"
+      ],
+      "religions": "Hinduism 93.6%, Christianity 2.8%, Islam 2.2%",
+      "summary": [
+        "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga.",
+        "Its temples—Puri, Konark, and Bhubaneswar's Lingaraja—represent the pinnacle of Kalinga stone architecture, complemented by Odissi classical dance and Pattachitra scroll painting."
+      ],
+      "landmarks": [
+        {
+          "name": "Sun Temple, Konark",
+          "lat": 19.8876,
+          "lon": 86.0945,
+          "unesco": true,
+          "unescoYear": 1984,
+          "description": "Thirteenth-century sandstone Sun Temple shaped as a colossal 24-wheel stone chariot drawn by seven horses.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "image": "assets/landmarks/sun-temple-konark.jpg"
+        },
+        {
+          "name": "Konark Sun Temple",
+          "city": "Konark",
+          "lat": 19.8876,
+          "lon": 86.0945,
+          "description": "Thirteenth-century sandstone Sun Temple shaped as a colossal 24-wheel stone chariot drawn by seven horses.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "image": "assets/landmarks/sun-temple-konark.jpg"
+        },
+        {
+          "name": "Jagannath Temple",
+          "city": "Puri",
+          "lat": 19.8049,
+          "lon": 85.818,
+          "description": "Iconic 12th-century Kalinga temple in Puri central to the monumental annual Rath Yatra procession.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",
+          "image": "assets/landmarks/jagannath-temple.jpg"
+        },
+        {
+          "name": "Chilika Lake",
+          "city": "Puri / Khordha",
+          "lat": 19.7192,
+          "lon": 85.324,
+          "description": "Asia's largest brackish-water lagoon, sheltering Irrawaddy dolphins and over a million migratory birds.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chilika_Lake",
+          "image": "assets/landmarks/chilika-lake.jpg"
+        }
+      ]
+    },
+    {
+      "id": "puducherry",
+      "topoName": "Puducherry",
+      "name": "Puducherry",
+      "shortName": "Puducherry",
+      "region": "south",
+      "capital": "puducherry",
+      "hideLabelAtDefault": true,
+      "transliteration": "Puducerī",
+      "devanagari": "पुडुचेरी",
+      "localScript": {
+        "label": "Tamil",
+        "text": "புதுச்சேரி"
+      },
+      "historicalNames": [
+        "Pondicherry (French India)"
+      ],
+      "population": "~1.25M (2011 census)",
+      "languages": [
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "English",
+        "French"
+      ],
+      "religions": "Hinduism 87.3%, Christianity 6.3%, Islam 6.1%",
+      "summary": [
+        "A union territory consisting of four small coastal enclaves (Puducherry, Karaikal, Mahe, and Yanam), Puducherry carries the distinctive stamp of nearly three centuries of French colonial rule.",
+        "Tree-lined grid streets, mustard-yellow colonial villas, quiet sea promenades, and the nearby experimental township of Auroville give it a relaxed coastal atmosphere."
+      ],
+      "landmarks": [
+        {
+          "name": "Promenade Beach (Rock Beach)",
+          "city": "Puducherry",
+          "lat": 11.9338,
+          "lon": 79.8355,
+          "cityId": "puducherry",
+          "description": "Car-free coastal seafront lining Puducherry's pastel-toned French Quarter heritage district.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Promenade_Beach",
+          "image": "assets/landmarks/promenade-beach-rock-beach.jpg"
+        },
+        {
+          "name": "Auroville Matrimandir",
+          "city": "Viluppuram / Puducherry",
+          "lat": 12.0069,
+          "lon": 79.8107,
+          "description": "International experimental township centered on the golden-domed Matrimandir meditation pavilion.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Auroville",
+          "image": "assets/landmarks/auroville-matrimandir.jpg"
+        }
+      ]
+    },
+    {
+      "id": "punjab",
+      "topoName": "Punjab",
+      "name": "Punjab",
+      "shortName": "Punjab",
+      "region": "north",
+      "capital": "chandigarh",
+      "transliteration": "Panjāb",
+      "devanagari": "पंजाब",
+      "localScript": {
+        "label": "Punjabi (Gurmukhi)",
+        "text": "ਪੰਜਾਬ"
+      },
+      "historicalNames": [
+        "Sapta Sindhu",
+        "Land of Five Rivers"
+      ],
+      "population": "~27.7M (2011 census)",
+      "languages": [
+        "Punjabi",
+        "Hindi"
+      ],
+      "religions": "Sikhism 57.7%, Hinduism 38.5%, Islam 1.9%",
+      "summary": [
+        "Named for the five rivers of the Indus system, Punjab occupies a flat, extraordinarily fertile alluvial plain in northwestern India. It is the spiritual heartland of Sikhism and an agricultural powerhouse.",
+        "Punjabi culture radiates warmth and vitality through Bhangra and Giddha dance, hearty tandoori and dairy-rich cuisine, poetic traditions, and the gleaming architecture of the Golden Temple in Amritsar."
+      ],
+      "landmarks": [
+        {
+          "name": "Golden Temple (Harmandir Sahib)",
+          "city": "Amritsar",
+          "lat": 31.62,
+          "lon": 74.8765,
+          "cityId": "amritsar",
+          "description": "Holiest shrine of Sikhism, floating within the reflective Amrit Sarovar tank and running the world's largest community kitchen.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Golden_Temple",
+          "image": "assets/landmarks/golden-temple-harmandir-sahib.jpg"
+        },
+        {
+          "name": "Jallianwala Bagh",
+          "city": "Amritsar",
+          "lat": 31.6206,
+          "lon": 74.8801,
+          "cityId": "amritsar",
+          "description": "Historic walled garden and national memorial honoring victims of the 1919 Amritsar massacre.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jallianwala_Bagh",
+          "image": "assets/landmarks/jallianwala-bagh.jpg"
+        },
+        {
+          "name": "Virasat-e-Khalsa",
+          "city": "Anandpur Sahib",
+          "lat": 31.2353,
+          "lon": 76.506,
+          "description": "Striking museum in Anandpur Sahib celebrating five centuries of Sikh history and Punjab heritage.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Virasat-e-Khalsa",
+          "image": "assets/landmarks/virasat-e-khalsa.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-punjab.jpg"
+    },
+    {
+      "id": "rajasthan",
+      "topoName": "Rajasthan",
+      "name": "Rajasthan",
+      "shortName": "Rajasthan",
+      "region": "north",
+      "capital": "jaipur",
+      "transliteration": "Rājasthān",
+      "devanagari": "राजस्थान",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Rajputana"
+      ],
+      "population": "~68.5M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city.",
+        "Known for vivid textiles, block printing, folk ballads, desert fairs, and iconic color-coded cities—Pink Jaipur, Blue Jodhpur, Golden Jaisalmer, and White Udaipur—Rajasthan embodies classic North Indian royal heritage."
+      ],
+      "landmarks": [
+        {
+          "name": "Jaipur City (Walled City)",
+          "city": "Jaipur",
+          "lat": 26.9239,
+          "lon": 75.8267,
+          "unesco": true,
+          "unescoYear": 2019,
+          "cityId": "jaipur",
+          "description": "UNESCO-listed 18th-century planned walled city famous for pink terracotta facades and vibrant craft bazaars.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jaipur",
+          "image": "assets/landmarks/jaipur-city-walled-city.jpg"
+        },
+        {
+          "name": "Jantar Mantar, Jaipur",
+          "city": "Jaipur",
+          "lat": 26.9247,
+          "lon": 75.8246,
+          "unesco": true,
+          "unescoYear": 2010,
+          "cityId": "jaipur",
+          "description": "Largest stone astronomical observatory in the world, featuring the giant Samrat Yantra sundial.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur",
+          "image": "assets/landmarks/jantar-mantar-jaipur.jpg"
+        },
+        {
+          "name": "Keoladeo National Park",
+          "lat": 27.1593,
+          "lon": 77.5232,
+          "unesco": true,
+          "unescoYear": 1985,
+          "description": "World-renowned wetland bird sanctuary hosting hundreds of resident and migratory species.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Keoladeo_National_Park"
+        },
+        {
+          "name": "Chittorgarh Fort (Hill Forts)",
+          "lat": 24.8879,
+          "lon": 74.6451,
+          "unesco": true,
+          "unescoYear": 2013,
+          "description": "Sprawling hilltop Rajput citadel famed for monumental towers, palaces, and dramatic siege history.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chittorgarh_Fort",
+          "image": "assets/landmarks/chittorgarh-fort-hill-forts.jpg"
+        },
+        {
+          "name": "Kumbhalgarh Fort (Hill Forts)",
+          "lat": 25.149,
+          "lon": 73.5873,
+          "unesco": true,
+          "unescoYear": 2013,
+          "description": "Aravalli mountain fortress ringed by one of the world's longest continuous perimeter walls (36 km).",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kumbhalgarh",
+          "image": "assets/landmarks/kumbhalgarh-fort-hill-forts.jpg"
+        },
+        {
+          "name": "Jaisalmer Fort (Hill Forts)",
+          "city": "Jaisalmer",
+          "lat": 26.9124,
+          "lon": 70.9129,
+          "unesco": true,
+          "unescoYear": 2013,
+          "cityId": "jaisalmer",
+          "description": "Golden sandstone 'living fort' rising from the Thar Desert, still home to residents, temples, and alleys.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jaisalmer_Fort",
+          "image": "assets/landmarks/jaisalmer-fort-hill-forts.jpg"
+        },
+        {
+          "name": "Hawa Mahal",
+          "city": "Jaipur",
+          "lat": 26.9239,
+          "lon": 75.8267,
+          "cityId": "jaipur",
+          "description": "Honeycombed five-story pink sandstone palace facade pierced by 953 breeze-catching jharokha windows.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hawa_Mahal",
+          "image": "assets/landmarks/hawa-mahal.jpg"
+        },
+        {
+          "name": "Mehrangarh Fort",
+          "city": "Jodhpur",
+          "lat": 26.2981,
+          "lon": 73.0185,
+          "cityId": "jodhpur",
+          "description": "Colossal cliffside fort towering 120 meters above Jodhpur's indigo-painted old city.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mehrangarh",
+          "image": "assets/landmarks/mehrangarh-fort.jpg"
+        },
+        {
+          "name": "City Palace",
+          "city": "Udaipur",
+          "lat": 24.5764,
+          "lon": 73.6835,
+          "cityId": "udaipur",
+          "description": "Sprawling white-marble and granite palace complex rising directly from the shore of Lake Pichola.",
+          "wikipedia": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur",
+          "image": "assets/landmarks/city-palace.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-rajasthan.jpg"
+    },
+    {
+      "id": "sikkim",
+      "topoName": "Sikkim",
+      "name": "Sikkim",
+      "shortName": "Sikkim",
+      "region": "northeast",
+      "capital": "gangtok",
+      "labelOffset": [
+        0,
+        -12
+      ],
+      "transliteration": "Sikkim",
+      "devanagari": "सिक्किम",
+      "localScript": {
+        "label": "Nepali",
+        "text": "सिक्किम"
+      },
+      "historicalNames": [
+        "Denzong (Kingdom of Sikkim)"
+      ],
+      "population": "~611K (2011 census)",
+      "languages": [
+        "Nepali",
+        "Bhutia",
+        "Lepcha",
+        "English"
+      ],
+      "religions": "Hinduism 57.8%, Buddhism 27.4%, Christianity 9.9%",
+      "summary": [
+        "Nestled in the Eastern Himalayas between Nepal, Bhutan, and Tibet, Sikkim climbs dramatically from subtropical river valleys to Kanchenjunga—the world's third-highest peak.",
+        "India's first fully organic state blends Lepcha, Bhutia, and Nepali traditions, dotted with fluttering prayer flags, terraced farms, alpine lakes, and centuries-old Tibetan Buddhist monasteries."
+      ],
+      "landmarks": [
+        {
+          "name": "Khangchendzonga National Park",
+          "lat": 27.6742,
+          "lon": 88.1494,
+          "unesco": true,
+          "unescoYear": 2016,
+          "description": "UNESCO mixed heritage park encompassing India's highest peak and sacred Himalayan landscapes.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Khangchendzonga_National_Park",
+          "image": "assets/landmarks/khangchendzonga-national-park.jpg"
+        },
+        {
+          "name": "Rumtek Monastery",
+          "city": "Gangtok",
+          "lat": 27.2886,
+          "lon": 88.5618,
+          "cityId": "gangtok",
+          "description": "Grand Tibetan Buddhist monastery overlooking Gangtok, renowned for intricate murals and masked dances.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rumtek_Monastery",
+          "image": "assets/landmarks/rumtek-monastery.jpg"
+        },
+        {
+          "name": "Tsomgo Lake",
+          "city": "East Sikkim",
+          "lat": 27.3742,
+          "lon": 88.7619,
+          "description": "Glacial alpine lake east of Gangtok ringed by steep cliffs, prayer flags, and seasonal snowfields.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lake_Tsomgo",
+          "image": "assets/landmarks/tsomgo-lake.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tamil-nadu",
+      "topoName": "Tamil Nadu",
+      "name": "Tamil Nadu",
+      "shortName": "Tamil Nadu",
+      "region": "south",
+      "capital": "chennai",
+      "labelOffset": [
+        4,
+        6
+      ],
+      "transliteration": "Tamiḻ Nāṭu",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Madras State (pre-1969)",
+        "Tamilakam"
+      ],
+      "population": "~72.1M (2011 census)",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur.",
+        "Its rich cultural canvas encompasses Bharatanatyam dance, Carnatic music, Chola bronze casting, fragrant filter coffee, and tiffin cuisine, alongside a thriving modern industrial and automotive corridor."
+      ],
+      "landmarks": [
+        {
+          "name": "Great Living Chola Temples (Brihadeeswarar)",
+          "lat": 10.7828,
+          "lon": 79.1318,
+          "unesco": true,
+          "unescoYear": 1987,
+          "description": "Monumental 11th–12th century Dravidian temples led by Thanjavur's soaring granite Brihadeeswarar shrine.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Great_Living_Chola_Temples",
+          "image": "assets/landmarks/great-living-chola-temples-brihadeeswarar.jpg"
+        },
+        {
+          "name": "Group of Monuments at Mahabalipuram",
+          "lat": 12.6164,
+          "lon": 80.1993,
+          "unesco": true,
+          "unescoYear": 1984,
+          "city": "Chennai",
+          "cityId": "chennai",
+          "description": "Seventh-century Pallava coastal complex featuring rock-cut rathas, bas-reliefs, and the granite Shore Temple.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+          "image": "assets/landmarks/group-of-monuments-at-mahabalipuram.jpg"
+        },
+        {
+          "name": "Nilgiri Mountain Railway",
+          "lat": 11.4102,
+          "lon": 76.695,
+          "unesco": true,
+          "unescoYear": 2005,
+          "description": "Historic rack-and-pinion mountain railway climbing through tea gardens and misty cloud forest to Ooty.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
+          "image": "assets/landmarks/nilgiri-mountain-railway.jpg"
+        },
+        {
+          "name": "Meenakshi Amman Temple",
+          "city": "Madurai",
+          "lat": 9.9195,
+          "lon": 78.1193,
+          "cityId": "madurai",
+          "description": "Radiant historic temple complex in Madurai crowned by fourteen towering polychrome gopuram gateways.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+          "image": "assets/landmarks/meenakshi-amman-temple.jpg"
+        },
+        {
+          "name": "Brihadeeswarar Temple",
+          "city": "Thanjavur",
+          "lat": 10.7828,
+          "lon": 79.1318,
+          "description": "Notable landmark (Brihadeeswarar Temple) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Brihadeeswarar_Temple",
+          "image": "assets/landmarks/brihadeeswarar-temple.jpg"
+        },
+        {
+          "name": "Shore Temple",
+          "city": "Mahabalipuram",
+          "lat": 12.6164,
+          "lon": 80.1993,
+          "description": "Notable landmark (Shore Temple) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shore_Temple",
+          "image": "assets/landmarks/shore-temple.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-tamil-nadu.jpg"
+    },
+    {
+      "id": "telangana",
+      "topoName": "Telangana",
+      "name": "Telangana",
+      "shortName": "Telangana",
+      "region": "south",
+      "capital": "hyderabad",
+      "transliteration": "Telaṅgāṇā",
+      "devanagari": "तेलंगाना",
+      "localScript": {
+        "label": "Telugu",
+        "text": "తెలంగాణ"
+      },
+      "historicalNames": [
+        "Hyderabad State (part)",
+        "Andhra Pradesh (pre-2014)"
+      ],
+      "population": "~35.2M (2011 post-bifurcation est.)",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 85.1%, Islam 12.7%, Christianity 1.3%",
+      "summary": [
+        "Formed as India's youngest state in 2014, Telangana sits across the rocky, semi-arid Deccan Plateau. Historic forts, granite hills, and step-terraced lakes characterize its interior landscape.",
+        "Shaped by both the Kakatiya dynasty (Warangal, Ramappa Temple) and the Qutb Shahi and Asaf Jahi (Nizam) rulers of Hyderabad, the state pairs iconic Indo-Islamic monuments and Hyderabadi biryani with a fast-growing global tech sector."
+      ],
+      "landmarks": [
+        {
+          "name": "Kakatiya Rudreshwara (Ramappa) Temple",
+          "lat": 18.2594,
+          "lon": 79.9434,
+          "unesco": true,
+          "unescoYear": 2021,
+          "description": "Thirteenth-century Kakatiya Shiva temple famed for lightweight 'floating' roof bricks and sculpted black basalt.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+          "image": "assets/landmarks/kakatiya-rudreshwara-ramappa-temple.jpg"
+        },
+        {
+          "name": "Charminar",
+          "city": "Hyderabad",
+          "lat": 17.3616,
+          "lon": 78.4747,
+          "cityId": "hyderabad",
+          "description": "Iconic 1591 four-minaret granite landmark anchoring Hyderabad's bustling Old City pearl and bangle bazaars.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charminar",
+          "image": "assets/landmarks/charminar.jpg"
+        },
+        {
+          "name": "Golconda Fort",
+          "city": "Hyderabad",
+          "lat": 17.3833,
+          "lon": 78.4011,
+          "cityId": "hyderabad",
+          "description": "Acoustically engineered medieval citadel famed historically as the center of India's diamond trade.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Golconda",
+          "image": "assets/landmarks/golconda-fort.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tripura",
+      "topoName": "Tripura",
+      "name": "Tripura",
+      "shortName": "Tripura",
+      "region": "northeast",
+      "capital": "agartala",
+      "labelOffset": [
+        -16,
+        10
+      ],
+      "transliteration": "Tripurā",
+      "devanagari": "त्रिपुरा",
+      "localScript": {
+        "label": "Bengali",
+        "text": "ত্রিপুরা"
+      },
+      "historicalNames": [
+        "Twipra Kingdom"
+      ],
+      "population": "~3.7M (2011 census)",
+      "languages": [
+        "Bengali",
+        "Kokborok",
+        "English"
+      ],
+      "religions": "Hinduism 83.4%, Islam 8.6%, Christianity 4.4%, Buddhism 3.4%",
+      "summary": [
+        "Surrounded on three sides by Bangladesh, Tripura is a hilly northeastern state woven with rivers, bamboo groves, and royal palaces from the former Manikya dynasty.",
+        "Its heritage blends indigenous Kokborok traditions and Bengali culture, highlighted by the dramatic rock-cut reliefs of Unakoti and the lake palace of Neermahal."
+      ],
+      "landmarks": [
+        {
+          "name": "Ujjayanta Palace",
+          "city": "Agartala",
+          "lat": 23.8375,
+          "lon": 91.2826,
+          "cityId": "agartala",
+          "description": "Neoclassical white royal palace in Agartala surrounded by formal gardens and twin artificial lakes.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ujjayanta_Palace",
+          "image": "assets/landmarks/ujjayanta-palace.jpg"
+        },
+        {
+          "name": "Neermahal Water Palace",
+          "city": "Melaghar",
+          "lat": 23.5133,
+          "lon": 91.3217,
+          "description": "Graceful red-and-white water palace built in the middle of Rudrasagar Lake.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Neermahal",
+          "image": "assets/landmarks/neermahal-water-palace.jpg"
+        },
+        {
+          "name": "Unakoti Rock Carvings",
+          "city": "Kailashahar",
+          "lat": 24.3168,
+          "lon": 92.0672,
+          "description": "Atmospheric forest heritage site featuring colossal medieval rock-cut bas-reliefs carved into a hillside.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Unakoti",
+          "image": "assets/landmarks/unakoti-rock-carvings.jpg"
+        }
+      ]
+    },
+    {
+      "id": "uttar-pradesh",
+      "topoName": "Uttar Pradesh",
+      "name": "Uttar Pradesh",
+      "shortName": "Uttar Pradesh",
+      "region": "north",
+      "capital": "lucknow",
+      "labelOffset": [
+        0,
+        4
+      ],
+      "transliteration": "Uttar Pradeś",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "United Provinces",
+        "Awadh",
+        "Doab"
+      ],
+      "population": "~199.8M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia.",
+        "From the marble symmetry of the Taj Mahal in Agra and the timeless ghats of Varanasi to the refined Nawabi cuisine and architecture of Lucknow, Uttar Pradesh anchors much of North India's cultural imagination."
+      ],
+      "landmarks": [
+        {
+          "name": "Taj Mahal",
+          "city": "Agra",
+          "lat": 27.1751,
+          "lon": 78.0421,
+          "unesco": true,
+          "unescoYear": 1983,
+          "cityId": "agra",
+          "description": "Shah Jahan's iconic ivory-white marble mausoleum on the Yamuna, crowning achievement of Mughal architecture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Taj_Mahal",
+          "image": "assets/landmarks/taj-mahal.jpg"
+        },
+        {
+          "name": "Agra Fort",
+          "city": "Agra",
+          "lat": 27.1795,
+          "lon": 78.0211,
+          "unesco": true,
+          "unescoYear": 1983,
+          "cityId": "agra",
+          "description": "Massive red sandstone imperial fortress enclosing marbled Mughal palaces with direct views of the Taj Mahal.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Agra_Fort",
+          "image": "assets/landmarks/agra-fort.jpg"
+        },
+        {
+          "name": "Fatehpur Sikri",
+          "lat": 27.0945,
+          "lon": 77.6679,
+          "unesco": true,
+          "unescoYear": 1986,
+          "city": "Agra",
+          "cityId": "agra",
+          "description": "Short-lived 16th-century Mughal capital built by Akbar in striking red sandstone outside Agra.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+          "image": "assets/landmarks/fatehpur-sikri.jpg"
+        },
+        {
+          "name": "Dashashwamedh Ghat",
+          "city": "Varanasi",
+          "lat": 25.3067,
+          "lon": 83.0104,
+          "cityId": "varanasi",
+          "description": "Varanasi's liveliest riverfront ghat, renowned for its nightly choreographed Ganga Aarti ceremony.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dashashwamedh_Ghat",
+          "image": "assets/landmarks/dashashwamedh-ghat.jpg"
+        },
+        {
+          "name": "Bara Imambara",
+          "city": "Lucknow",
+          "lat": 26.869,
+          "lon": 80.9126,
+          "cityId": "lucknow",
+          "description": "Monumental 18th-century Lucknow hall featuring an unsupported arched ceiling and labyrinthine Bhulbhulaiya passages.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bara_Imambara"
+        }
+      ]
+    },
+    {
+      "id": "uttarakhand",
+      "topoName": "Uttarakhand",
+      "name": "Uttarakhand",
+      "shortName": "Uttarakhand",
+      "region": "north",
+      "capital": "dehradun",
+      "transliteration": "Uttarākhaṇḍ",
+      "devanagari": "उत्तराखंड",
+      "localScript": {
+        "label": "Hindi / Garhwali",
+        "text": "उत्तराखंड"
+      },
+      "historicalNames": [
+        "Uttaranchal (2000–2006)",
+        "Devbhumi"
+      ],
+      "population": "~10.1M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni"
+      ],
+      "religions": "Hinduism 83.0%, Islam 13.9%, Sikhism 2.3%",
+      "summary": [
+        "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers.",
+        "Revered as 'Devbhumi' (Land of the Gods), it pairs major pilgrimage circuits (Char Dham, Rishikesh, Haridwar) with alpine meadows, Nanda Devi wildlife reserves, and Jim Corbett National Park."
+      ],
+      "landmarks": [
+        {
+          "name": "Nanda Devi & Valley of Flowers Parks",
+          "lat": 30.728,
+          "lon": 79.6053,
+          "unesco": true,
+          "unescoYear": 1988,
+          "description": "High-altitude Himalayan biosphere famed for vivid seasonal carpets of alpine wildflowers.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park",
+          "image": "assets/landmarks/nanda-devi-valley-of-flowers-parks.jpg"
+        },
+        {
+          "name": "Kedarnath Temple",
+          "city": "Rudraprayag",
+          "lat": 30.7346,
+          "lon": 79.0669,
+          "description": "Stone Himalayan Shiva temple perched at 3,583 meters along the Char Dham pilgrimage circuit.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+          "image": "assets/landmarks/kedarnath-temple.jpg"
+        },
+        {
+          "name": "Lakshman Jhula / Triveni Ghat",
+          "city": "Rishikesh",
+          "lat": 30.1033,
+          "lon": 78.2948,
+          "cityId": "rishikesh",
+          "description": "Major riverfront pilgrimage ghat in Rishikesh where evening lamps and chants line the Ganga.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Triveni_Ghat",
+          "image": "assets/landmarks/lakshman-jhula-triveni-ghat.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-uttarakhand.jpg"
+    },
+    {
+      "id": "west-bengal",
+      "topoName": "West Bengal",
+      "name": "West Bengal",
+      "shortName": "West Bengal",
+      "region": "east",
+      "capital": "kolkata",
+      "labelOffset": [
+        6,
+        12
+      ],
+      "transliteration": "Paścim Baṅga",
+      "devanagari": "पश्चिम बंगाल",
+      "localScript": {
+        "label": "Bengali",
+        "text": "পশ্চিমবঙ্গ"
+      },
+      "historicalNames": [
+        "Bengal Presidency",
+        "Gauḍa"
+      ],
+      "population": "~91.3M (2011 census)",
+      "languages": [
+        "Bengali",
+        "Hindi",
+        "Nepali",
+        "Santali"
+      ],
+      "religions": "Hinduism 70.5%, Islam 27.0%, Christianity 0.7%",
+      "summary": [
+        "Stretching from the Himalayan tea hills of Darjeeling down through the fertile Hooghly-Ganga delta to the tidal mangrove forests of the Sundarbans, West Bengal encompasses extraordinary geographic contrast.",
+        "Long celebrated for literature, cinema, visual arts, intellectual discourse, and Durga Puja pandal artistry, the state blends colonial heritage in Kolkata with sweet-making, riverine life, and rich Bengali cuisine."
+      ],
+      "landmarks": [
+        {
+          "name": "Sundarbans National Park",
+          "lat": 21.9497,
+          "lon": 88.9468,
+          "unesco": true,
+          "unescoYear": 1987,
+          "description": "World's largest tidal mangrove forest delta, home to the swimming Royal Bengal tiger.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sundarbans",
+          "image": "assets/landmarks/sundarbans-national-park.jpg"
+        },
+        {
+          "name": "Darjeeling Himalayan Railway",
+          "city": "Darjeeling",
+          "lat": 27.0372,
+          "lon": 88.2636,
+          "unesco": true,
+          "unescoYear": 1999,
+          "cityId": "darjeeling",
+          "description": "Iconic narrow-gauge 'Toy Train' winding through Himalayan tea estates and spiral loops.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
+          "image": "assets/landmarks/darjeeling-himalayan-railway.jpg"
+        },
+        {
+          "name": "Santiniketan",
+          "lat": 23.6795,
+          "lon": 87.685,
+          "unesco": true,
+          "unescoYear": 2023,
+          "description": "UNESCO university town founded by Nobel laureate Rabindranath Tagore celebrating open-air arts and learning.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Santiniketan",
+          "image": "assets/landmarks/santiniketan.jpg"
+        },
+        {
+          "name": "Victoria Memorial",
+          "city": "Kolkata",
+          "lat": 22.5448,
+          "lon": 88.3426,
+          "cityId": "kolkata",
+          "description": "Grand white Makrana marble museum and park built in Kolkata in Indo-Saracenic revival style.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata",
+          "image": "assets/landmarks/victoria-memorial.jpg"
+        },
+        {
+          "name": "Howrah Bridge",
+          "city": "Kolkata",
+          "lat": 22.5851,
+          "lon": 88.3468,
+          "cityId": "kolkata",
+          "description": "Massive balanced cantilever steel bridge spanning the Hooghly River, a defining icon of Kolkata.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Howrah_Bridge",
+          "image": "assets/landmarks/howrah-bridge.jpg"
+        },
+        {
+          "name": "Sundarbans Mangroves",
+          "city": "South 24 Parganas",
+          "lat": 21.9497,
+          "lon": 88.9468,
+          "description": "World's largest tidal mangrove forest delta, home to the swimming Royal Bengal tiger.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sundarbans",
+          "image": "assets/landmarks/sundarbans-national-park.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/state-west-bengal.jpg"
+    }
+  ],
+  "cities": [
+    {
+      "id": "delhi",
+      "name": "New Delhi",
+      "stateId": "delhi",
+      "tier": 1,
+      "lat": 28.6139,
+      "lon": 77.209,
+      "transliteration": "Naī Dillī",
+      "devanagari": "नई दिल्ली",
+      "localScript": {
+        "label": "Urdu",
+        "text": "نئی دہلی"
+      },
+      "historicalNames": [
+        "Indraprastha",
+        "Shahjahanabad",
+        "Imperial Delhi"
+      ],
+      "population": "~16.8M NCT / ~32M NCR metro",
+      "languages": [
+        "Hindi",
+        "Punjabi",
+        "Urdu",
+        "English"
+      ],
+      "religions": "Hinduism 81.7%, Islam 12.9%, Sikhism 3.4%, Jainism 1.1%",
+      "summary": [
+        "India's capital brings together the Mughal walled city of Old Delhi, the grand stone boulevards of New Delhi, and sprawling contemporary neighborhoods linked by one of the world's largest metro systems.",
+        "Its food culture alone spans centuries—from Chandni Chowk chaat and kebabs to regional state bhavans representing cuisines from across India."
+      ],
+      "landmarks": [
+        {
+          "name": "Red Fort",
+          "lat": 28.6562,
+          "lon": 77.241,
+          "description": "Red sandstone imperial citadel built by Shah Jahan in 1648, anchoring Old Delhi's Mughal street grid.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Red_Fort",
+          "image": "assets/landmarks/red-fort-complex.jpg"
+        },
+        {
+          "name": "Humayun's Tomb",
+          "lat": 28.5933,
+          "lon": 77.2507,
+          "description": "First grand Mughal garden-tomb in India (1570), directly inspiring the architectural blueprint of the Taj Mahal.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+          "image": "assets/landmarks/humayun-s-tomb.jpg"
+        },
+        {
+          "name": "Qutub Minar",
+          "lat": 28.5245,
+          "lon": 77.1855,
+          "description": "Soaring 72.5-meter fluted sandstone victory tower begun in 1199, surrounded by early Sultanate monuments.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Qutb_Minar",
+          "image": "assets/landmarks/qutub-minar-monuments.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "stateId": "maharashtra",
+      "tier": 1,
+      "lat": 19.076,
+      "lon": 72.8777,
+      "transliteration": "Mumbaī",
+      "devanagari": "मुंबई",
+      "localScript": {
+        "label": "Marathi",
+        "text": "मुंबई"
+      },
+      "historicalNames": [
+        "Bombay",
+        "Seven Islands"
+      ],
+      "population": "~12.5M city / ~21M metro",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Built on a reclaimed archipelago jutting into the Arabian Sea, Mumbai is India's financial capital, largest port, and the home of Hindi cinema (Bollywood). Victorian Gothic and Art Deco facades frame bustling commuter arteries.",
+        "From the sweeping curve of Marine Drive to historic Irani cafés, street-side vada pav, and Koli fishing villages, the city pulses with ceaseless energy."
+      ],
+      "landmarks": [
+        {
+          "name": "Gateway of India",
+          "lat": 18.922,
+          "lon": 72.8347,
+          "description": "Basalt triumphal arch overlooking the Arabian Sea built in 1924 to commemorate the 1911 royal visit.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gateway_of_India",
+          "image": "assets/landmarks/gateway-of-india.jpg"
+        },
+        {
+          "name": "Chhatrapati Shivaji Maharaj Terminus",
+          "lat": 18.9398,
+          "lon": 72.8355,
+          "description": "Grand Victorian Gothic–Indo-Saracenic railway station completed in 1887, still a bustling commuter hub.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus",
+          "image": "assets/landmarks/chhatrapati-shivaji-maharaj-terminus.jpg"
+        },
+        {
+          "name": "Marine Drive",
+          "lat": 18.9438,
+          "lon": 72.8232,
+          "description": "Sweeping Art Deco coastal boulevard curving along Mumbai's Back Bay waterfront.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marine_Drive,_Mumbai",
+          "image": "assets/landmarks/marine-drive.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-mumbai.jpg"
+    },
+    {
+      "id": "bengaluru",
+      "name": "Bengaluru",
+      "stateId": "karnataka",
+      "tier": 1,
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "transliteration": "Beṅgaḷūru",
+      "devanagari": "बेंगलुरु",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಬೆಂಗಳೂರು"
+      },
+      "historicalNames": [
+        "Bangalore"
+      ],
+      "population": "~8.4M city / ~13M metro",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Perched on the Mysore Plateau at around 920 meters elevation, Bengaluru enjoys a temperate climate, sprawling rain-tree parks like Cubbon Park and Lalbagh, and a vibrant café and craft culture.",
+        "Known as the 'Silicon Valley of India,' it balances global software and aerospace institutions with classic South Indian darshini filter coffee and bustling older neighborhoods like Malleswaram and Basavanagudi."
+      ],
+      "landmarks": [
+        {
+          "name": "Vidhana Soudha",
+          "lat": 12.9797,
+          "lon": 77.5912,
+          "description": "Imposing neo-Dravidian granite state legislature dominating Bengaluru's Cubbon Park skyline.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vidhana_Soudha",
+          "image": "assets/landmarks/vidhana-soudha.jpg"
+        },
+        {
+          "name": "Lalbagh Botanical Garden",
+          "lat": 12.9507,
+          "lon": 77.5848,
+          "description": "Historic 240-acre botanical garden housing rare tropical trees and a 19th-century glasshouse.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lalbagh_Botanical_Garden",
+          "image": "assets/landmarks/lalbagh-botanical-garden.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-bengaluru.jpg"
+    },
+    {
+      "id": "chennai",
+      "name": "Chennai",
+      "stateId": "tamil-nadu",
+      "tier": 1,
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "transliteration": "Ceṉṉai",
+      "devanagari": "चेन्नई",
+      "localScript": {
+        "label": "Tamil",
+        "text": "சென்னை"
+      },
+      "historicalNames": [
+        "Madras",
+        "Madraspatnam"
+      ],
+      "population": "~6.7M city / ~11.5M metro",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Anchored along the Bay of Bengal and the long curve of Marina Beach, Chennai is the cultural capital of South India and a bastion of Carnatic music, Bharatanatyam dance, and Tamil cinema.",
+        "Neighborhoods like Mylapore preserve living Chola-era temple life alongside colonial brick architecture and India's finest traditional tiffin eateries."
+      ],
+      "landmarks": [
+        {
+          "name": "Kapaleeshwarar Temple",
+          "lat": 13.0339,
+          "lon": 80.2699,
+          "description": "Vibrant Dravidian temple anchoring Chennai's historic Mylapore neighborhood.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple",
+          "image": "assets/landmarks/kapaleeshwarar-temple.jpg"
+        },
+        {
+          "name": "Marina Beach",
+          "lat": 13.05,
+          "lon": 80.2824,
+          "description": "One of the world's longest urban sandy beaches stretching along Chennai's Bay of Bengal coast.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marina_Beach",
+          "image": "assets/landmarks/marina-beach.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-chennai.jpg"
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata",
+      "stateId": "west-bengal",
+      "tier": 1,
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "transliteration": "Kolkātā",
+      "devanagari": "कोलकाता",
+      "localScript": {
+        "label": "Bengali",
+        "text": "কলকাতা"
+      },
+      "historicalNames": [
+        "Calcutta"
+      ],
+      "population": "~4.5M city / ~15M metro",
+      "languages": [
+        "Bengali",
+        "Hindi",
+        "Nepali",
+        "Santali"
+      ],
+      "religions": "Hinduism 70.5%, Islam 27.0%, Christianity 0.7%",
+      "summary": [
+        "Standing along the eastern bank of the Hooghly River, Kolkata served as the capital of British India until 1911. Its legacy endures in grand neoclassical architecture, vintage trams, independent bookstores, and lively coffeehouses.",
+        "Celebrated as India's 'City of Joy,' it comes alive during Durga Puja and boasts a celebrated culinary tradition spanning puchka, kathi rolls, and iconic Bengali sweets."
+      ],
+      "landmarks": [
+        {
+          "name": "Victoria Memorial",
+          "lat": 22.5448,
+          "lon": 88.3426,
+          "description": "Grand white Makrana marble museum and park built in Kolkata in Indo-Saracenic revival style.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata",
+          "image": "assets/landmarks/victoria-memorial.jpg"
+        },
+        {
+          "name": "Howrah Bridge",
+          "lat": 22.5851,
+          "lon": 88.3468,
+          "description": "Massive balanced cantilever steel bridge spanning the Hooghly River, a defining icon of Kolkata.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Howrah_Bridge",
+          "image": "assets/landmarks/howrah-bridge.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "stateId": "telangana",
+      "tier": 1,
+      "lat": 17.385,
+      "lon": 78.4867,
+      "transliteration": "Haidarābād",
+      "devanagari": "हैदराबाद",
+      "localScript": {
+        "label": "Telugu",
+        "text": "హైదరాబాద్"
+      },
+      "historicalNames": [
+        "Bhagyanagar",
+        "Golconda"
+      ],
+      "population": "~6.8M city / ~10.5M metro",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 85.1%, Islam 12.7%, Christianity 1.3%",
+      "summary": [
+        "Founded in 1591 along the Musi River by the Qutb Shahi dynasty, Hyderabad fuses Deccan Islamic architecture, historic pearl and bangle bazaars, and royal Nizami cuisine with a booming modern tech corridor (HITEC City).",
+        "Few Indian cities display such a vivid contrast between the winding alleys around Charminar and the gleaming glass skyline of its western suburbs."
+      ],
+      "landmarks": [
+        {
+          "name": "Charminar",
+          "lat": 17.3616,
+          "lon": 78.4747,
+          "description": "Iconic 1591 four-minaret granite landmark anchoring Hyderabad's bustling Old City pearl and bangle bazaars.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charminar",
+          "image": "assets/landmarks/charminar.jpg"
+        },
+        {
+          "name": "Golconda Fort",
+          "lat": 17.3833,
+          "lon": 78.4011,
+          "description": "Acoustically engineered medieval citadel famed historically as the center of India's diamond trade.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Golconda",
+          "image": "assets/landmarks/golconda-fort.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pune",
+      "name": "Pune",
+      "stateId": "maharashtra",
+      "tier": 1,
+      "lat": 18.5204,
+      "lon": 73.8567,
+      "transliteration": "Puṇe",
+      "devanagari": "पुणे",
+      "localScript": {
+        "label": "Marathi",
+        "text": "पुणे"
+      },
+      "historicalNames": [
+        "Poona",
+        "Punyanagari"
+      ],
+      "population": "~3.1M city / ~7M metro",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Set just inland of the Western Ghats, Pune is Maharashtra's cultural and educational capital. Once the seat of the Maratha Peshwas, it remains rich in historical wadas, classical music gatherings, and university campuses.",
+        "Its pleasant plateau climate, nearby Sahyadri hill forts, and active café scene make it one of western India's most livable metros."
+      ],
+      "landmarks": [
+        {
+          "name": "Shaniwar Wada",
+          "lat": 18.5196,
+          "lon": 73.8553,
+          "description": "Eighteenth-century seat of the Maratha Peshwas in Pune, framed by fortified stone walls and gates.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shaniwar_Wada",
+          "image": "assets/landmarks/shaniwar-wada.jpg"
+        },
+        {
+          "name": "Aga Khan Palace",
+          "lat": 18.5523,
+          "lon": 73.9015,
+          "description": "Italianate colonial landmark in Pune closely tied to Mahatma Gandhi and India's freedom movement.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Aga_Khan_Palace",
+          "image": "assets/landmarks/aga-khan-palace.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ahmedabad",
+      "name": "Ahmedabad",
+      "stateId": "gujarat",
+      "tier": 1,
+      "lat": 23.0225,
+      "lon": 72.5714,
+      "transliteration": "Amdāvād",
+      "devanagari": "अहमदाबाद",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "અમદાવાદ"
+      },
+      "historicalNames": [
+        "Aśāval",
+        "Karnavati",
+        "Ahmadabad"
+      ],
+      "population": "~5.6M city / ~8.5M metro",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Straddling the Sabarmati River, Ahmedabad became India's first UNESCO World Heritage City for its intricately carved wooden pol neighborhoods, Indo-Islamic stone mosques, and vibrant merchant culture.",
+        "Historically known as the 'Manchester of India' for its textile mills, it also preserves Sabarmati Ashram—Mahatma Gandhi's base during the independence struggle."
+      ],
+      "landmarks": [
+        {
+          "name": "Sabarmati Ashram",
+          "lat": 23.0608,
+          "lon": 72.5809,
+          "description": "Tranquil riverside retreat in Ahmedabad that served as Mahatma Gandhi's headquarters.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sabarmati_Ashram",
+          "image": "assets/landmarks/sabarmati-ashram.jpg"
+        },
+        {
+          "name": "Adalaj Stepwell",
+          "lat": 23.1667,
+          "lon": 72.58,
+          "description": "Five-story intricately carved sandstone stepwell blending Hindu and Islamic motifs.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Adalaj_Stepwell",
+          "image": "assets/landmarks/adalaj-stepwell.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "stateId": "rajasthan",
+      "tier": 2,
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "transliteration": "Jaypur",
+      "devanagari": "जयपुर",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Pink City",
+        "Amber (predecessor)"
+      ],
+      "population": "~3.1M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Founded in 1727 by Maharaja Sawai Jai Singh II as one of India's first planned grid cities, Jaipur forms a cornerstone of the Golden Triangle. Its terracotta-pink old city walls enclose bustling bazaars, palaces, and craft guilds.",
+        "Surrounded by rugged Aravalli hills crowned by Amber and Nahargarh forts, the city is world-famous for block-printed textiles, gemstones, and the astronomical instruments of Jantar Mantar."
+      ],
+      "landmarks": [
+        {
+          "name": "Hawa Mahal",
+          "lat": 26.9239,
+          "lon": 75.8267,
+          "description": "Honeycombed five-story pink sandstone palace facade pierced by 953 breeze-catching jharokha windows.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hawa_Mahal",
+          "image": "assets/landmarks/hawa-mahal.jpg"
+        },
+        {
+          "name": "Amber Fort",
+          "lat": 26.9855,
+          "lon": 75.8513,
+          "description": "Hilltop Rajput sandstone-and-marble palace overlooking Maota Lake outside Jaipur.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amber_Fort",
+          "image": "assets/landmarks/amber-fort.jpg"
+        },
+        {
+          "name": "Jantar Mantar",
+          "lat": 26.9247,
+          "lon": 75.8246,
+          "description": "Largest stone astronomical observatory in the world, featuring the giant Samrat Yantra sundial.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur",
+          "image": "assets/landmarks/jantar-mantar-jaipur.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lucknow",
+      "name": "Lucknow",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "lat": 26.8467,
+      "lon": 80.9462,
+      "transliteration": "Lakhnaū",
+      "devanagari": "लखनऊ",
+      "localScript": {
+        "label": "Urdu",
+        "text": "لکھنؤ"
+      },
+      "historicalNames": [
+        "Awadh",
+        "Lakshmanpur"
+      ],
+      "population": "~2.8M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "The historic capital of the Nawabs of Awadh sits along the Gomti River and is synonymous with refined etiquette (tehzeeb), Urdu poetry, chikankari embroidery, and slow-cooked Awadhi cuisine including dum biryani and galouti kebabs.",
+        "Monumental stucco gateways, grand imambaras, and colonial ruins give the city a layered architectural silhouette."
+      ],
+      "landmarks": [
+        {
+          "name": "Bara Imambara",
+          "lat": 26.869,
+          "lon": 80.9126,
+          "description": "Monumental 18th-century Lucknow hall featuring an unsupported arched ceiling and labyrinthine Bhulbhulaiya passages.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bara_Imambara"
+        },
+        {
+          "name": "Rumi Darwaza",
+          "lat": 26.8712,
+          "lon": 80.9114,
+          "description": "Ornate 18th-century gateway rising 60 feet in Lucknow as the city's emblem of Awadhi architecture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rumi_Darwaza",
+          "image": "assets/landmarks/rumi-darwaza.jpg"
+        }
+      ]
+    },
+    {
+      "id": "varanasi",
+      "name": "Varanasi",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "lat": 25.3176,
+      "lon": 82.9739,
+      "transliteration": "Vārāṇasī",
+      "devanagari": "वाराणसी",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Kashi",
+        "Benares"
+      ],
+      "population": "~1.2M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Set along a sweeping crescent of the Ganga River, Varanasi is among the oldest continuously inhabited cities in the world. Over eighty stone ghats descend into the water, anchoring daily rituals from dawn prayers to evening Ganga Aarti.",
+        "It is equally celebrated for Banarasi silk weaving, classical music lineages, nearby Buddhist heritage at Sarnath, and centuries-old alleyway eateries."
+      ],
+      "landmarks": [
+        {
+          "name": "Kashi Vishwanath Corridor",
+          "lat": 25.3109,
+          "lon": 83.0107,
+          "description": "Ancient Shiva temple complex linked directly to the Ganga via the revitalized riverfront corridor.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+          "image": "assets/landmarks/kashi-vishwanath-corridor.jpg"
+        },
+        {
+          "name": "Sarnath Dhamek Stupa",
+          "lat": 25.3811,
+          "lon": 83.0245,
+          "description": "Peaceful Buddhist site outside Varanasi where the Buddha delivered his first sermon after enlightenment.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sarnath",
+          "image": "assets/landmarks/sarnath-dhamek-stupa.jpg"
+        }
+      ]
+    },
+    {
+      "id": "agra",
+      "name": "Agra",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "lat": 27.1767,
+      "lon": 78.0081,
+      "transliteration": "Āgrā",
+      "devanagari": "आगरा",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Akbarabad"
+      ],
+      "population": "~1.6M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Situated on the Yamuna River south of Delhi, Agra reached its architectural zenith as the capital of the Mughal Empire in the 16th and 17th centuries.",
+        "Three UNESCO World Heritage Sites—the Taj Mahal, Agra Fort, and nearby Fatehpur Sikri—draw visitors from across the globe to admire inlaid marble craftsmanship (pietra dura)."
+      ],
+      "landmarks": [
+        {
+          "name": "Taj Mahal",
+          "lat": 27.1751,
+          "lon": 78.0421,
+          "description": "Shah Jahan's iconic ivory-white marble mausoleum on the Yamuna, crowning achievement of Mughal architecture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Taj_Mahal",
+          "image": "assets/landmarks/taj-mahal.jpg"
+        },
+        {
+          "name": "Agra Fort",
+          "lat": 27.1795,
+          "lon": 78.0211,
+          "description": "Massive red sandstone imperial fortress enclosing marbled Mughal palaces with direct views of the Taj Mahal.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Agra_Fort",
+          "image": "assets/landmarks/agra-fort.jpg"
+        }
+      ]
+    },
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "stateId": "chandigarh",
+      "tier": 2,
+      "lat": 30.7333,
+      "lon": 76.7794,
+      "transliteration": "Chandigarh",
+      "devanagari": "चंडीगढ़",
+      "localScript": {
+        "label": "Punjabi (Gurmukhi)",
+        "text": "ਚੰਡੀਗੜ੍ਹ"
+      },
+      "historicalNames": [
+        "The City Beautiful"
+      ],
+      "population": "Major urban center in Chandigarh",
+      "languages": [
+        "Hindi",
+        "Punjabi",
+        "English"
+      ],
+      "religions": "Hinduism 80.8%, Sikhism 13.1%, Islam 4.9%",
+      "summary": [
+        "Chandigarh is a Tier 2 city in Chandigarh (North India), located at 30.73°N, 76.78°E.",
+        "A union territory serving as the shared capital of both Punjab and Haryana, Chandigarh is India's most famous planned modernist city, laid out in numbered sectors by architect Le Corbusier."
+      ],
+      "landmarks": [
+        {
+          "name": "Capitol Complex",
+          "lat": 30.758,
+          "lon": 76.8053,
+          "description": "UNESCO-listed modernist civic ensemble in Sector 1 designed by Le Corbusier, including the Secretariat, High Court, and Open Hand.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+          "image": "assets/landmarks/capitol-complex-le-corbusier.jpg"
+        },
+        {
+          "name": "Rock Garden of Chandigarh",
+          "lat": 30.7525,
+          "lon": 76.8101,
+          "description": "Sprawling sculpture park created secretly by Nek Chand entirely from recycled ceramics, bangles, and industrial waste.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rock_Garden_of_Chandigarh",
+          "image": "assets/landmarks/rock-garden-of-chandigarh.jpg"
+        },
+        {
+          "name": "Sukhna Lake",
+          "lat": 30.7421,
+          "lon": 76.8188,
+          "description": "Rain-fed Shivalik foothill reservoir framing a quiet promenade and bird habitat on Chandigarh's northern edge.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sukhna_Lake",
+          "image": "assets/landmarks/sukhna-lake.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-chandigarh.jpg"
+    },
+    {
+      "id": "amritsar",
+      "name": "Amritsar",
+      "stateId": "punjab",
+      "tier": 2,
+      "lat": 31.634,
+      "lon": 74.8723,
+      "transliteration": "Amṛtsar",
+      "devanagari": "अमृतसर",
+      "localScript": {
+        "label": "Punjabi (Gurmukhi)",
+        "text": "ਅੰਮ੍ਰਿਤਸਰ"
+      },
+      "historicalNames": [
+        "Ramdaspur"
+      ],
+      "population": "~1.1M (2011 census)",
+      "languages": [
+        "Punjabi",
+        "Hindi"
+      ],
+      "religions": "Sikhism 57.7%, Hinduism 38.5%, Islam 1.9%",
+      "summary": [
+        "Founded in 1577 by Guru Ram Das, Amritsar is the spiritual center of Sikhism and a vibrant hub of Punjabi hospitality and cuisine. The gilded Harmandir Sahib floats serenely within its sacred tank.",
+        "Around the historic walled city, dense bazaars serve iconic kulchas, lassi, and jalebi alongside memorials such as Jallianwala Bagh and the Partition Museum."
+      ],
+      "landmarks": [
+        {
+          "name": "Golden Temple",
+          "lat": 31.62,
+          "lon": 74.8765,
+          "description": "Holiest shrine of Sikhism, floating within the reflective Amrit Sarovar tank and running the world's largest community kitchen.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Golden_Temple",
+          "image": "assets/landmarks/golden-temple-harmandir-sahib.jpg"
+        },
+        {
+          "name": "Partition Museum",
+          "lat": 31.6277,
+          "lon": 74.8794,
+          "description": "Moving Amritsar museum preserving oral histories, letters, and artifacts from the 1947 Partition.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Partition_Museum",
+          "image": "assets/landmarks/partition-museum.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-amritsar.jpg"
+    },
+    {
+      "id": "srinagar",
+      "name": "Srinagar",
+      "stateId": "jammu-kashmir",
+      "tier": 2,
+      "lat": 34.0837,
+      "lon": 74.7973,
+      "transliteration": "Śrīnagar",
+      "devanagari": "श्रीनगर",
+      "localScript": {
+        "label": "Urdu",
+        "text": "سرینگر"
+      },
+      "historicalNames": [
+        "Pravarapura"
+      ],
+      "population": "~1.2M (2011 census)",
+      "languages": [
+        "Kashmiri",
+        "Dogri",
+        "Urdu",
+        "Hindi"
+      ],
+      "religions": "Islam 68.3%, Hinduism 28.4%, Sikhism 1.9%",
+      "summary": [
+        "The summer capital of Jammu and Kashmir sits at the heart of the Himalayan Vale of Kashmir along the Jhelum River and Dal Lake. Carved wooden houseboats, shikaras, and terraced Mughal gardens define its iconic skyline.",
+        "Its old-city bazaars carry centuries of craft heritage in saffron, copperware, carpets, and handwoven Pashmina."
+      ],
+      "landmarks": [
+        {
+          "name": "Dal Lake",
+          "lat": 34.1112,
+          "lon": 74.8685,
+          "description": "Iconic urban alpine lake in Srinagar framed by Zabarwan peaks, cedar houseboats, and floating gardens.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dal_Lake",
+          "image": "assets/landmarks/dal-lake-houseboats.jpg"
+        },
+        {
+          "name": "Nishat Bagh",
+          "lat": 34.1243,
+          "lon": 74.8806,
+          "description": "Second-largest terraced Mughal garden overlooking Dal Lake in Srinagar.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nishat_Bagh",
+          "image": "assets/landmarks/nishat-bagh.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-srinagar.jpg"
+    },
+    {
+      "id": "leh",
+      "name": "Leh",
+      "stateId": "ladakh",
+      "tier": 2,
+      "lat": 34.1526,
+      "lon": 77.5771,
+      "transliteration": "Leh",
+      "devanagari": "लेह",
+      "localScript": {
+        "label": "Tibetan (Bhoti)",
+        "text": "གླེ"
+      },
+      "historicalNames": [
+        "Capital of Ladakh"
+      ],
+      "population": "~31K town",
+      "languages": [
+        "Ladakhi",
+        "Tibetan",
+        "Hindi",
+        "Urdu",
+        "Balti"
+      ],
+      "religions": "Islam 46.4%, Buddhism 39.7%, Hinduism 12.1%",
+      "summary": [
+        "Perched at 3,500 meters in the upper Indus Valley, Leh was once a key crossroads on trans-Himalayan caravan routes. A nine-story mud-brick royal palace overlooks whitewashed lanes and bustling trekkers' cafés.",
+        "Surrounding cliffside monasteries and crisp alpine light make it the cultural heart of Ladakh."
+      ],
+      "landmarks": [
+        {
+          "name": "Leh Palace",
+          "lat": 34.166,
+          "lon": 77.5861,
+          "description": "Seventeenth-century nine-story mud-brick royal palace looming dramatically above Leh's old town.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Leh_Palace",
+          "image": "assets/landmarks/leh-palace.jpg"
+        },
+        {
+          "name": "Shanti Stupa",
+          "lat": 34.1743,
+          "lon": 77.5746,
+          "description": "White-domed Buddhist peace pagoda perched atop a steep hilltop overlooking Leh.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shanti_Stupa,_Ladakh",
+          "image": "assets/landmarks/shanti-stupa.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shimla",
+      "name": "Shimla",
+      "stateId": "himachal-pradesh",
+      "tier": 2,
+      "lat": 31.1048,
+      "lon": 77.1734,
+      "transliteration": "Shimla",
+      "devanagari": "हिमाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi / Pahari",
+        "text": "हिमाचल प्रदेश"
+      },
+      "historicalNames": [
+        "Simla"
+      ],
+      "population": "Major urban center in Himachal Pradesh",
+      "languages": [
+        "Hindi",
+        "Pahari",
+        "Kangri",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 95.2%, Islam 2.2%, Buddhism 1.1%",
+      "summary": [
+        "Shimla is a Tier 2 city in Himachal Pradesh (North India), located at 31.10°N, 77.17°E.",
+        "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain."
+      ],
+      "landmarks": [
+        {
+          "name": "The Ridge & Christ Church",
+          "lat": 31.1044,
+          "lon": 77.1757,
+          "description": "Neo-Gothic 1857 hilltop church overlooking Shimla's Ridge, one of North India's oldest churches.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+          "image": "assets/landmarks/the-ridge-christ-church.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dehradun",
+      "name": "Dehradun",
+      "stateId": "uttarakhand",
+      "tier": 2,
+      "lat": 30.3165,
+      "lon": 78.0322,
+      "transliteration": "Dehradun",
+      "devanagari": "उत्तराखंड",
+      "localScript": {
+        "label": "Hindi / Garhwali",
+        "text": "उत्तराखंड"
+      },
+      "historicalNames": [
+        "Doon Valley"
+      ],
+      "population": "Major urban center in Uttarakhand",
+      "languages": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni"
+      ],
+      "religions": "Hinduism 83.0%, Islam 13.9%, Sikhism 2.3%",
+      "summary": [
+        "Dehradun is a Tier 2 city in Uttarakhand (North India), located at 30.32°N, 78.03°E.",
+        "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
+      ]
+    },
+    {
+      "id": "patna",
+      "name": "Patna",
+      "stateId": "bihar",
+      "tier": 2,
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "transliteration": "Patna",
+      "devanagari": "बिहार",
+      "localScript": {
+        "label": "Hindi / Maithili",
+        "text": "बिहार"
+      },
+      "historicalNames": [
+        "Pataliputra",
+        "Azimabad"
+      ],
+      "population": "Major urban center in Bihar",
+      "languages": [
+        "Hindi",
+        "Bhojpuri",
+        "Maithili",
+        "Magahi",
+        "Urdu"
+      ],
+      "religions": "Hinduism 82.7%, Islam 16.9%",
+      "summary": [
+        "Patna is a Tier 2 city in Bihar (East India), located at 25.59°N, 85.14°E.",
+        "Set across the fertile Gangetic plain in eastern India, Bihar was the cradle of ancient empires including the Maurya and Gupta dynasties. Both Buddhism and Jainism took deep root here, making it a global pilgrimage corridor."
+      ],
+      "landmarks": [
+        {
+          "name": "Golghar",
+          "lat": 25.6207,
+          "lon": 85.1394,
+          "description": "Beehive-shaped 1786 granary on Patna's riverfront offering sweeping views across the Ganga plain.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Golghar",
+          "image": "assets/landmarks/golghar.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ranchi",
+      "name": "Ranchi",
+      "stateId": "jharkhand",
+      "tier": 2,
+      "lat": 23.3441,
+      "lon": 85.3096,
+      "transliteration": "Ranchi",
+      "devanagari": "झारखंड",
+      "localScript": {
+        "label": "Ol Chiki (Santali)",
+        "text": "ᱡᱷᱟᱨᱠᱷᱚᱸᱰ"
+      },
+      "historicalNames": [
+        "Lohardaga (early)"
+      ],
+      "population": "Major urban center in Jharkhand",
+      "languages": [
+        "Hindi",
+        "Santali",
+        "Bengali",
+        "Nagpuri",
+        "Mundari"
+      ],
+      "religions": "Hinduism 67.8%, Islam 14.5%, Sarna & others 12.8%, Christianity 4.3%",
+      "summary": [
+        "Ranchi is a Tier 2 city in Jharkhand (East India), located at 23.34°N, 85.31°E.",
+        "Situated on the forested Chota Nagpur Plateau in eastern India, Jharkhand—literally 'Land of Forests'—contains rich mineral reserves, rolling hills, waterfalls, and deep Sal forests."
+      ],
+      "landmarks": [
+        {
+          "name": "Hundru Falls",
+          "lat": 23.4501,
+          "lon": 85.6669,
+          "description": "Dramatic 98-meter cascade where the Subarnarekha River drops off the Chota Nagpur Plateau edge.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hundru_Falls",
+          "image": "assets/landmarks/hundru-falls.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bhubaneswar",
+      "name": "Bhubaneswar",
+      "stateId": "odisha",
+      "tier": 2,
+      "lat": 20.2961,
+      "lon": 85.8245,
+      "transliteration": "Bhubaneswar",
+      "devanagari": "ओडिशा",
+      "localScript": {
+        "label": "Odia",
+        "text": "ଓଡ଼ିଶା"
+      },
+      "historicalNames": [
+        "Temple City of India"
+      ],
+      "population": "Major urban center in Odisha",
+      "languages": [
+        "Odia",
+        "Sambalpuri",
+        "Hindi"
+      ],
+      "religions": "Hinduism 93.6%, Christianity 2.8%, Islam 2.2%",
+      "summary": [
+        "Bhubaneswar is a Tier 2 city in Odisha (East India), located at 20.30°N, 85.82°E.",
+        "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
+      ]
+    },
+    {
+      "id": "guwahati",
+      "name": "Guwahati",
+      "stateId": "assam",
+      "tier": 2,
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "transliteration": "Guwahati",
+      "devanagari": "असम",
+      "localScript": {
+        "label": "Assamese",
+        "text": "অসম"
+      },
+      "historicalNames": [
+        "Gauhati",
+        "Pragjyotishpura"
+      ],
+      "population": "Major urban center in Assam",
+      "languages": [
+        "Assamese",
+        "Bengali",
+        "Bodo"
+      ],
+      "religions": "Hinduism 61.5%, Islam 34.2%, Christianity 3.7%",
+      "summary": [
+        "Guwahati is a Tier 2 city in Assam (Northeast India), located at 26.14°N, 91.74°E.",
+        "Anchored by the sweeping Brahmaputra River valley, Assam is the gateway to Northeast India. Lush tea gardens, river islands like Majuli, and monsoon floodplains define its geography and agricultural rhythm."
+      ],
+      "landmarks": [
+        {
+          "name": "Kamakhya Temple",
+          "lat": 26.1664,
+          "lon": 91.7055,
+          "description": "Revered Shakti Peetha perched on Nilachal Hill above Guwahati, central to Assamese tantric traditions and Ambubachi Mela.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+          "image": "assets/landmarks/kamakhya-temple.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shillong",
+      "name": "Shillong",
+      "stateId": "meghalaya",
+      "tier": 2,
+      "lat": 25.5788,
+      "lon": 91.8933,
+      "transliteration": "Shillong",
+      "devanagari": "मेघालय",
+      "localScript": {
+        "label": "Khasi / English",
+        "text": "Meghalaya"
+      },
+      "historicalNames": [
+        "Scotland of the East"
+      ],
+      "population": "Major urban center in Meghalaya",
+      "languages": [
+        "English",
+        "Khasi",
+        "Garo",
+        "Pnar"
+      ],
+      "religions": "Christianity 74.6%, Hinduism 11.5%, Islam 4.4%, Indigenous faiths 8.7%",
+      "summary": [
+        "Shillong is a Tier 2 city in Meghalaya (Northeast India), located at 25.58°N, 91.89°E.",
+        "Meaning 'Abode of Clouds,' Meghalaya rises over the Khasi, Jaintia, and Garo Hills above the plains of Bangladesh. Towns like Cherrapunji and Mawsynram receive some of the heaviest monsoon rainfall on Earth."
+      ],
+      "landmarks": [
+        {
+          "name": "Umiam Lake",
+          "lat": 25.6621,
+          "lon": 91.8944,
+          "description": "Expansive pine-ringed reservoir nestled in the hills just north of Shillong.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Umiam_Lake",
+          "image": "assets/landmarks/umiam-lake.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-shillong.jpg"
+    },
+    {
+      "id": "gangtok",
+      "name": "Gangtok",
+      "stateId": "sikkim",
+      "tier": 2,
+      "lat": 27.3389,
+      "lon": 88.6065,
+      "transliteration": "Gangtok",
+      "devanagari": "सिक्किम",
+      "localScript": {
+        "label": "Nepali",
+        "text": "सिक्किम"
+      },
+      "historicalNames": [
+        "Lo-Men-Jong"
+      ],
+      "population": "Major urban center in Sikkim",
+      "languages": [
+        "Nepali",
+        "Bhutia",
+        "Lepcha",
+        "English"
+      ],
+      "religions": "Hinduism 57.8%, Buddhism 27.4%, Christianity 9.9%",
+      "summary": [
+        "Gangtok is a Tier 2 city in Sikkim (Northeast India), located at 27.34°N, 88.61°E.",
+        "Nestled in the Eastern Himalayas between Nepal, Bhutan, and Tibet, Sikkim climbs dramatically from subtropical river valleys to Kanchenjunga—the world's third-highest peak."
+      ],
+      "landmarks": [
+        {
+          "name": "Rumtek Monastery",
+          "lat": 27.2886,
+          "lon": 88.5618,
+          "description": "Grand Tibetan Buddhist monastery overlooking Gangtok, renowned for intricate murals and masked dances.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rumtek_Monastery",
+          "image": "assets/landmarks/rumtek-monastery.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-gangtok.jpg"
+    },
+    {
+      "id": "imphal",
+      "name": "Imphal",
+      "stateId": "manipur",
+      "tier": 2,
+      "lat": 24.817,
+      "lon": 93.9368,
+      "transliteration": "Imphal",
+      "devanagari": "मणिपुर",
+      "localScript": {
+        "label": "Meitei Mayek",
+        "text": "ꯃꯅꯤꯄꯨꯔ"
+      },
+      "historicalNames": [
+        "Kangla"
+      ],
+      "population": "Major urban center in Manipur",
+      "languages": [
+        "Meitei (Manipuri)",
+        "English",
+        "Tangkhul",
+        "Thadou"
+      ],
+      "religions": "Hinduism 41.4%, Christianity 41.3%, Islam 8.4%, Sanamahi 7.8%",
+      "summary": [
+        "Imphal is a Tier 2 city in Manipur (Northeast India), located at 24.82°N, 93.94°E.",
+        "Ringed by forested hills in India's far northeast, Manipur centers on the oval Imphal Valley and Loktak Lake—famous for its floating vegetation islands called phumdis and the world's only floating national park."
+      ],
+      "landmarks": [
+        {
+          "name": "Kangla Fort",
+          "lat": 24.8081,
+          "lon": 93.9422,
+          "description": "Ancient seat of Manipur's rulers along the Imphal River, rich in archaeological and ceremonial heritage.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kangla_Fort",
+          "image": "assets/landmarks/kangla-fort.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-imphal.jpg"
+    },
+    {
+      "id": "agartala",
+      "name": "Agartala",
+      "stateId": "tripura",
+      "tier": 2,
+      "lat": 23.8315,
+      "lon": 91.2868,
+      "transliteration": "Agartala",
+      "devanagari": "त्रिपुरा",
+      "localScript": {
+        "label": "Bengali",
+        "text": "ত্রিপুরা"
+      },
+      "historicalNames": [
+        "Haveli"
+      ],
+      "population": "Major urban center in Tripura",
+      "languages": [
+        "Bengali",
+        "Kokborok",
+        "English"
+      ],
+      "religions": "Hinduism 83.4%, Islam 8.6%, Christianity 4.4%, Buddhism 3.4%",
+      "summary": [
+        "Agartala is a Tier 2 city in Tripura (Northeast India), located at 23.83°N, 91.29°E.",
+        "Surrounded on three sides by Bangladesh, Tripura is a hilly northeastern state woven with rivers, bamboo groves, and royal palaces from the former Manikya dynasty."
+      ],
+      "landmarks": [
+        {
+          "name": "Ujjayanta Palace",
+          "lat": 23.8375,
+          "lon": 91.2826,
+          "description": "Neoclassical white royal palace in Agartala surrounded by formal gardens and twin artificial lakes.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ujjayanta_Palace",
+          "image": "assets/landmarks/ujjayanta-palace.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-agartala.jpg"
+    },
+    {
+      "id": "aizawl",
+      "name": "Aizawl",
+      "stateId": "mizoram",
+      "tier": 2,
+      "lat": 23.7271,
+      "lon": 92.7176,
+      "transliteration": "Aizawl",
+      "devanagari": "मिज़ोरम",
+      "localScript": {
+        "label": "Mizo",
+        "text": "Mizoram"
+      },
+      "historicalNames": [
+        "Aijal"
+      ],
+      "population": "Major urban center in Mizoram",
+      "languages": [
+        "Mizo",
+        "English"
+      ],
+      "religions": "Christianity 87.2%, Buddhism 8.5%, Hinduism 2.7%",
+      "summary": [
+        "Aizawl is a Tier 2 city in Mizoram (Northeast India), located at 23.73°N, 92.72°E.",
+        "A steep, emerald landscape of parallel north-south ridges and deep river valleys, Mizoram borders both Myanmar and Bangladesh. Hilltop towns like Aizawl cling dramatically to narrow mountain crests."
+      ],
+      "coverImage": "assets/covers/city-aizawl.jpg"
+    },
+    {
+      "id": "kohima",
+      "name": "Kohima",
+      "stateId": "nagaland",
+      "tier": 2,
+      "lat": 25.6751,
+      "lon": 94.1086,
+      "transliteration": "Kohima",
+      "devanagari": "नागालैंड",
+      "localScript": {
+        "label": "English",
+        "text": "Nagaland"
+      },
+      "historicalNames": [
+        "Kewhira"
+      ],
+      "population": "Major urban center in Nagaland",
+      "languages": [
+        "English",
+        "Nagamese",
+        "Ao",
+        "Angami",
+        "Sema",
+        "Konyak"
+      ],
+      "religions": "Christianity 87.9%, Hinduism 8.7%, Islam 2.5%",
+      "summary": [
+        "Kohima is a Tier 2 city in Nagaland (Northeast India), located at 25.68°N, 94.11°E.",
+        "Rising sharply along India's border with Myanmar, Nagaland is home to sixteen major tribes, each with distinctive woven shawls, folk music, architecture, and seasonal harvest festivals."
+      ],
+      "landmarks": [
+        {
+          "name": "Kisama Heritage Village",
+          "lat": 25.6033,
+          "lon": 94.1135,
+          "description": "Hillside cultural village hosting the annual Hornbill Festival showcasing Nagaland's sixteen major tribes.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+          "image": "assets/landmarks/kisama-heritage-village.jpg"
+        },
+        {
+          "name": "Dzukou Valley",
+          "lat": 25.554,
+          "lon": 94.0725,
+          "description": "High-altitude valley straddling Nagaland and Manipur carpeted in bamboo and seasonal wild lilies.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dz%C3%BCkou_Valley",
+          "image": "assets/landmarks/dzukou-valley.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-kohima.jpg"
+    },
+    {
+      "id": "itanagar",
+      "name": "Itanagar",
+      "stateId": "arunachal-pradesh",
+      "tier": 2,
+      "lat": 27.0844,
+      "lon": 93.6053,
+      "transliteration": "Itanagar",
+      "devanagari": "अरुणाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "अरुणाचल प्रदेश"
+      },
+      "historicalNames": [
+        "Mayapur (historic)"
+      ],
+      "population": "Major urban center in Arunachal Pradesh",
+      "languages": [
+        "English",
+        "Nyishi",
+        "Adi",
+        "Monpa",
+        "Apatani",
+        "Hindi"
+      ],
+      "religions": "Christianity 30.3%, Hinduism 29.0%, Donyi-Polo & others 26.2%, Buddhism 11.8%",
+      "summary": [
+        "Itanagar is a Tier 2 city in Arunachal Pradesh (Northeast India), located at 27.08°N, 93.61°E.",
+        "India's easternmost state, nicknamed the 'Land of the Dawn-Lit Mountains,' rises from Brahmaputra foothills into snowbound Eastern Himalayan passes. More than twenty major tribes preserve distinct languages, weaving traditions, and harvest festivals."
+      ],
+      "coverImage": "assets/covers/city-itanagar.jpg"
+    },
+    {
+      "id": "bhopal",
+      "name": "Bhopal",
+      "stateId": "madhya-pradesh",
+      "tier": 2,
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "transliteration": "Bhopal",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Bhopal State"
+      ],
+      "population": "Major urban center in Madhya Pradesh",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Bhopal is a Tier 2 city in Madhya Pradesh (Central India), located at 23.26°N, 77.41°E.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ],
+      "coverImage": "assets/covers/city-bhopal.jpg"
+    },
+    {
+      "id": "indore",
+      "name": "Indore",
+      "stateId": "madhya-pradesh",
+      "tier": 2,
+      "lat": 22.7196,
+      "lon": 75.8577,
+      "transliteration": "Indore",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Indrapur",
+        "Holkar State capital"
+      ],
+      "population": "Major urban center in Madhya Pradesh",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Indore is a Tier 2 city in Madhya Pradesh (Central India), located at 22.72°N, 75.86°E.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ],
+      "coverImage": "assets/covers/city-indore.jpg"
+    },
+    {
+      "id": "raipur",
+      "name": "Raipur",
+      "stateId": "chhattisgarh",
+      "tier": 2,
+      "lat": 21.2514,
+      "lon": 81.6296,
+      "transliteration": "Raipur",
+      "devanagari": "छत्तीसगढ़",
+      "localScript": {
+        "label": "Hindi / Chhattisgarhi",
+        "text": "छत्तीसगढ़"
+      },
+      "historicalNames": [
+        "Dakshin Kosala"
+      ],
+      "population": "Major urban center in Chhattisgarh",
+      "languages": [
+        "Hindi",
+        "Chhattisgarhi",
+        "Gondi"
+      ],
+      "religions": "Hinduism 93.2%, Islam 2.0%, Christianity 1.9%",
+      "summary": [
+        "Raipur is a Tier 2 city in Chhattisgarh (Central India), located at 21.25°N, 81.63°E.",
+        "Carved out of Madhya Pradesh in 2000, Chhattisgarh spans lush forested plateaus, river basins, and mineral-rich highlands in central India. Rice cultivation in the central plain earned it the nickname 'Rice Bowl of Central India.'"
+      ],
+      "coverImage": "assets/covers/city-raipur.jpg"
+    },
+    {
+      "id": "nagpur",
+      "name": "Nagpur",
+      "stateId": "maharashtra",
+      "tier": 2,
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "transliteration": "Nagpur",
+      "devanagari": "महाराष्ट्र",
+      "localScript": {
+        "label": "Marathi",
+        "text": "महाराष्ट्र"
+      },
+      "historicalNames": [
+        "Central Provinces capital"
+      ],
+      "population": "Major urban center in Maharashtra",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Nagpur is a Tier 2 city in Maharashtra (West India), located at 21.15°N, 79.09°E.",
+        "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
+      ],
+      "coverImage": "assets/covers/city-nagpur.jpg"
+    },
+    {
+      "id": "surat",
+      "name": "Surat",
+      "stateId": "gujarat",
+      "tier": 2,
+      "lat": 21.1702,
+      "lon": 72.8311,
+      "transliteration": "Surat",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Suryapur"
+      ],
+      "population": "Major urban center in Gujarat",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Surat is a Tier 2 city in Gujarat (West India), located at 21.17°N, 72.83°E.",
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
+      ],
+      "coverImage": "assets/covers/city-surat.jpg"
+    },
+    {
+      "id": "vadodara",
+      "name": "Vadodara",
+      "stateId": "gujarat",
+      "tier": 2,
+      "lat": 22.3072,
+      "lon": 73.1812,
+      "transliteration": "Vadodara",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Baroda"
+      ],
+      "population": "Major urban center in Gujarat",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Vadodara is a Tier 2 city in Gujarat (West India), located at 22.31°N, 73.18°E.",
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
+      ],
+      "coverImage": "assets/covers/city-vadodara.jpg"
+    },
+    {
+      "id": "panaji",
+      "name": "Panaji",
+      "stateId": "goa",
+      "tier": 2,
+      "lat": 15.4909,
+      "lon": 73.8278,
+      "transliteration": "Panaji",
+      "devanagari": "गोवा",
+      "localScript": {
+        "label": "Konkani",
+        "text": "गोंय"
+      },
+      "historicalNames": [
+        "Panjim"
+      ],
+      "population": "Major urban center in Goa",
+      "languages": [
+        "Konkani",
+        "Marathi",
+        "English",
+        "Hindi"
+      ],
+      "religions": "Hinduism 66.1%, Christianity 25.1%, Islam 8.3%",
+      "summary": [
+        "Panaji is a Tier 2 city in Goa (West India), located at 15.49°N, 73.83°E.",
+        "India's smallest state by area occupies a lush strip of the Konkan coast between the Western Ghats and the Arabian Sea. Centuries of Portuguese rule layered baroque churches, azulejo tiles, and distinctive cuisine atop ancient Konkani roots."
+      ],
+      "coverImage": "assets/covers/city-panaji.jpg"
+    },
+    {
+      "id": "kochi",
+      "name": "Kochi",
+      "stateId": "kerala",
+      "tier": 2,
+      "lat": 9.9312,
+      "lon": 76.2673,
+      "transliteration": "Kocci",
+      "devanagari": "कोच्चि",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കൊച്ചി"
+      },
+      "historicalNames": [
+        "Cochin"
+      ],
+      "population": "~677K city / ~2.1M metro",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "A historic port straddling islands and peninsulas along the Malabar Coast, Kochi drew Arab, Chinese, Portuguese, Dutch, and British traders for centuries.",
+        "Fort Kochi's cantilevered fishing nets, spice warehouses, and biennial contemporary art festival blend cosmopolitan history with Kerala's coastal warmth."
+      ],
+      "landmarks": [
+        {
+          "name": "Fort Kochi & Fishing Nets",
+          "lat": 9.9679,
+          "lon": 76.2428,
+          "description": "Notable landmark (Fort Kochi & Fishing Nets) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Fort_Kochi_%26_Fishing_Nets"
+        },
+        {
+          "name": "Mattancherry Palace",
+          "lat": 9.9583,
+          "lon": 76.2593,
+          "description": "Dutch-renovated palace in Fort Kochi celebrated for vivid Kerala murals depicting Hindu epics.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mattancherry_Palace",
+          "image": "assets/landmarks/mattancherry-palace.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-kochi.jpg"
+    },
+    {
+      "id": "thiruvananthapuram",
+      "name": "Thiruvananthapuram",
+      "stateId": "kerala",
+      "tier": 2,
+      "lat": 8.5241,
+      "lon": 76.9366,
+      "transliteration": "Thiruvananthapuram",
+      "devanagari": "केरल",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കേരളം"
+      },
+      "historicalNames": [
+        "Trivandrum"
+      ],
+      "population": "Major urban center in Kerala",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "Thiruvananthapuram is a Tier 2 city in Kerala (South India), located at 8.52°N, 76.94°E.",
+        "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
+      ],
+      "landmarks": [
+        {
+          "name": "Padmanabhaswamy Temple",
+          "lat": 8.4828,
+          "lon": 76.9435,
+          "description": "Historic Travancore temple in Thiruvananthapuram blending Kerala and Dravidian architectural forms.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+          "image": "assets/landmarks/padmanabhaswamy-temple.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-thiruvananthapuram.jpg"
+    },
+    {
+      "id": "coimbatore",
+      "name": "Coimbatore",
+      "stateId": "tamil-nadu",
+      "tier": 2,
+      "lat": 11.0168,
+      "lon": 76.9558,
+      "transliteration": "Coimbatore",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Kovai"
+      ],
+      "population": "Major urban center in Tamil Nadu",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Coimbatore is a Tier 2 city in Tamil Nadu (South India), located at 11.02°N, 76.96°E.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ],
+      "coverImage": "assets/covers/city-coimbatore.jpg"
+    },
+    {
+      "id": "madurai",
+      "name": "Madurai",
+      "stateId": "tamil-nadu",
+      "tier": 2,
+      "lat": 9.9252,
+      "lon": 78.1198,
+      "transliteration": "Maturai",
+      "devanagari": "मदुरै",
+      "localScript": {
+        "label": "Tamil",
+        "text": "மதுரை"
+      },
+      "historicalNames": [
+        "Koodal",
+        "Athens of the East"
+      ],
+      "population": "~1.0M (2011 census)",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Built around the radiant Meenakshi Amman Temple on the banks of the Vaigai River, Madurai is a living ancient city of Tamil literature, Sangam heritage, and vibrant flower markets.",
+        "Concentric streets radiate from the temple towers, coming alive after dusk with night eateries serving jigarthanda, dosa, and fragrant jasmine garlands."
+      ],
+      "landmarks": [
+        {
+          "name": "Meenakshi Amman Temple",
+          "lat": 9.9195,
+          "lon": 78.1193,
+          "description": "Radiant historic temple complex in Madurai crowned by fourteen towering polychrome gopuram gateways.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+          "image": "assets/landmarks/meenakshi-amman-temple.jpg"
+        },
+        {
+          "name": "Thirumalai Nayakkar Mahal",
+          "lat": 9.9151,
+          "lon": 78.1238,
+          "description": "Grand 17th-century Indo-Saracenic palace in Madurai marked by towering stucco pillars.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thirumalai_Nayakkar_Palace",
+          "image": "assets/landmarks/thirumalai-nayakkar-mahal.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-madurai.jpg"
+    },
+    {
+      "id": "visakhapatnam",
+      "name": "Visakhapatnam",
+      "stateId": "andhra-pradesh",
+      "tier": 2,
+      "lat": 17.6868,
+      "lon": 83.2185,
+      "transliteration": "Viśākhapaṭṭaṇam",
+      "devanagari": "विशाखापट्टनम",
+      "localScript": {
+        "label": "Telugu",
+        "text": "విశాఖపట్నం"
+      },
+      "historicalNames": [
+        "Waltair",
+        "Vizag"
+      ],
+      "population": "~1.7M (2011 census)",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 90.9%, Islam 7.3%, Christianity 1.4%",
+      "summary": [
+        "Framed by rolling Eastern Ghats headlands and Bay of Bengal beaches, Visakhapatnam is Andhra Pradesh's largest coastal city and a major natural harbor.",
+        "Known historically as Waltair during the British Raj, it blends shipbuilding heritage, coastal cuisine, and easy access to the misty Araku Valley."
+      ],
+      "landmarks": [
+        {
+          "name": "RK Beach",
+          "lat": 17.7143,
+          "lon": 83.3237,
+          "description": "Lively coastal promenade lining Visakhapatnam's Bay of Bengal shoreline.",
+          "wikipedia": "https://en.wikipedia.org/wiki/RK_Beach",
+          "image": "assets/landmarks/rk-beach.jpg"
+        },
+        {
+          "name": "Kailasagiri Hill Park",
+          "lat": 17.7492,
+          "lon": 83.3422,
+          "description": "Hilltop park overlooking Visakhapatnam's coastline and curving natural harbor.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kailasagiri",
+          "image": "assets/landmarks/kailasagiri-hill-park.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-visakhapatnam.jpg"
+    },
+    {
+      "id": "vijayawada",
+      "name": "Vijayawada",
+      "stateId": "andhra-pradesh",
+      "tier": 2,
+      "lat": 16.5062,
+      "lon": 80.648,
+      "transliteration": "Vijayavāḍa",
+      "devanagari": "विजयवाड़ा",
+      "localScript": {
+        "label": "Telugu",
+        "text": "విజయవాడ"
+      },
+      "historicalNames": [
+        "Bezwada"
+      ],
+      "population": "~1.05M (2011 census)",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 90.9%, Islam 7.3%, Christianity 1.4%",
+      "summary": [
+        "Positioned on the fertile banks of the Krishna River, Vijayawada (historically Bezwada) is a bustling rail, agricultural, and cultural crossroads of coastal Andhra Pradesh.",
+        "Granite hills crowned by Kanaka Durga Temple overlook the expansive Prakasam Barrage and surrounding rice delta."
+      ],
+      "landmarks": [
+        {
+          "name": "Kanaka Durga Temple",
+          "lat": 16.515,
+          "lon": 80.6056,
+          "description": "Historic hilltop temple rising above the Krishna River in Vijayawada.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple",
+          "image": "assets/landmarks/kanaka-durga-temple.jpg"
+        },
+        {
+          "name": "Undavalli Caves",
+          "lat": 16.4969,
+          "lon": 80.5818,
+          "description": "Fourth-to-fifth-century rock-cut sandstone cave temples near Vijayawada featuring a monumental reclining Vishnu sculpture.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Undavalli_Caves",
+          "image": "assets/landmarks/undavalli-caves.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-vijayawada.jpg"
+    },
+    {
+      "id": "mysuru",
+      "name": "Mysuru",
+      "stateId": "karnataka",
+      "tier": 2,
+      "lat": 12.2958,
+      "lon": 76.6394,
+      "transliteration": "Mysuru",
+      "devanagari": "कर्नाटक",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಕರ್ನಾಟಕ"
+      },
+      "historicalNames": [
+        "Mysore"
+      ],
+      "population": "Major urban center in Karnataka",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Mysuru is a Tier 2 city in Karnataka (South India), located at 12.30°N, 76.64°E.",
+        "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
+      ],
+      "landmarks": [
+        {
+          "name": "Mysore Palace",
+          "lat": 12.3052,
+          "lon": 76.6552,
+          "description": "Opulent Indo-Saracenic royal residence in Mysuru illuminated by nearly 100,000 bulbs on Sunday evenings.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mysore_Palace",
+          "image": "assets/landmarks/mysore-palace.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-mysuru.jpg"
+    },
+    {
+      "id": "mangaluru",
+      "name": "Mangaluru",
+      "stateId": "karnataka",
+      "tier": 2,
+      "lat": 12.9141,
+      "lon": 74.856,
+      "transliteration": "Mangaluru",
+      "devanagari": "कर्नाटक",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಕರ್ನಾಟಕ"
+      },
+      "historicalNames": [
+        "Mangalore"
+      ],
+      "population": "Major urban center in Karnataka",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Mangaluru is a Tier 2 city in Karnataka (South India), located at 12.91°N, 74.86°E.",
+        "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
+      ],
+      "coverImage": "assets/covers/city-mangaluru.jpg"
+    },
+    {
+      "id": "jodhpur",
+      "name": "Jodhpur",
+      "stateId": "rajasthan",
+      "tier": 3,
+      "lat": 26.2389,
+      "lon": 73.0243,
+      "transliteration": "Jodhpur",
+      "devanagari": "जोधपुर",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Marwar",
+        "Blue City"
+      ],
+      "population": "~1.05M (2011 census)",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Perched on the edge of the Thar Desert, Jodhpur is instantly recognizable for the sea of indigo-washed houses clustered beneath the towering cliffside walls of Mehrangarh Fort.",
+        "Once the capital of Marwar, its bustling clock-tower markets, stepwells, and desert-style handicrafts remain vibrant."
+      ],
+      "landmarks": [
+        {
+          "name": "Mehrangarh Fort",
+          "lat": 26.2981,
+          "lon": 73.0185,
+          "description": "Colossal cliffside fort towering 120 meters above Jodhpur's indigo-painted old city.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mehrangarh",
+          "image": "assets/landmarks/mehrangarh-fort.jpg"
+        },
+        {
+          "name": "Toorji Ka Jhalra Stepwell",
+          "lat": 26.2962,
+          "lon": 73.0257,
+          "description": "Restored 18th-century red-sandstone stepwell tucked beneath Mehrangarh Fort in Jodhpur.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Toorji_Ka_Jhalra",
+          "image": "assets/landmarks/toorji-ka-jhalra-stepwell.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-jodhpur.jpg"
+    },
+    {
+      "id": "udaipur",
+      "name": "Udaipur",
+      "stateId": "rajasthan",
+      "tier": 3,
+      "lat": 24.5854,
+      "lon": 73.7125,
+      "transliteration": "Udaypur",
+      "devanagari": "उदयपुर",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Mewar",
+        "City of Lakes"
+      ],
+      "population": "~451K (2011 census)",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Cradled by the forested Aravalli Hills and shimmering interconnected lakes, Udaipur was founded in 1559 as the capital of Mewar. Marble palaces seem to float directly on Lake Pichola.",
+        "Renowned for miniature painting, rooftop lake views, and historic havelis, it offers one of Rajasthan's most serene urban panoramas."
+      ],
+      "landmarks": [
+        {
+          "name": "City Palace",
+          "lat": 24.5764,
+          "lon": 73.6835,
+          "description": "Sprawling white-marble and granite palace complex rising directly from the shore of Lake Pichola.",
+          "wikipedia": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur",
+          "image": "assets/landmarks/city-palace.jpg"
+        },
+        {
+          "name": "Lake Pichola",
+          "lat": 24.5714,
+          "lon": 73.679,
+          "description": "Picturesque artificial lake in Udaipur framed by marble palaces and Aravalli hills.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lake_Pichola",
+          "image": "assets/landmarks/lake-pichola.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-udaipur.jpg"
+    },
+    {
+      "id": "jaisalmer",
+      "name": "Jaisalmer",
+      "stateId": "rajasthan",
+      "tier": 3,
+      "lat": 26.9157,
+      "lon": 70.9083,
+      "transliteration": "Jaisalmer",
+      "devanagari": "जैसलमेर",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Golden City"
+      ],
+      "population": "~65K town",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Rising from the heart of the Thar Desert, Jaisalmer is sculpted from warm honey-colored sandstone. Its massive hilltop fort remains one of the world's very few 'living forts,' housing homes, temples, and alleys inside the battlements.",
+        "Carved merchant havelis reflect the town's historic prosperity along medieval caravan routes."
+      ],
+      "landmarks": [
+        {
+          "name": "Jaisalmer Fort",
+          "lat": 26.9124,
+          "lon": 70.9129,
+          "description": "Golden sandstone 'living fort' rising from the Thar Desert, still home to residents, temples, and alleys.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jaisalmer_Fort",
+          "image": "assets/landmarks/jaisalmer-fort-hill-forts.jpg"
+        },
+        {
+          "name": "Patwon Ki Haveli",
+          "lat": 26.9154,
+          "lon": 70.9144,
+          "description": "Cluster of five intricately carved golden sandstone merchant mansions in Jaisalmer.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Patwon_Ki_Haveli"
+        }
+      ],
+      "coverImage": "assets/covers/city-jaisalmer.jpg"
+    },
+    {
+      "id": "rishikesh",
+      "name": "Rishikesh",
+      "stateId": "uttarakhand",
+      "tier": 3,
+      "lat": 30.0869,
+      "lon": 78.2676,
+      "transliteration": "Ṛṣikeś",
+      "devanagari": "ऋषिकेश",
+      "localScript": {
+        "label": "Hindi / Garhwali",
+        "text": "उत्तराखंड"
+      },
+      "historicalNames": [
+        "Hrishikesh"
+      ],
+      "population": "~102K town",
+      "languages": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni"
+      ],
+      "religions": "Hinduism 83.0%, Islam 13.9%, Sikhism 2.3%",
+      "summary": [
+        "Set where the Ganga River emerges from the Himalayan foothills, Rishikesh is globally recognized as a center for yoga, meditation, and vegetarian culture, alongside dramatic suspension bridges and river rafting.",
+        "Quiet forest ashrams line the forested eastern bank opposite the town's temples and evening river ceremonies."
+      ],
+      "landmarks": [
+        {
+          "name": "Triveni Ghat",
+          "lat": 30.1033,
+          "lon": 78.2948,
+          "description": "Major riverfront pilgrimage ghat in Rishikesh where evening lamps and chants line the Ganga.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Triveni_Ghat",
+          "image": "assets/landmarks/lakshman-jhula-triveni-ghat.jpg"
+        },
+        {
+          "name": "Ram Jhula",
+          "lat": 30.1235,
+          "lon": 78.3144,
+          "description": "Iconic iron suspension bridge linking ashram-lined banks across the Ganga in Rishikesh.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ram_Jhula",
+          "image": "assets/landmarks/ram-jhula.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-rishikesh.jpg"
+    },
+    {
+      "id": "bodh-gaya",
+      "name": "Bodh Gaya",
+      "stateId": "bihar",
+      "tier": 3,
+      "lat": 24.6961,
+      "lon": 84.987,
+      "transliteration": "Bodh Gayā",
+      "devanagari": "बोधगया",
+      "localScript": {
+        "label": "Hindi / Maithili",
+        "text": "बिहार"
+      },
+      "historicalNames": [
+        "Uruvelā"
+      ],
+      "population": "~38K town",
+      "languages": [
+        "Hindi",
+        "Bhojpuri",
+        "Maithili",
+        "Magahi",
+        "Urdu"
+      ],
+      "religions": "Hinduism 82.7%, Islam 16.9%",
+      "summary": [
+        "The most sacred pilgrimage site in Buddhism, Bodh Gaya marks the place where Siddhartha Gautama attained enlightenment beneath the Bodhi Tree more than 2,500 years ago.",
+        "The towering Mahabodhi Temple is ringed by monasteries built in the architectural styles of countries across Asia."
+      ],
+      "landmarks": [
+        {
+          "name": "Mahabodhi Temple",
+          "lat": 24.6959,
+          "lon": 84.9914,
+          "description": "Sacred Buddhist complex marking where Siddhartha Gautama attained enlightenment under the Bodhi Tree.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+          "image": "assets/landmarks/mahabodhi-temple-complex.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-bodh-gaya.jpg"
+    },
+    {
+      "id": "darjeeling",
+      "name": "Darjeeling",
+      "stateId": "west-bengal",
+      "tier": 3,
+      "lat": 27.041,
+      "lon": 88.2663,
+      "transliteration": "Dārjiliṅ",
+      "devanagari": "दार्जिलिंग",
+      "localScript": {
+        "label": "Bengali",
+        "text": "দার্জিলিং"
+      },
+      "historicalNames": [
+        "Dorje Ling"
+      ],
+      "population": "~119K town",
+      "languages": [
+        "Bengali",
+        "Hindi",
+        "Nepali",
+        "Santali"
+      ],
+      "religions": "Hinduism 70.5%, Islam 27.0%, Christianity 0.7%",
+      "summary": [
+        "Perched along a misty Himalayan ridge overlooking Kanchenjunga, Darjeeling is world-famous for its aromatic high-elevation teas, colonial-era narrow-gauge 'Toy Train,' and blend of Nepali, Tibetan, and Bengali cultures.",
+        "Steep hillside bazaars, monasteries, and sunrise viewpoints draw travelers across every season."
+      ],
+      "landmarks": [
+        {
+          "name": "Tiger Hill",
+          "lat": 26.9951,
+          "lon": 88.2845,
+          "description": "Dawn viewpoint above Darjeeling famed for alpenglow sunrises over Kanchenjunga and Mount Everest.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Hill,_Darjeeling",
+          "image": "assets/landmarks/tiger-hill.jpg"
+        },
+        {
+          "name": "Darjeeling Himalayan Railway",
+          "lat": 27.0372,
+          "lon": 88.2636,
+          "description": "Iconic narrow-gauge 'Toy Train' winding through Himalayan tea estates and spiral loops.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
+          "image": "assets/landmarks/darjeeling-himalayan-railway.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-darjeeling.jpg"
+    },
+    {
+      "id": "khajuraho",
+      "name": "Khajuraho",
+      "stateId": "madhya-pradesh",
+      "tier": 3,
+      "lat": 24.8318,
+      "lon": 79.9199,
+      "transliteration": "Khajurāho",
+      "devanagari": "खजुराहो",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Kharjuravāhaka"
+      ],
+      "population": "~24K town",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Built largely between 950 and 1050 CE under the Chandela dynasty, Khajuraho's Hindu and Jain temples are celebrated worldwide for their soaring nagara spires and extraordinarily expressive sandstone sculpture.",
+        "Set in a quiet rural landscape in Madhya Pradesh, the UNESCO complex remains one of the finest examples of medieval Indian temple art."
+      ],
+      "landmarks": [
+        {
+          "name": "Kandariya Mahadeva Temple",
+          "lat": 24.8531,
+          "lon": 79.9197,
+          "description": "Largest and most ornate temple in Khajuraho, soaring 31 meters over a sandstone platform.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple",
+          "image": "assets/landmarks/kandariya-mahadeva-temple.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-khajuraho.jpg"
+    },
+    {
+      "id": "sambhajinagar",
+      "name": "Chhatrapati Sambhajinagar",
+      "stateId": "maharashtra",
+      "tier": 3,
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "transliteration": "Chatrapatī Sambhājīnagar",
+      "devanagari": "छत्रपति संभाजीनगर",
+      "localScript": {
+        "label": "Marathi",
+        "text": "छत्रपती संभाजीनगर"
+      },
+      "historicalNames": [
+        "Aurangabad",
+        "Khadki"
+      ],
+      "population": "~1.17M (2011 census)",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Located in central Maharashtra, Chhatrapati Sambhajinagar serves as the gateway to two extraordinary UNESCO World Heritage cave complexes: Buddhist Ajanta and multi-faith Ellora.",
+        "The city itself is famed for Bibi Ka Maqbara, medieval gates, and Paithani silk weaving."
+      ],
+      "landmarks": [
+        {
+          "name": "Ajanta Caves",
+          "lat": 20.5519,
+          "lon": 75.7033,
+          "description": "Thirty rock-cut Buddhist cave sanctuaries carved into a horseshoe gorge, famed for luminous ancient murals.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ajanta_Caves",
+          "image": "assets/landmarks/ajanta-caves.jpg"
+        },
+        {
+          "name": "Ellora Caves",
+          "lat": 20.0268,
+          "lon": 75.178,
+          "description": "Monumental rock-cut complex uniting Buddhist, Hindu, and Jain shrines, crowned by the monolithic Kailasa Temple.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves"
+        },
+        {
+          "name": "Bibi Ka Maqbara",
+          "lat": 19.9015,
+          "lon": 75.3203,
+          "description": "Seventeenth-century garden-tomb in Chhatrapati Sambhajinagar modeled in tribute to the Taj Mahal.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+          "image": "assets/landmarks/bibi-ka-maqbara.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-sambhajinagar.jpg"
+    },
+    {
+      "id": "hampi",
+      "name": "Hampi",
+      "stateId": "karnataka",
+      "tier": 3,
+      "lat": 15.335,
+      "lon": 76.46,
+      "transliteration": "Hampi",
+      "devanagari": "हम्पी",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಹಂಪಿ"
+      },
+      "historicalNames": [
+        "Vijayanagara",
+        "Kishkindha"
+      ],
+      "population": "~2.8K village",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Scattered across an otherworldly landscape of giant granite boulders and banana groves along the Tungabhadra River, Hampi preserves the vast ruins of the 14th–16th century Vijayanagara Empire.",
+        "Pillared stone markets, towering temple gateways, and the carved Stone Chariot make it one of India's most unforgettable archaeological sites."
+      ],
+      "landmarks": [
+        {
+          "name": "Vittala Temple & Stone Chariot",
+          "lat": 15.3418,
+          "lon": 76.475,
+          "description": "Notable landmark (Vittala Temple & Stone Chariot) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vittala_Temple_%26_Stone_Chariot"
+        },
+        {
+          "name": "Lotus Mahal",
+          "lat": 15.321,
+          "lon": 76.4694,
+          "description": "Notable landmark (Lotus Mahal) in India.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lotus_Mahal",
+          "image": "assets/landmarks/lotus-mahal.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-hampi.jpg"
+    },
+    {
+      "id": "puducherry",
+      "name": "Puducherry",
+      "stateId": "puducherry",
+      "tier": 3,
+      "lat": 11.9416,
+      "lon": 79.8083,
+      "transliteration": "Puducherry",
+      "devanagari": "पुडुचेरी",
+      "localScript": {
+        "label": "Tamil",
+        "text": "புதுச்சேரி"
+      },
+      "historicalNames": [
+        "Pondicherry"
+      ],
+      "population": "Major urban center in Puducherry",
+      "languages": [
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "English",
+        "French"
+      ],
+      "religions": "Hinduism 87.3%, Christianity 6.3%, Islam 6.1%",
+      "summary": [
+        "Puducherry is a Tier 3 city in Puducherry (South India), located at 11.94°N, 79.81°E.",
+        "A union territory consisting of four small coastal enclaves (Puducherry, Karaikal, Mahe, and Yanam), Puducherry carries the distinctive stamp of nearly three centuries of French colonial rule."
+      ],
+      "landmarks": [
+        {
+          "name": "Promenade Beach (Rock Beach)",
+          "lat": 11.9338,
+          "lon": 79.8355,
+          "description": "Car-free coastal seafront lining Puducherry's pastel-toned French Quarter heritage district.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Promenade_Beach",
+          "image": "assets/landmarks/promenade-beach-rock-beach.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-puducherry.jpg"
+    },
+    {
+      "id": "kozhikode",
+      "name": "Kozhikode",
+      "stateId": "kerala",
+      "tier": 3,
+      "lat": 11.2588,
+      "lon": 75.7804,
+      "transliteration": "Kōḻikkōṭ",
+      "devanagari": "कोझिकोड",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കോഴിക്കോട്"
+      },
+      "historicalNames": [
+        "Calicut"
+      ],
+      "population": "~609K (2011 census)",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "Historic capital of the Zamorins and India's famed 'City of Spices,' Kozhikode (Calicut) stood at the center of medieval Indian Ocean trade and was where Vasco da Gama landed in 1498.",
+        "Today it is celebrated for warm Malabar hospitality, rich literary culture, sweet halwa, and iconic Malabar biryani."
+      ],
+      "landmarks": [
+        {
+          "name": "Kozhikode Beach & Old Pier",
+          "lat": 11.261,
+          "lon": 75.7681,
+          "description": "Historic Malabar sunset shoreline marked by remnants of old spice-trade piers.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kozhikode_Beach",
+          "image": "assets/landmarks/kozhikode-beach-old-pier.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-kozhikode.jpg"
+    },
+    {
+      "id": "port-blair",
+      "name": "Port Blair",
+      "stateId": "andaman-nicobar",
+      "tier": 3,
+      "lat": 11.6234,
+      "lon": 92.7265,
+      "transliteration": "Port Blair",
+      "devanagari": "अंडमान और निकोबार द्वीपसमूह",
+      "localScript": {
+        "label": "Bengali",
+        "text": "আন্দামান ও নিকোবর"
+      },
+      "historicalNames": [
+        "Sri Vijaya Puram (renamed 2024)"
+      ],
+      "population": "Major urban center in Andaman & Nicobar Islands",
+      "languages": [
+        "Hindi",
+        "English",
+        "Bengali",
+        "Tamil",
+        "Telugu",
+        "Nicobarese"
+      ],
+      "religions": "Hinduism 69.4%, Christianity 21.3%, Islam 8.5%",
+      "summary": [
+        "Port Blair is a Tier 3 city in Andaman & Nicobar Islands (South India), located at 11.62°N, 92.73°E.",
+        "An archipelago of more than 570 islands spanning the Bay of Bengal, the Andaman and Nicobar Islands sit closer to Southeast Asia than to mainland India. Dense tropical rainforest, coral reefs, and volcanic outcrops like Barren Island define the landscape."
+      ],
+      "landmarks": [
+        {
+          "name": "Cellular Jail",
+          "lat": 11.6736,
+          "lon": 92.7478,
+          "description": "Infamous British colonial prison in Port Blair used to exile Indian independence activists; now a national memorial.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Cellular_Jail",
+          "image": "assets/landmarks/cellular-jail.jpg"
+        }
+      ],
+      "coverImage": "assets/covers/city-port-blair.jpg"
+    },
+    {
+      "id": "kavaratti",
+      "name": "Kavaratti",
+      "stateId": "lakshadweep",
+      "tier": 3,
+      "lat": 10.5667,
+      "lon": 72.6417,
+      "transliteration": "Kavaratti",
+      "devanagari": "लक्षद्वीप",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "ലക്ഷദ്വീപ്"
+      },
+      "historicalNames": [
+        "Lakshadweep capital"
+      ],
+      "population": "Major urban center in Lakshadweep",
+      "languages": [
+        "Malayalam",
+        "Mahl (Minicoy)"
+      ],
+      "religions": "Islam 96.6%, Hinduism 2.8%",
+      "summary": [
+        "Kavaratti is a Tier 3 city in Lakshadweep (South India), located at 10.57°N, 72.64°E.",
+        "An archipelago of 36 coral atolls and islets scattered across the Arabian Sea west of Kerala, Lakshadweep features shallow turquoise lagoons, white sandbars, and fragile marine ecosystems."
+      ],
+      "coverImage": "assets/covers/city-kavaratti.jpg"
+    },
+    {
+      "id": "daman",
+      "name": "Daman",
+      "stateId": "dadra-nagar-haveli-daman-diu",
+      "tier": 3,
+      "lat": 20.3974,
+      "lon": 72.8328,
+      "transliteration": "Daman",
+      "devanagari": "दादरा और नगर हवेली तथा दमन और दीव",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "દાદરા અને નગર હવેલી"
+      },
+      "historicalNames": [
+        "Damão"
+      ],
+      "population": "Major urban center in Dadra & Nagar Haveli and Daman & Diu",
+      "languages": [
+        "Gujarati",
+        "Hindi",
+        "Marathi",
+        "Portuguese (heritage)"
+      ],
+      "religions": "Hinduism 92.4%, Islam 5.8%, Christianity 1.4%",
+      "summary": [
+        "Daman is a Tier 3 city in Dadra & Nagar Haveli and Daman & Diu (West India), located at 20.40°N, 72.83°E.",
+        "Formed by merging two former Portuguese enclaves along the Arabian Sea and inland Western Ghats foothills in 2020, this western union territory blends coastal fortresses, quiet beaches, and forested tribal villages."
+      ],
+      "landmarks": [
+        {
+          "name": "St. Jerome Fort",
+          "lat": 20.4139,
+          "lon": 72.8336,
+          "description": "Compact Portuguese-era stone fortification in Nani Daman housing the historic Church of Our Lady of the Sea.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Fort_of_St._Jerome"
+        }
+      ],
+      "coverImage": "assets/covers/city-daman.jpg"
+    },
+    {
+      "id": "gurugram",
+      "name": "Gurugram",
+      "stateId": "haryana",
+      "tier": 3,
+      "lat": 28.4595,
+      "lon": 77.0266,
+      "transliteration": "Gurugram",
+      "devanagari": "हरियाणा",
+      "localScript": {
+        "label": "Hindi / Haryanvi",
+        "text": "हरियाणा"
+      },
+      "historicalNames": [
+        "Gurgaon"
+      ],
+      "population": "Major urban center in Haryana",
+      "languages": [
+        "Hindi",
+        "Haryanvi",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 87.5%, Islam 7.0%, Sikhism 4.9%",
+      "summary": [
+        "Gurugram is a Tier 3 city in Haryana (North India), located at 28.46°N, 77.03°E.",
+        "Wrapping around three sides of Delhi, Haryana lies across the historic plains of the Indo-Gangetic divide. Sites such as Kurukshetra and Rakhigarhi tie the state to both ancient epics and the Indus Valley Civilization."
+      ],
+      "coverImage": "assets/covers/city-gurugram.jpg"
+    }
+  ]
+}

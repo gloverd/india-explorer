@@ -1,0 +1,788 @@
+[
+  {
+    "id": "peshawar",
+    "name1911": "Peshawar",
+    "modernName": "Peshawar",
+    "modernState": "Khyber Pakhtunkhwa",
+    "modernCountry": "Pakistan",
+    "modernPlaceId": null,
+    "lat": 34.0151,
+    "lon": 71.5249,
+    "partitionNote": "Part of the North-West Frontier Province in British India; became part of Pakistan upon Partition in 1947.",
+    "facts": [
+      "Region (1911): North-West Frontier Province.",
+      "Key Industry & Trade: Caravan trade, dried fruits, textiles, military supply.",
+      "Railway Importance: Guarded the Khyber Pass approach and anchored the northernmost broad-gauge frontier terminus of the North Western State Railway."
+    ],
+    "region1911": "North-West Frontier Province",
+    "industry1911": "Caravan trade, dried fruits, textiles, military supply",
+    "pop1911": "~98K (1911 census)",
+    "popModern": "~2.3M metro",
+    "whyChanged": "Now in Pakistan after the 1947 Partition. It remains a major city in Khyber Pakhtunkhwa, though direct cross-border rail links to India were severed."
+  },
+  {
+    "id": "lahore",
+    "name1911": "Lahore",
+    "modernName": "Lahore",
+    "modernState": "Punjab",
+    "modernCountry": "Pakistan",
+    "modernPlaceId": null,
+    "lat": 31.5204,
+    "lon": 74.3587,
+    "partitionNote": "Capital of undivided Punjab in 1911; became part of Pakistan's Punjab province in 1947.",
+    "facts": [
+      "Region (1911): Punjab Province.",
+      "Key Industry & Trade: Printing, grain markets, railway workshops, education.",
+      "Railway Importance: Administrative capital of undivided Punjab and headquarters of the vast North Western State Railway linking Delhi, Peshawar, and Karachi."
+    ],
+    "region1911": "Punjab Province",
+    "industry1911": "Printing, grain markets, railway workshops, education",
+    "pop1911": "~229K (1911 census)",
+    "popModern": "~13.5M metro",
+    "whyChanged": "Now in Pakistan after the 1947 Partition. Historically rivaled Delhi as Punjab's premier city; today it is Pakistan's second-largest metropolis."
+  },
+  {
+    "id": "jacobabad",
+    "name1911": "Jacobabad",
+    "modernName": "Jacobabad",
+    "modernState": "Sindh",
+    "modernCountry": "Pakistan",
+    "modernPlaceId": null,
+    "lat": 28.2835,
+    "lon": 68.4388,
+    "partitionNote": "Part of the Bombay Presidency (Sind division) in 1911; now in Sindh, Pakistan.",
+    "facts": [
+      "Region (1911): Bombay Presidency (Sind).",
+      "Key Industry & Trade: Agricultural grain trade, camel caravans, garrison logistics.",
+      "Railway Importance: Strategic desert railway junction feeding traffic north toward Quetta and Baluchistan along the frontier line."
+    ],
+    "region1911": "Bombay Presidency (Sind)",
+    "industry1911": "Agricultural grain trade, camel caravans, garrison logistics",
+    "popModern": "~210K",
+    "whyChanged": "Now in Pakistan. Grew as a 19th-century military outpost and rail junction; later eclipsed regionally by Sukkur and Quetta."
+  },
+  {
+    "id": "rohri",
+    "name1911": "Rohri",
+    "modernName": "Rohri",
+    "modernState": "Sindh",
+    "modernCountry": "Pakistan",
+    "modernPlaceId": null,
+    "lat": 27.6908,
+    "lon": 68.8936,
+    "partitionNote": "Part of Sindh division in 1911; now in Sindh, Pakistan.",
+    "facts": [
+      "Region (1911): Bombay Presidency (Sind).",
+      "Key Industry & Trade: River trade, grain, dates, rail engineering.",
+      "Railway Importance: Site of the monumental Lansdowne Bridge across the Indus (1889), uniting lines between Karachi, Lahore, and Baluchistan."
+    ],
+    "region1911": "Bombay Presidency (Sind)",
+    "industry1911": "River trade, grain, dates, rail engineering",
+    "popModern": "~120K",
+    "whyChanged": "Now in Pakistan. Once indispensable for its Indus railway bridge crossing; today overshadowed by neighboring Sukkur across the river."
+  },
+  {
+    "id": "karachi",
+    "name1911": "Karachi",
+    "modernName": "Karachi",
+    "modernState": "Sindh",
+    "modernCountry": "Pakistan",
+    "modernPlaceId": null,
+    "lat": 24.8607,
+    "lon": 67.0011,
+    "partitionNote": "Part of the Bombay Presidency in 1911; became Pakistan's first capital in 1947.",
+    "facts": [
+      "Region (1911): Bombay Presidency (Sind).",
+      "Key Industry & Trade: Wheat & cotton exports, shipping, port warehousing.",
+      "Railway Importance: Fastest-growing deep-water port of British India, exporting Punjab grain to Europe via the Suez Canal."
+    ],
+    "region1911": "Bombay Presidency (Sind)",
+    "industry1911": "Wheat & cotton exports, shipping, port warehousing",
+    "pop1911": "~152K (1911 census)",
+    "popModern": "~18M metro",
+    "whyChanged": "Now Pakistan's largest city and primary seaport following the 1947 Partition; no longer connected by rail to Indian ports."
+  },
+  {
+    "id": "bhatinda",
+    "name1911": "Bhatinda",
+    "modernName": "Bathinda",
+    "modernState": "Punjab",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 30.211,
+    "lon": 74.9455,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Patiala State / Punjab.",
+      "Key Industry & Trade: Cotton, wheat, grain storage, railway marshalling.",
+      "Railway Importance: Key break-of-gauge junction connecting broad-gauge Punjab lines with metre-gauge routes across Rajputana."
+    ],
+    "region1911": "Patiala State / Punjab",
+    "industry1911": "Cotton, wheat, grain storage, railway marshalling",
+    "popModern": "~330K",
+    "whyChanged": "Still an important rail junction in southern Punjab, though eclipsed as a major regional hub by Ludhiana, Chandigarh, and Amritsar."
+  },
+  {
+    "id": "ambala",
+    "name1911": "Ambala",
+    "modernName": "Ambala",
+    "modernState": "Haryana",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 30.3782,
+    "lon": 76.7767,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Punjab Province.",
+      "Key Industry & Trade: Military cantonment supply, grain, glassware.",
+      "Railway Importance: Vital crossroads on the Grand Trunk Road serving as the gateway junction for the hill railway climbing to summer capital Shimla."
+    ],
+    "region1911": "Punjab Province",
+    "industry1911": "Military cantonment supply, grain, glassware",
+    "pop1911": "~80K (1911 census)",
+    "popModern": "~220K city",
+    "whyChanged": "A key British cantonment and gateway to Shimla; after Chandigarh was built as the planned regional capital in the 1950s, Ambala's administrative prominence declined."
+  },
+  {
+    "id": "bareilly",
+    "name1911": "Bareilly",
+    "modernName": "Bareilly",
+    "modernState": "Uttar Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 28.367,
+    "lon": 79.4304,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): United Provinces (Rohilkhand).",
+      "Key Industry & Trade: Timber, cane furniture, zari embroidery, sugar.",
+      "Railway Importance: Principal junction of the Oudh & Rohilkhand Railway linking Lucknow and the Gangetic plain toward the Himalayan foothills."
+    ],
+    "region1911": "United Provinces (Rohilkhand)",
+    "industry1911": "Timber, cane furniture, zari embroidery, sugar",
+    "pop1911": "~129K (1911 census)",
+    "popModern": "~1.0M city",
+    "whyChanged": "Once a prime Oudh & Rohilkhand Railway hub; today it remains a lively commercial center in western UP, though overshadowed by Delhi/NCR and Lucknow."
+  },
+  {
+    "id": "delhi",
+    "name1911": "Delhi",
+    "modernName": "New Delhi / Delhi",
+    "modernState": "Delhi (NCT)",
+    "modernCountry": "India",
+    "modernPlaceId": "delhi",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Delhi (Punjab until 1912).",
+      "Key Industry & Trade: Textiles, metalwork, commerce, imperial administration.",
+      "Railway Importance: Site of the 1911 Delhi Durbar announcing the transfer of British India's capital from Calcutta; converged nearly every major northern trunk line."
+    ],
+    "region1911": "Delhi (Punjab until 1912)",
+    "industry1911": "Textiles, metalwork, commerce, imperial administration",
+    "pop1911": "~233K (1911 census)",
+    "popModern": "~32M NCR metro"
+  },
+  {
+    "id": "jodhpur",
+    "name1911": "Jodhpur",
+    "modernName": "Jodhpur",
+    "modernState": "Rajasthan",
+    "modernCountry": "India",
+    "modernPlaceId": "jodhpur",
+    "lat": 26.2389,
+    "lon": 73.0243,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Rajputana (Marwar State).",
+      "Key Industry & Trade: Salt, hides, wool, railway workshops, sandstone.",
+      "Railway Importance: Capital of Marwar, whose Maharaja built and operated the pioneering Jodhpur–Bikaner metre-gauge railway across the Thar Desert."
+    ],
+    "region1911": "Rajputana (Marwar State)",
+    "industry1911": "Salt, hides, wool, railway workshops, sandstone",
+    "pop1911": "~60K (1911 census)",
+    "popModern": "~1.5M metro"
+  },
+  {
+    "id": "jaipur",
+    "name1911": "Jaipur",
+    "modernName": "Jaipur",
+    "modernState": "Rajasthan",
+    "modernCountry": "India",
+    "modernPlaceId": "jaipur",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Rajputana (Jaipur State).",
+      "Key Industry & Trade: Gem cutting, block-printed textiles, brassware, banking.",
+      "Railway Importance: Major princely capital connected via the Rajputana–Malwa Railway between Delhi, Agra, and western ports."
+    ],
+    "region1911": "Rajputana (Jaipur State)",
+    "industry1911": "Gem cutting, block-printed textiles, brassware, banking",
+    "pop1911": "~137K (1911 census)",
+    "popModern": "~4.2M metro"
+  },
+  {
+    "id": "agra",
+    "name1911": "Agra",
+    "modernName": "Agra",
+    "modernState": "Uttar Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": "agra",
+    "lat": 27.1767,
+    "lon": 78.0081,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): United Provinces.",
+      "Key Industry & Trade: Leatherwork, carpets, marble inlay, grain trade.",
+      "Railway Importance: Major Yamuna crossing where multiple railway companies converged; growing early hub for heritage tourism to the Taj Mahal."
+    ],
+    "region1911": "United Provinces",
+    "industry1911": "Leatherwork, carpets, marble inlay, grain trade",
+    "pop1911": "~185K (1911 census)",
+    "popModern": "~2.2M metro"
+  },
+  {
+    "id": "lucknow",
+    "name1911": "Lucknow",
+    "modernName": "Lucknow",
+    "modernState": "Uttar Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": "lucknow",
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): United Provinces (Awadh).",
+      "Key Industry & Trade: Chikankari embroidery, muslin, perfume, sugar.",
+      "Railway Importance: Cultural heart of Awadh whose ornate Indo-Saracenic Charbagh station served as a key east-west Gangetic hub."
+    ],
+    "region1911": "United Provinces (Awadh)",
+    "industry1911": "Chikankari embroidery, muslin, perfume, sugar",
+    "pop1911": "~260K (1911 census)",
+    "popModern": "~3.8M metro"
+  },
+  {
+    "id": "katni",
+    "name1911": "Katni",
+    "modernName": "Katni",
+    "modernState": "Madhya Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 23.8343,
+    "lon": 80.3894,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Central Provinces.",
+      "Key Industry & Trade: Limestone quarrying, cement, bauxite, timber.",
+      "Railway Importance: Crucial central junction bridging the East Indian Railway and Great Indian Peninsula Railway across the Vindhya hills."
+    ],
+    "region1911": "Central Provinces",
+    "industry1911": "Limestone quarrying, cement, bauxite, timber",
+    "popModern": "~240K",
+    "whyChanged": "Appeared on the 1911 map primarily as a strategic steam-era junction bridging the EIR and GIPR trunk lines. Modern commercial importance shifted toward nearby Jabalpur, Bhopal, and Indore."
+  },
+  {
+    "id": "patna",
+    "name1911": "Patna",
+    "modernName": "Patna",
+    "modernState": "Bihar",
+    "modernCountry": "India",
+    "modernPlaceId": "patna",
+    "lat": 25.5941,
+    "lon": 85.1376,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Bengal (Bihar & Orissa from 1912).",
+      "Key Industry & Trade: Opium/indigo trade, grain, silk, river freight.",
+      "Railway Importance: Historic Gangetic port city on the East Indian Railway trunk connecting Delhi directly with Calcutta."
+    ],
+    "region1911": "Bengal (Bihar & Orissa from 1912)",
+    "industry1911": "Opium/indigo trade, grain, silk, river freight",
+    "pop1911": "~136K (1911 census)",
+    "popModern": "~2.5M metro"
+  },
+  {
+    "id": "ratlam",
+    "name1911": "Ratlam",
+    "modernName": "Ratlam",
+    "modernState": "Madhya Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Central India Agency (Malwa).",
+      "Key Industry & Trade: Opium, cotton, grain, railway servicing.",
+      "Railway Importance: Princely capital in Malwa linking broad-gauge Bombay lines with metre-gauge routes northward into Rajputana."
+    ],
+    "region1911": "Central India Agency (Malwa)",
+    "industry1911": "Opium, cotton, grain, railway servicing",
+    "popModern": "~280K",
+    "whyChanged": "Princely capital and crucial Malwa break-of-gauge junction in 1911. Today Indore dominates western Madhya Pradesh's economy and air/road links."
+  },
+  {
+    "id": "bhopal",
+    "name1911": "Bhopal",
+    "modernName": "Bhopal",
+    "modernState": "Madhya Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": "bhopal",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Central India Agency (Bhopal State).",
+      "Key Industry & Trade: Cotton, grain, beadwork, princely administration.",
+      "Railway Importance: Ruled in 1911 by Begum Sultan Jahan; pivotal central rail junction on the direct trunk line between Bombay and Delhi."
+    ],
+    "region1911": "Central India Agency (Bhopal State)",
+    "industry1911": "Cotton, grain, beadwork, princely administration",
+    "pop1911": "~56K (1911 census)",
+    "popModern": "~2.5M metro"
+  },
+  {
+    "id": "bilaspur",
+    "name1911": "Bilaspur",
+    "modernName": "Bilaspur",
+    "modernState": "Chhattisgarh",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 22.0797,
+    "lon": 82.1391,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Central Provinces.",
+      "Key Industry & Trade: Coal, rice milling, timber, tussar silk.",
+      "Railway Importance: Major division hub of the Bengal Nagpur Railway funneling central Indian freight toward Calcutta and Nagpur."
+    ],
+    "region1911": "Central Provinces",
+    "industry1911": "Coal, rice milling, timber, tussar silk",
+    "popModern": "~460K metro",
+    "whyChanged": "Major Bengal Nagpur Railway hub in 1911. After Chhattisgarh formed in 2000, Raipur took the state capital role while Bilaspur remained a major railway zone HQ."
+  },
+  {
+    "id": "raipur",
+    "name1911": "Raipur",
+    "modernName": "Raipur",
+    "modernState": "Chhattisgarh",
+    "modernCountry": "India",
+    "modernPlaceId": "raipur",
+    "lat": 21.2514,
+    "lon": 81.6296,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Central Provinces (Chhattisgarh).",
+      "Key Industry & Trade: Rice trade, oilseeds, forestry products, lac.",
+      "Railway Importance: Commercial center of the fertile Chhattisgarh plain anchored on the Bengal Nagpur Railway east-west trunk."
+    ],
+    "region1911": "Central Provinces (Chhattisgarh)",
+    "industry1911": "Rice trade, oilseeds, forestry products, lac",
+    "pop1911": "~35K (1911 census)",
+    "popModern": "~1.7M metro"
+  },
+  {
+    "id": "khandwa",
+    "name1911": "Khandwa",
+    "modernName": "Khandwa",
+    "modernState": "Madhya Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Central Provinces.",
+      "Key Industry & Trade: Cotton ginning, oil pressing, timber.",
+      "Railway Importance: Important break-of-gauge transfer point bridging the Narmada valley north toward Indore and Ajmer with the Bombay trunk."
+    ],
+    "region1911": "Central Provinces",
+    "industry1911": "Cotton ginning, oil pressing, timber",
+    "popModern": "~230K",
+    "whyChanged": "Grew in 1911 as a break-of-gauge junction across the Satpura range. Once standard broad-gauge unification arrived, Indore eclipsed it commercially."
+  },
+  {
+    "id": "ahmadabad",
+    "name1911": "Ahmadabad",
+    "modernName": "Ahmedabad",
+    "modernState": "Gujarat",
+    "modernCountry": "India",
+    "modernPlaceId": "ahmedabad",
+    "lat": 23.0225,
+    "lon": 72.5714,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Bombay Presidency (Gujarat).",
+      "Key Industry & Trade: Cotton textile mills, dyeing, indigo, banking.",
+      "Railway Importance: Known as the 'Manchester of India' for its steam-powered cotton mills, feeding vast freight shipments to Bombay port."
+    ],
+    "region1911": "Bombay Presidency (Gujarat)",
+    "industry1911": "Cotton textile mills, dyeing, indigo, banking",
+    "pop1911": "~217K (1911 census)",
+    "popModern": "~8.5M metro"
+  },
+  {
+    "id": "jorhat",
+    "name1911": "Jorhat",
+    "modernName": "Jorhat",
+    "modernState": "Assam",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 26.7509,
+    "lon": 94.2037,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Eastern Bengal & Assam.",
+      "Key Industry & Trade: Tea estates, silk weaving, timber.",
+      "Railway Importance: Heart of Upper Assam's booming tea industry, linked to Brahmaputra river steamers via the Jorhat Provincial Railway."
+    ],
+    "region1911": "Eastern Bengal & Assam",
+    "industry1911": "Tea estates, silk weaving, timber",
+    "popModern": "~155K",
+    "whyChanged": "Upper Assam's historic Ahom capital and tea hub in 1911; Guwahati later replaced it as Assam's dominant commercial, rail, and aviation gateway."
+  },
+  {
+    "id": "dhubri",
+    "name1911": "Dhubri",
+    "modernName": "Dhubri",
+    "modernState": "Assam",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 26.0207,
+    "lon": 89.9743,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Eastern Bengal & Assam.",
+      "Key Industry & Trade: Jute, timber, tea transshipment, river steamers.",
+      "Railway Importance: Eastern rail-and-ferry gateway on the Brahmaputra bend connecting Bengal's rail grid to Assam's tea gardens."
+    ],
+    "region1911": "Eastern Bengal & Assam",
+    "industry1911": "Jute, timber, tea transshipment, river steamers",
+    "popModern": "~70K",
+    "whyChanged": "Crucial 1911 Brahmaputra river-steamer and rail gateway from Bengal to Assam. Partition in 1947 cut its direct rail route through East Bengal, shifting dominance to Guwahati and Siliguri."
+  },
+  {
+    "id": "calcutta",
+    "name1911": "Calcutta",
+    "modernName": "Kolkata",
+    "modernState": "West Bengal",
+    "modernCountry": "India",
+    "modernPlaceId": "kolkata",
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Bengal Presidency.",
+      "Key Industry & Trade: Jute mills, coal, tea auctions, banking, shipping.",
+      "Railway Importance: Imperial capital of British India until December 1911 and the empire's second-largest city, served by massive Howrah & Sealdah terminals."
+    ],
+    "region1911": "Bengal Presidency",
+    "industry1911": "Jute mills, coal, tea auctions, banking, shipping",
+    "pop1911": "~1.22M (1911 census)",
+    "popModern": "~15M metro"
+  },
+  {
+    "id": "chittagong",
+    "name1911": "Chittagong",
+    "modernName": "Chattogram",
+    "modernState": "Chittagong Division",
+    "modernCountry": "Bangladesh",
+    "modernPlaceId": null,
+    "lat": 22.3569,
+    "lon": 91.7832,
+    "partitionNote": "Part of Eastern Bengal and Assam in 1911; became East Pakistan in 1947 and Bangladesh in 1971.",
+    "facts": [
+      "Region (1911): Eastern Bengal & Assam.",
+      "Key Industry & Trade: Tea & jute exports, shipbuilding, rice.",
+      "Railway Importance: Major Bay of Bengal seaport and maritime headquarters of the Assam Bengal Railway shipping inland produce worldwide."
+    ],
+    "region1911": "Eastern Bengal & Assam",
+    "industry1911": "Tea & jute exports, shipbuilding, rice",
+    "pop1911": "~29K (1911 census)",
+    "popModern": "~5.5M metro",
+    "whyChanged": "Now Chattogram, Bangladesh's principal seaport after the 1947 Partition and 1971 independence; severed from Assam's rail network."
+  },
+  {
+    "id": "bombay",
+    "name1911": "Bombay",
+    "modernName": "Mumbai",
+    "modernState": "Maharashtra",
+    "modernCountry": "India",
+    "modernPlaceId": "mumbai",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Bombay Presidency.",
+      "Key Industry & Trade: Cotton mills, maritime shipping, finance, railways.",
+      "Railway Importance: Western commercial capital crowned by Victoria Terminus, anchoring both the Great Indian Peninsula and BB&CI Railways."
+    ],
+    "region1911": "Bombay Presidency",
+    "industry1911": "Cotton mills, maritime shipping, finance, railways",
+    "pop1911": "~979K (1911 census)",
+    "popModern": "~21M metro"
+  },
+  {
+    "id": "manmad",
+    "name1911": "Manmad",
+    "modernName": "Manmad",
+    "modernState": "Maharashtra",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 20.2551,
+    "lon": 74.4375,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Bombay Presidency.",
+      "Key Industry & Trade: Onions, cotton, grain, locomotive yards.",
+      "Railway Importance: Pivotal junction northeast of Bombay where main trunks branched toward Delhi/Calcutta and south into Hyderabad State."
+    ],
+    "region1911": "Bombay Presidency",
+    "industry1911": "Onions, cotton, grain, locomotive yards",
+    "popModern": "~85K",
+    "whyChanged": "Included in 1911 purely for its strategic junction where trunk lines split toward Delhi/Calcutta and Hyderabad State. Today Nashik (nearby) is the major urban and economic hub."
+  },
+  {
+    "id": "poona",
+    "name1911": "Poona",
+    "modernName": "Pune",
+    "modernState": "Maharashtra",
+    "modernCountry": "India",
+    "modernPlaceId": "pune",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Bombay Presidency.",
+      "Key Industry & Trade: Sugar, textiles, printing, military & education.",
+      "Railway Importance: Monsoon-season seat of the Bombay Presidency government, reached by the dramatic Bhor Ghat mountain incline from Bombay."
+    ],
+    "region1911": "Bombay Presidency",
+    "industry1911": "Sugar, textiles, printing, military & education",
+    "pop1911": "~159K (1911 census)",
+    "popModern": "~7M metro"
+  },
+  {
+    "id": "wadi",
+    "name1911": "Wadi",
+    "modernName": "Wadi",
+    "modernState": "Karnataka",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 17.0494,
+    "lon": 76.9936,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Hyderabad State (Deccan).",
+      "Key Industry & Trade: Limestone, cement, cotton, rail transfer.",
+      "Railway Importance: Small yet essential junction where the Nizam's Guaranteed State Railway joined the main Bombay–Madras trunk line."
+    ],
+    "region1911": "Hyderabad State (Deccan)",
+    "industry1911": "Limestone, cement, cotton, rail transfer",
+    "popModern": "~40K",
+    "whyChanged": "Tiny junction town in Hyderabad State where the Nizam's Railway joined the Bombay–Madras main line. Today overshadowed by Hyderabad and Kalaburagi (Gulbarga)."
+  },
+  {
+    "id": "indur",
+    "name1911": "Indur",
+    "modernName": "Nizamabad",
+    "modernState": "Telangana",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 18.6725,
+    "lon": 78.0941,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Hyderabad State (Deccan).",
+      "Key Industry & Trade: Turmeric, sugarcane, cotton, rice.",
+      "Railway Importance: Renamed Nizamabad in 1905 after the Secunderabad–Manmad line arrived; retained as 'Indur' on early maps and Ticket to Ride."
+    ],
+    "region1911": "Hyderabad State (Deccan)",
+    "industry1911": "Turmeric, sugarcane, cotton, rice",
+    "popModern": "~310K",
+    "whyChanged": "Renamed Nizamabad in 1905. An important northern town in Hyderabad State, though Hyderabad city dominated regional politics and modern growth."
+  },
+  {
+    "id": "waltair",
+    "name1911": "Waltair",
+    "modernName": "Visakhapatnam",
+    "modernState": "Andhra Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": "visakhapatnam",
+    "lat": 17.6868,
+    "lon": 83.2185,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Madras Presidency (Northern Circars).",
+      "Key Industry & Trade: Port shipping, manganese ore, shipbuilding.",
+      "Railway Importance: Colonial name for Visakhapatnam along the East Coast Railway linking Calcutta and Madras via a sheltered natural harbor."
+    ],
+    "region1911": "Madras Presidency (Northern Circars)",
+    "industry1911": "Port shipping, manganese ore, shipbuilding",
+    "pop1911": "~43K (1911 census)",
+    "popModern": "~2.2M metro"
+  },
+  {
+    "id": "bezwada",
+    "name1911": "Bezwada",
+    "modernName": "Vijayawada",
+    "modernState": "Andhra Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": "vijayawada",
+    "lat": 16.5062,
+    "lon": 80.648,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Madras Presidency (Krishna Delta).",
+      "Key Industry & Trade: Rice, cotton, irrigation canal trade, freight.",
+      "Railway Importance: Historic name for Vijayawada; major Krishna River crossroads linking the coastal trunk with Hyderabad State."
+    ],
+    "region1911": "Madras Presidency (Krishna Delta)",
+    "industry1911": "Rice, cotton, irrigation canal trade, freight",
+    "pop1911": "~33K (1911 census)",
+    "popModern": "~1.5M metro"
+  },
+  {
+    "id": "mormugau",
+    "name1911": "Mormugau",
+    "modernName": "Mormugao (Vasco da Gama)",
+    "modernState": "Goa",
+    "modernCountry": "India",
+    "modernPlaceId": "panaji",
+    "lat": 15.4093,
+    "lon": 73.7997,
+    "partitionNote": "Part of Portuguese India (Estado da Índia) in 1911; integrated into the Republic of India in 1961.",
+    "facts": [
+      "Region (1911): Portuguese India (Goa).",
+      "Key Industry & Trade: Iron & manganese ore exports, port shipping.",
+      "Railway Importance: Deep-water port of Portuguese Goa tied inland to British India via the West of India Portuguese Railway."
+    ],
+    "region1911": "Portuguese India (Goa)",
+    "industry1911": "Iron & manganese ore exports, port shipping",
+    "popModern": "~100K",
+    "whyChanged": "Deep-water port of Portuguese Goa (now Vasco da Gama / Mormugao). Panaji serves as Goa's administrative capital while Mormugao remains a major ore port."
+  },
+  {
+    "id": "guntakal",
+    "name1911": "Guntakal",
+    "modernName": "Guntakal",
+    "modernState": "Andhra Pradesh",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 15.167,
+    "lon": 77.3769,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Madras Presidency (Ceded Districts).",
+      "Key Industry & Trade: Cotton, groundnuts, mining freight, rail yards.",
+      "Railway Importance: Major interior Deccan junction serving the Madras & Southern Mahratta Railway connecting coast to plateau."
+    ],
+    "region1911": "Madras Presidency (Ceded Districts)",
+    "industry1911": "Cotton, groundnuts, mining freight, rail yards",
+    "popModern": "~130K",
+    "whyChanged": "A major Deccan steam-era railway junction where four lines met. Modern regional prominence shifted toward Hyderabad, Bengaluru, and Visakhapatnam."
+  },
+  {
+    "id": "madras",
+    "name1911": "Madras",
+    "modernName": "Chennai",
+    "modernState": "Tamil Nadu",
+    "modernCountry": "India",
+    "modernPlaceId": "chennai",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Madras Presidency.",
+      "Key Industry & Trade: Textiles, leather tanning, port trade, publishing.",
+      "Railway Importance: Administrative and rail hub of southern India, anchored by Madras Central and Egmore stations linking four coastal/inland corridors."
+    ],
+    "region1911": "Madras Presidency",
+    "industry1911": "Textiles, leather tanning, port trade, publishing",
+    "pop1911": "~519K (1911 census)",
+    "popModern": "~11.5M metro"
+  },
+  {
+    "id": "mangalore",
+    "name1911": "Mangalore",
+    "modernName": "Mangaluru",
+    "modernState": "Karnataka",
+    "modernCountry": "India",
+    "modernPlaceId": "mangaluru",
+    "lat": 12.9141,
+    "lon": 74.856,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Madras Presidency (South Canara).",
+      "Key Industry & Trade: Terracotta tiles, coffee, cashew processing.",
+      "Railway Importance: Westernmost terminus of the cross-peninsular Madras railway line, famous for shipping Ghats coffee and Basel Mission tiles."
+    ],
+    "region1911": "Madras Presidency (South Canara)",
+    "industry1911": "Terracotta tiles, coffee, cashew processing",
+    "pop1911": "~48K (1911 census)",
+    "popModern": "~720K metro"
+  },
+  {
+    "id": "calicut",
+    "name1911": "Calicut",
+    "modernName": "Kozhikode",
+    "modernState": "Kerala",
+    "modernCountry": "India",
+    "modernPlaceId": "kozhikode",
+    "lat": 11.2588,
+    "lon": 75.7804,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Madras Presidency (Malabar).",
+      "Key Industry & Trade: Pepper, timber, coconut coir, calico textiles.",
+      "Railway Importance: Storied Malabar spice port connected along the South Indian Railway coastal line linking Mangalore and Madras."
+    ],
+    "region1911": "Madras Presidency (Malabar)",
+    "industry1911": "Pepper, timber, coconut coir, calico textiles",
+    "pop1911": "~78K (1911 census)",
+    "popModern": "~2.0M metro"
+  },
+  {
+    "id": "erode",
+    "name1911": "Erode",
+    "modernName": "Erode",
+    "modernState": "Tamil Nadu",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 11.341,
+    "lon": 77.7172,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Madras Presidency (Coimbatore).",
+      "Key Industry & Trade: Turmeric, cotton handlooms, textiles, cattle fairs.",
+      "Railway Importance: Key Kaveri River junction routing traffic from Madras toward the Nilgiri Hills, Malabar Coast, and far south."
+    ],
+    "region1911": "Madras Presidency (Coimbatore)",
+    "industry1911": "Turmeric, cotton handlooms, textiles, cattle fairs",
+    "popModern": "~520K metro",
+    "whyChanged": "Prominent Kaveri River junction on the 1911 board; today Coimbatore leads western Tamil Nadu's industrial and urban growth."
+  },
+  {
+    "id": "quilon",
+    "name1911": "Quilon",
+    "modernName": "Kollam",
+    "modernState": "Kerala",
+    "modernCountry": "India",
+    "modernPlaceId": null,
+    "lat": 8.8932,
+    "lon": 76.6141,
+    "partitionNote": null,
+    "facts": [
+      "Region (1911): Travancore State (Malabar).",
+      "Key Industry & Trade: Cashews, coir, spices, maritime freight.",
+      "Railway Importance: Southernmost terminus on the 1911 board (modern Kollam), linked across the Western Ghats to Madras by metre-gauge rail."
+    ],
+    "region1911": "Travancore State (Malabar)",
+    "industry1911": "Cashews, coir, spices, maritime freight",
+    "popModern": "~390K city",
+    "whyChanged": "Renamed Kollam; historic Travancore spice port and southernmost rail terminus in 1911. Modern Kerala's growth centered further north in Kochi and south in Thiruvananthapuram."
+  }
+]

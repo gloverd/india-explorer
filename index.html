@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="modern">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Explorer — Modern, 1911 &amp; Cultural Hub</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <h1 class="brand-title">India Explorer</h1>
+    </div>
+
+    <div id="search-mount" class="topbar-slot topbar-search"></div>
+    <div id="mode-switch-mount" class="topbar-slot"></div>
+    <div id="quiz-toggle-mount" class="topbar-slot"></div>
+    <div id="storage-controls-mount" class="topbar-slot"></div>
+  </header>
+
+  <main class="workspace">
+    <section id="map-stage" class="map-stage" aria-label="Interactive Map of India">
+      <div id="quiz-banner-mount" class="quiz-banner-mount"></div>
+
+      <div class="map-toolbar">
+        <div id="quick-zoom-bar" class="pill-group" role="group" aria-label="Quick Zoom Presets"></div>
+        <button id="layers-toggle-btn" class="toolbar-btn" type="button" aria-expanded="false" aria-controls="layer-panel">
+          Layers
+        </button>
+      </div>
+
+      <div id="layer-panel" class="layer-panel" hidden aria-label="Map Layer Controls"></div>
+
+      <div id="map-canvas" class="map-canvas"></div>
+
+      <div id="map-tooltip" class="map-tooltip" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <aside id="sidebar" class="sidebar" aria-label="Place Details and Curated Videos">
+      <div id="sidebar-tabs" class="sidebar-tabs" role="tablist">
+        <button id="tab-btn-info" class="tab-btn active" type="button" role="tab" data-tab="info" aria-selected="true" aria-controls="sidebar-info">
+          Overview
+        </button>
+        <button id="tab-btn-videos" class="tab-btn" type="button" role="tab" data-tab="videos" aria-selected="false" aria-controls="sidebar-videos">
+          Videos <span id="video-count-badge" class="badge" hidden>0</span>
+        </button>
+      </div>
+
+      <div id="sidebar-info" class="sidebar-panel active" role="tabpanel" aria-labelledby="tab-btn-info"></div>
+      <div id="sidebar-videos" class="sidebar-panel" role="tabpanel" aria-labelledby="tab-btn-videos" hidden></div>
+    </aside>
+  </main>
+
+  <script src="js/vendor/d3.min.js"></script>
+  <script src="js/vendor/topojson-client.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "preferredChannels": [
+    "NHK WORLD-JAPAN",
+    "DW Documentary",
+    "ARTE.tv Documentary",
+    "ARTE",
+    "France 24",
+    "BBC Reel",
+    "BBC",
+    "Sahapedia",
+    "Eater",
+    "Bon Appétit",
+    "National Geographic",
+    "Great Big Story",
+    "Atlas Obscura",
+    "Smithsonian Channel",
+    "PBS",
+    "CNA Insider",
+    "The Print",
+    "Al Jazeera English"
+  ],
+  "blockedChannels": [],
+  "blockedTitlePatterns": [
+    "\\b24 HOURS IN\\b",
+    "\\bINSANE STREET FOOD\\b",
+    "\\bUNBELIEVABLE\\b",
+    "\\bSHOCKING\\b",
+    "\\bREACTING TO\\b",
+    "\\bHYGIENE\\b",
+    "\\bDIRTY STREET FOOD\\b",
+    "\\bWORST .* IN INDIA\\b",
+    "\\bWALKING TOUR\\b",
+    "\\b4K WALK\\b",
+    "\\bFIRST TIME IN INDIA\\b",
+    "\\bSCAM(S|MED)?\\b"
+  ],
+  "rejectedVideoIds": []
+}
