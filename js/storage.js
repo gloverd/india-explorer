@@ -1,6 +1,9 @@
 // localStorage persistence + schema-validated JSON Export/Import
 
 const STORAGE_KEY = 'india_explorer_v1';
+const VOTER_KEY = 'india_explorer_voter';
+const SYNC_URL = 'https://script.google.com/macros/s/AKfycbxq1wTofWw94Rao7rufjbXoMyhlbhD_FjKNGJFU0g37dUrXCfZFLc6Z5OEbfv8tl00hGg/exec';
+const SHARED_TOKEN = 'change-this-secret-word';
 
 const EMPTY_DATA = {
   version: 1,
@@ -54,6 +57,96 @@ function sanitize(raw) {
 
 export function createStorage(app) {
   let data = load();
+  let voterName = '';
+  let syncStatus = '';
+  let remoteRatings = []; // all rows fetched from Google Sheet
+  try {
+    voterName = localStorage.getItem(VOTER_KEY) || '';
+  } catch {}
+
+  let syncBtnRef = null;
+  function updateSyncUI() {
+    if (!syncBtnRef) return;
+    const base = voterName ? `Sync: ${voterName}` : 'Join Sync';
+    syncBtnRef.textContent = syncStatus ? `${base} (${syncStatus})` : base;
+  }
+
+  async function pullRemote() {
+    if (!SYNC_URL) return;
+    syncStatus = '…';
+    updateSyncUI();
+    try {
+      const resp = await fetch(SYNC_URL, { cache: 'no-store' });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const json = await resp.json();
+      if (Array.isArray(json.ratings)) {
+        remoteRatings = json.ratings;
+        // Hydrate this voter's own rows from the central sheet so moving browsers works cleanly
+        if (voterName) {
+          const me = voterName.toLowerCase();
+          for (const row of remoteRatings) {
+            if (String(row.voter || '').toLowerCase() !== me) continue;
+            const id = row.video_id;
+            if (!id) continue;
+            if (row.watched && !data.videos.watched.includes(id)) data.videos.watched.push(id);
+            if (row.starred && !data.videos.starred.includes(id)) data.videos.starred.push(id);
+            if (row.vote === 'up' || row.vote === 'down') {
+              data.videos.votes[id] = row.vote;
+              const hi = data.videos.hidden.indexOf(id);
+              if (row.vote === 'down' && hi === -1) data.videos.hidden.push(id);
+              if (row.vote === 'up' && hi !== -1) data.videos.hidden.splice(hi, 1);
+            }
+          }
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+          } catch {}
+        }
+      }
+      syncStatus = 'ok';
+      app.emit('storage:changed', { data: getData() });
+    } catch (err) {
+      console.warn('Google Sheet sync pull failed:', err);
+      syncStatus = 'offline';
+    } finally {
+      updateSyncUI();
+      setTimeout(() => {
+        if (syncStatus === 'ok') {
+          syncStatus = '';
+          updateSyncUI();
+        }
+      }, 2200);
+    }
+  }
+
+  function pushRemote(videoId) {
+    if (!SYNC_URL || !voterName || !videoId) return;
+    const payload = {
+      token: SHARED_TOKEN,
+      video_id: videoId,
+      voter: voterName,
+      vote: data.videos.votes[videoId] || '',
+      starred: data.videos.starred.includes(videoId),
+      watched: data.videos.watched.includes(videoId),
+    };
+    // Use text/plain so Google Apps Script accepts POST without CORS preflight rejection
+    fetch(SYNC_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload),
+    }).catch((err) => console.warn('Google Sheet sync push failed:', err));
+  }
+
+  function promptVoterName() {
+    const entered = prompt('Enter your display name for shared video ratings (e.g. Alex):', voterName || '');
+    if (entered === null) return;
+    voterName = entered.trim();
+    try {
+      if (voterName) localStorage.setItem(VOTER_KEY, voterName);
+      else localStorage.removeItem(VOTER_KEY);
+    } catch {}
+    updateSyncUI();
+    if (voterName) pullRemote();
+  }
 
   function load() {
     try {
@@ -88,6 +181,7 @@ export function createStorage(app) {
     if (idx === -1) data.videos.watched.push(id);
     else data.videos.watched.splice(idx, 1);
     save();
+    pushRemote(id);
     return isWatched(id);
   }
 
@@ -107,6 +201,7 @@ export function createStorage(app) {
       if (vote === 'up' && hi !== -1) data.videos.hidden.splice(hi, 1);
     }
     save();
+    pushRemote(id);
   }
 
   function isHidden(id) {
@@ -140,6 +235,7 @@ export function createStorage(app) {
     if (idx === -1) data.videos.starred.push(id);
     else data.videos.starred.splice(idx, 1);
     save();
+    pushRemote(id);
     return data.videos.starred.includes(id);
   }
 
@@ -206,8 +302,16 @@ export function createStorage(app) {
       },
     });
 
+    syncBtnRef = el('button', {
+      type: 'button',
+      className: 'header-mini-btn',
+      title: 'Set your name to sync votes, stars & watched state with the shared Google Sheet',
+      onClick: promptVoterName,
+    }, voterName ? `Sync: ${voterName}` : 'Join Sync');
+
     mount.replaceChildren(
       el('div', { className: 'storage-controls' },
+        syncBtnRef,
         el('button', {
           type: 'button',
           className: 'header-mini-btn',
@@ -226,6 +330,7 @@ export function createStorage(app) {
   }
 
   mountControls();
+  if (voterName) pullRemote();
 
   return {
     getData,
