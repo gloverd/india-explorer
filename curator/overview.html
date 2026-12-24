@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Explorer — Full Video Overview &amp; Discovery Hub</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --muted: #eef1f5;
+      --ink: #18212f;
+      --ink-muted: #5a6577;
+      --border: #dce2ec;
+      --accent: #c25934;
+      --accent-soft: #faeae4;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --warn: #92400e;
+      --warn-bg: #fef3c7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    h1 { margin: 0; font-size: 1.08rem; }
+    .sub { margin: 2px 0 0; font-size: 0.78rem; color: var(--ink-muted); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button, .btn-link {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 7px;
+      padding: 6px 11px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    button:hover, .btn-link:hover { border-color: var(--accent); color: var(--accent); }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button.primary:hover { opacity: 0.92; color: #fff; }
+    button.star-btn { background: var(--warn-bg); border-color: #fcd34d; color: var(--warn); }
+    main { max-width: 1380px; margin: 0 auto; padding: 18px 20px 60px; display: flex; flex-direction: column; gap: 16px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .panel h2 {
+      margin: 0;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 10px;
+    }
+    .stat-card {
+      background: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .stat-num { font-size: 1.35rem; font-weight: 800; color: var(--ink); line-height: 1.1; }
+    .stat-label { font-size: 0.72rem; color: var(--ink-muted); margin-top: 2px; font-weight: 600; }
+
+    /* Coverage Matrix */
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 6px;
+    }
+    .cov-chip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 5px 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--surface);
+      text-align: left;
+    }
+    .cov-chip.active { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .cov-chip.lvl-0 { background: var(--danger-bg); border-color: #fca5a5; color: var(--danger); }
+    .cov-chip.lvl-low { background: var(--warn-bg); border-color: #fcd34d; color: var(--warn); }
+    .cov-chip.lvl-mid { background: #e0f2fe; border-color: #7dd3fc; color: #075985; }
+    .cov-chip.lvl-high { background: var(--ok-bg); border-color: #86efac; color: var(--ok); }
+    .cov-count { font-variant-numeric: tabular-nums; font-weight: 800; }
+
+    /* Filters */
+    .filter-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .filter-controls input[type="search"], .filter-controls select {
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 6px 10px;
+      font-size: 0.82rem;
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .filter-controls input[type="search"] { flex: 1; min-width: 220px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 5px; }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--muted);
+      color: var(--ink-muted);
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    /* Video Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .v-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .v-card.is-starred { border-color: #f59e0b; box-shadow: 0 0 0 1px #fcd34d; }
+    .v-card.is-down { opacity: 0.58; }
+    .v-thumb {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #0f172a;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .v-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .v-dur {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      background: rgba(15, 23, 42, 0.85);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .v-body { padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .v-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .v-title:hover { color: var(--accent); }
+    .v-meta { font-size: 0.75rem; color: var(--ink-muted); }
+    .v-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+    .v-badge {
+      font-size: 0.67rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--muted);
+      color: var(--ink-muted);
+    }
+    .v-badge.state { background: #fff1f2; border-color: #fecdd3; color: #9f1239; }
+    .v-counts {
+      display: flex;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1px solid var(--muted);
+    }
+    .v-actions { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+    .v-actions a, .v-actions button { font-size: 0.7rem; padding: 3px 7px; border-radius: 6px; }
+
+    /* Starred discovery & NEW inbox */
+    .split-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .inbox-list { display: flex; flex-direction: column; gap: 8px; max-height: 220px; overflow-y: auto; }
+    .inbox-item {
+      background: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .toast {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      background: #18212f;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      z-index: 50;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+    dialog {
+      width: min(820px, 92vw);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0;
+      background: var(--surface);
+    }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
+    .dlg-head { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--border); gap: 10px; }
+    .dlg-body { aspect-ratio: 16 / 9; background: #000; }
+    .dlg-body iframe { width: 100%; height: 100%; border: none; display: block; }
+    @media (max-width: 900px) { .split-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>India Explorer — Video Overview &amp; Discovery Hub</h1>
+      <p class="sub">Full-screen catalog management, state coverage tracker, starred discovery &amp; NEW suggestions inbox</p>
+    </div>
+    <div class="btn-row">
+      <a href="../index.html" class="btn-link">← Back to Map</a>
+      <a href="./preview.html" class="btn-link">Open Triage Curator</a>
+      <button id="btn-sync" type="button">Refresh Sheet Sync</button>
+      <button id="btn-find-starred" class="star-btn" type="button">★ Find Related to Starred</button>
+      <button id="btn-export-filtered" class="primary" type="button">Export Filtered JSON</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="stats-grid" id="stats-grid"></div>
+    </section>
+
+    <div class="split-2">
+      <section class="panel">
+        <div class="panel-head">
+          <h2>★ Starred Channels &amp; Related Discovery</h2>
+          <button id="btn-copy-starred-prompt" type="button">Copy Gemini Prompt</button>
+        </div>
+        <div id="starred-discovery" class="sub">Loading…</div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>NEW User Suggestions (Google Sheet)</h2>
+          <button id="btn-copy-new-urls" type="button">Copy All NEW URLs</button>
+        </div>
+        <div id="new-inbox" class="inbox-list">
+          <div class="sub">Pulling from Google Sheet…</div>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>State / UT Coverage Matrix <span class="sub" style="text-transform:none; font-weight:500;">(click any state to filter · red = 0 videos, amber = 1–2 videos)</span></h2>
+        <div class="btn-row">
+          <button id="btn-prompt-selected" type="button" hidden>📋 Copy Prompt for State</button>
+          <button id="btn-clear-state" type="button" hidden>Show All States</button>
+        </div>
+      </div>
+      <div id="coverage-grid" class="coverage-grid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2 id="results-heading">Catalog Videos</h2>
+      </div>
+      <div class="filter-controls">
+        <input id="f-search" type="search" placeholder="Search title, channel, place, or tag…" />
+        <select id="f-state"><option value="all">All States / India</option></select>
+        <select id="f-channel"><option value="all">All Channels</option></select>
+        <select id="f-sort">
+          <option value="title">Sort: Title (A–Z)</option>
+          <option value="channel">Sort: Channel</option>
+          <option value="liked">Sort: Most Liked</option>
+          <option value="starred">Sort: Most Starred</option>
+          <option value="duration">Sort: Longest Duration</option>
+        </select>
+      </div>
+      <div class="chip-row" id="f-status-row" style="margin-bottom:8px;"></div>
+      <div class="chip-row" id="f-tag-row" style="margin-bottom:14px;"></div>
+      <div id="video-grid" class="video-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module">
+    const SYNC_URL = 'https://script.google.com/macros/s/AKfycbxq1wTofWw94Rao7rufjbXoMyhlbhD_FjKNGJFU0g37dUrXCfZFLc6Z5OEbfv8tl00hGg/exec';
+    const STORAGE_KEY = 'india_explorer_v1';
+
+    let videos = [];
+    let places = { states: [], cities: [] };
+    let localData = { videos: { watched: [], starred: [], favoriteChannels: [], votes: {}, hidden: [] } };
+    let remoteRatings = [];
+
+    let filterState = 'all';
+    let filterChannel = 'all';
+    let filterTag = 'all';
+    let filterStatus = 'all'; // all | starred | up | down | watched | unwatched
+    let filterQuery = '';
+    let sortBy = 'title';
+
+    const $ = (id) => document.getElementById(id);
+    const stateById = new Map();
+    const cityById = new Map();
+
+    function toast(msg) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.hidden = false;
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => { t.hidden = true; }, 2600);
+    }
+
+    function parseDurationSec(dur) {
+      const parts = String(dur || '').split(':').map(Number);
+      if (parts.some((n) => Number.isNaN(n))) return 0;
+      if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+      if (parts.length === 2) return parts[0] * 60 + parts[1];
+      return parts[0] || 0;
+    }
+
+    function getStateKey(v) {
+      if (v.scope === 'general' || v.placeId === 'india') return 'india';
+      if (v.stateId && stateById.has(v.stateId)) return v.stateId;
+      if (stateById.has(v.placeId)) return v.placeId;
+      const city = cityById.get(v.placeId);
+      if (city) return city.stateId;
+      return v.stateId || v.placeId || 'india';
+    }
+
+    function getCounts(videoId) {
+      const out = { up: 0, down: 0, starred: 0, watched: 0 };
+      for (const r of remoteRatings) {
+        if (r.video_id !== videoId || r.vote === 'NEW') continue;
+        if (r.vote === 'up') out.up += 1;
+        else if (r.vote === 'down') out.down += 1;
+        if (r.starred) out.starred += 1;
+        if (r.watched) out.watched += 1;
+      }
+      if (localData.videos.starred.includes(videoId) && out.starred === 0) out.starred = 1;
+      if (localData.videos.votes[videoId] === 'up' && out.up === 0) out.up = 1;
+      if (localData.videos.votes[videoId] === 'down' && out.down === 0) out.down = 1;
+      if (localData.videos.watched.includes(videoId) && out.watched === 0) out.watched = 1;
+      return out;
+    }
+
+    function isStarredVideo(v) {
+      const favChs = (localData.videos.favoriteChannels || []).map((c) => c.toLowerCase());
+      if (favChs.includes(String(v.channel || '').toLowerCase())) return true;
+      if (localData.videos.starred.includes(v.id)) return true;
+      return remoteRatings.some((r) => r.video_id === v.id && r.starred);
+    }
+
+    function buildStatePrompt(stateId) {
+      const stName = stateId === 'india' ? 'General Indian history, geography, & culture' : (stateById.get(stateId)?.name || stateId);
+      const existingTitles = videos
+        .filter((v) => getStateKey(v) === stateId)
+        .map((v) => `- ${v.title}`)
+        .slice(0, 15)
+        .join('\n');
+      return `Find 10 high-quality YouTube documentary or cultural videos about ${stName}.\n\n` +
+        `Prioritize: NHK World, DW Documentary, ARTE, France 24, BBC Reel, Sahapedia, Eater, Bon Appétit, National Geographic, Atlas Obscura, Smithsonian, PBS, CNA Insider.\n` +
+        `Exclude: reaction vlogs, "24 hours in", clickbait street-food vlogs, silent 4K walking tours.\n\n` +
+        (existingTitles ? `Skip these already in my catalog:\n${existingTitles}\n\n` : '') +
+        `Return ONLY a valid JSON array with fields: id, title, channel, duration, scope ("state"|"city"|"location"), placeId ("${stateId}"), stateId ("${stateId}"), locationLabel, lat, lon, tags.`;
+    }
+
+    function buildStarredPrompt() {
+      const starredVids = videos.filter(isStarredVideo);
+      const channels = [...new Set(starredVids.map((v) => v.channel).filter(Boolean))];
+      const sampleTitles = starredVids.slice(0, 10).map((v) => `- "${v.title}" (${v.channel})`).join('\n');
+      return `Based on my favorite India documentaries below, find 12 similar high-quality YouTube documentaries, series episodes, or cultural films about India from these same channels or production styles:\n\n` +
+        `Favorite channels: ${channels.join(', ') || 'NHK World, DW Documentary, BBC Reel, ARTE, Sahapedia'}\n` +
+        (sampleTitles ? `Favorite titles:\n${sampleTitles}\n\n` : '\n') +
+        `Exclude reaction vlogs, clickbait street-food vlogs, and silent walking tours. Return ONLY a valid JSON array matching the India Explorer schema (id, title, channel, duration, scope, placeId, stateId, locationLabel, lat, lon, tags).`;
+    }
+
+    function openPlayer(v) {
+      const dlg = document.createElement('dialog');
+      dlg.innerHTML = `<div class="dlg-head"><div><strong></strong><div class="sub"></div></div><div class="btn-row"><a class="btn-link" target="_blank" rel="noopener noreferrer">Open YouTube ↗</a><button type="button">Close</button></div></div><div class="dlg-body"><iframe referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>`;
+      dlg.querySelector('strong').textContent = v.title;
+      dlg.querySelector('.sub').textContent = `${v.channel}${v.duration ? ' · ' + v.duration : ''}`;
+      dlg.querySelector('a').href = `https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}`;
+      dlg.querySelector('iframe').src = `https://www.youtube.com/embed/${encodeURIComponent(v.id)}?autoplay=1&rel=0`;
+      const close = () => { dlg.close(); dlg.remove(); };
+      dlg.querySelector('button').onclick = close;
+      dlg.onclick = (e) => { if (e.target === dlg) close(); };
+      document.body.append(dlg);
+      dlg.showModal();
+    }
+
+    async function copyText(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        toast(`Copied ${label} to clipboard!`);
+      } catch {
+        prompt(`Copy ${label}:`, text);
+      }
+    }
+
+    function renderStatsAndPanels() {
+      const stateCounts = new Map();
+      stateCounts.set('india', 0);
+      for (const st of places.states) stateCounts.set(st.id, 0);
+      for (const v of videos) {
+        const k = getStateKey(v);
+        stateCounts.set(k, (stateCounts.get(k) || 0) + 1);
+      }
+      const uniqueChannels = new Set(videos.map((v) => v.channel).filter(Boolean)).size;
+      const uniqueTags = new Set(videos.flatMap((v) => v.tags || [])).size;
+      const coveredStates = places.states.filter((st) => (stateCounts.get(st.id) || 0) > 0).length;
+      const lowStates = places.states.filter((st) => (stateCounts.get(st.id) || 0) < 3).length;
+      const starredVids = videos.filter(isStarredVideo);
+      const newSuggestions = remoteRatings.filter((r) => r.vote === 'NEW');
+
+      const stats = [
+        [videos.length, 'Total Videos'],
+        [uniqueChannels, 'Channels'],
+        [uniqueTags, 'Topic Tags'],
+        [`${coveredStates} / ${places.states.length}`, 'States Covered'],
+        [lowStates, 'Low Coverage (<3)'],
+        [starredVids.length, '★ Starred Videos'],
+        [newSuggestions.length, 'NEW Suggestions'],
+      ];
+      $('stats-grid').replaceChildren(...stats.map(([num, lbl]) => {
+        const d = document.createElement('div');
+        d.className = 'stat-card';
+        d.innerHTML = `<div class="stat-num">${num}</div><div class="stat-label">${lbl}</div>`;
+        return d;
+      }));
+
+      // Coverage grid
+      const covItems = [{ id: 'india', name: 'General India' }, ...places.states.sort((a, b) => a.name.localeCompare(b.name))];
+      $('coverage-grid').replaceChildren(...covItems.map((st) => {
+        const count = stateCounts.get(st.id) || 0;
+        const lvl = count === 0 ? 'lvl-0' : count <= 2 ? 'lvl-low' : count <= 5 ? 'lvl-mid' : 'lvl-high';
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `cov-chip ${lvl}${filterState === st.id ? ' active' : ''}`;
+        btn.innerHTML = `<span>${st.shortName || st.name}</span><span class="cov-count">${count}</span>`;
+        btn.onclick = () => {
+          filterState = filterState === st.id ? 'all' : st.id;
+          $('f-state').value = filterState;
+          renderAll();
+        };
+        return btn;
+      }));
+
+      const selActive = filterState !== 'all';
+      $('btn-prompt-selected').hidden = !selActive;
+      $('btn-clear-state').hidden = !selActive;
+      if (selActive) {
+        const lbl = filterState === 'india' ? 'General India' : (stateById.get(filterState)?.name || filterState);
+        $('btn-prompt-selected').textContent = `📋 Copy Prompt for ${lbl}`;
+      }
+
+      // Starred discovery panel
+      const starredDiv = $('starred-discovery');
+      const favChannels = [...new Set([
+        ...(localData.videos.favoriteChannels || []),
+        ...starredVids.map((v) => v.channel).filter(Boolean),
+      ])];
+      if (!starredVids.length && !favChannels.length) {
+        starredDiv.textContent = 'No starred videos yet. Star standout videos (★) on the main map app to unlock tailored channel searches and Gemini discovery prompts.';
+      } else {
+        const wrap = document.createElement('div');
+        wrap.className = 'chip-row';
+        favChannels.forEach((ch) => {
+          const a = document.createElement('a');
+          a.className = 'chip';
+          a.style.textDecoration = 'none';
+          a.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(ch + ' India documentary')}`;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = `🔎 ${ch} + India`;
+          wrap.append(a);
+        });
+        const p = document.createElement('p');
+        p.className = 'sub';
+        p.style.margin = '0 0 8px';
+        p.textContent = `Found ${starredVids.length} starred video(s) across ${favChannels.length} channel(s). Click any channel chip to search YouTube directly:`;
+        starredDiv.replaceChildren(p, wrap);
+      }
+
+      // NEW suggestions inbox
+      const inbox = $('new-inbox');
+      if (!newSuggestions.length) {
+        inbox.replaceChildren(Object.assign(document.createElement('div'), {
+          className: 'sub',
+          textContent: 'No NEW user-submitted suggestions in the Google Sheet yet.',
+        }));
+      } else {
+        inbox.replaceChildren(...newSuggestions.map((row) => {
+          const item = document.createElement('div');
+          item.className = 'inbox-item';
+          const left = document.createElement('div');
+          left.innerHTML = `<div style="font-weight:700; word-break:break-all;"></div><div class="sub"></div>`;
+          left.children[0].textContent = row.video_id;
+          left.children[1].textContent = `Suggested by: ${row.voter || 'Guest'}`;
+          const link = document.createElement('a');
+          link.className = 'btn-link';
+          link.href = row.video_id.startsWith('http') ? row.video_id : `https://www.youtube.com/watch?v=${encodeURIComponent(row.video_id)}`;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = 'Open ↗';
+          item.append(left, link);
+          return item;
+        }));
+      }
+    }
+
+    function getFilteredVideos() {
+      const q = filterQuery.trim().toLowerCase();
+      let list = videos.filter((v) => {
+        if (filterState !== 'all' && getStateKey(v) !== filterState) return false;
+        if (filterChannel !== 'all' && v.channel !== filterChannel) return false;
+        if (filterTag !== 'all' && !(v.tags || []).map((t) => String(t).toLowerCase()).includes(filterTag)) return false;
+        const c = getCounts(v.id);
+        if (filterStatus === 'starred' && !isStarredVideo(v)) return false;
+        if (filterStatus === 'up' && c.up === 0) return false;
+        if (filterStatus === 'down' && c.down === 0) return false;
+        if (filterStatus === 'watched' && c.watched === 0) return false;
+        if (filterStatus === 'unwatched' && c.watched > 0) return false;
+        if (q) {
+          const hay = [v.title, v.channel, v.locationLabel, v.placeId, v.stateId, ...(v.tags || [])].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      list.sort((a, b) => {
+        if (sortBy === 'channel') return (a.channel || '').localeCompare(b.channel || '');
+        if (sortBy === 'liked') return getCounts(b.id).up - getCounts(a.id).up;
+        if (sortBy === 'starred') return getCounts(b.id).starred - getCounts(a.id).starred;
+        if (sortBy === 'duration') return parseDurationSec(b.duration) - parseDurationSec(a.duration);
+        return (a.title || '').localeCompare(b.title || '');
+      });
+      return list;
+    }
+
+    function renderGrid() {
+      const list = getFilteredVideos();
+      $('results-heading').textContent = `Catalog Videos (${list.length} of ${videos.length})`;
+      const grid = $('video-grid');
+      if (!list.length) {
+        grid.replaceChildren(Object.assign(document.createElement('div'), {
+          className: 'sub',
+          textContent: 'No videos match your current filters.',
+        }));
+        return;
+      }
+      grid.replaceChildren(...list.map((v) => {
+        const c = getCounts(v.id);
+        const starred = isStarredVideo(v);
+        const sk = getStateKey(v);
+        const sName = sk === 'india' ? 'India' : (stateById.get(sk)?.shortName || stateById.get(sk)?.name || sk);
+
+        const card = document.createElement('article');
+        card.className = `v-card${starred ? ' is-starred' : ''}${c.down > 0 ? ' is-down' : ''}`;
+
+        const thumb = document.createElement('div');
+        thumb.className = 'v-thumb';
+        const img = document.createElement('img');
+        img.src = `https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg`;
+        img.alt = v.title;
+        img.loading = 'lazy';
+        thumb.append(img);
+        if (v.duration) {
+          const dur = document.createElement('span');
+          dur.className = 'v-dur';
+          dur.textContent = v.duration;
+          thumb.append(dur);
+        }
+        thumb.onclick = () => openPlayer(v);
+
+        const body = document.createElement('div');
+        body.className = 'v-body';
+
+        const title = document.createElement('a');
+        title.className = 'v-title';
+        title.href = `https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}`;
+        title.target = '_blank';
+        title.rel = 'noopener noreferrer';
+        title.textContent = v.title;
+
+        const meta = document.createElement('div');
+        meta.className = 'v-meta';
+        meta.textContent = `${v.channel || 'Unknown'}${v.locationLabel ? ' · ' + v.locationLabel : ''}`;
+
+        const tags = document.createElement('div');
+        tags.className = 'v-tags';
+        const sb = document.createElement('span');
+        sb.className = 'v-badge state';
+        sb.textContent = sName;
+        tags.append(sb);
+        (v.tags || []).forEach((t) => {
+          const tb = document.createElement('span');
+          tb.className = 'v-badge';
+          tb.textContent = t;
+          tags.append(tb);
+        });
+
+        const counts = document.createElement('div');
+        counts.className = 'v-counts';
+        counts.textContent = `★ ${c.starred}  ·  👍 ${c.up}  ·  👎 ${c.down}  ·  ✓ ${c.watched}`;
+
+        const actions = document.createElement('div');
+        actions.className = 'v-actions';
+        const btnPlay = document.createElement('button');
+        btnPlay.textContent = '▶ Play';
+        btnPlay.onclick = () => openPlayer(v);
+        const sim = document.createElement('a');
+        sim.className = 'btn-link';
+        sim.href = `https://www.youtube.com/results?search_query=${encodeURIComponent((v.channel || '') + ' ' + sName + ' documentary')}`;
+        sim.target = '_blank';
+        sim.rel = 'noopener noreferrer';
+        sim.textContent = 'Similar ↗';
+        actions.append(btnPlay, sim);
+
+        body.append(title, meta, tags, counts, actions);
+        card.append(thumb, body);
+        return card;
+      }));
+    }
+
+    function renderFilterBars() {
+      const statusDefs = [
+        ['all', 'All'],
+        ['starred', '★ Starred'],
+        ['up', '👍 Liked'],
+        ['down', '👎 Disliked'],
+        ['watched', 'Watched'],
+        ['unwatched', 'Unwatched'],
+      ];
+      $('f-status-row').replaceChildren(...statusDefs.map(([id, lbl]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `chip${filterStatus === id ? ' active' : ''}`;
+        b.textContent = lbl;
+        b.onclick = () => { filterStatus = id; renderAll(); };
+        return b;
+      }));
+
+      const allTags = [...new Set(videos.flatMap((v) => (v.tags || []).map((t) => String(t).toLowerCase())))].sort();
+      $('f-tag-row').replaceChildren(...[['all', 'All Tags'], ...allTags.map((t) => [t, t])].map(([id, lbl]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `chip${filterTag === id ? ' active' : ''}`;
+        b.textContent = lbl;
+        b.onclick = () => { filterTag = id; renderAll(); };
+        return b;
+      }));
+    }
+
+    function renderAll() {
+      renderStatsAndPanels();
+      renderFilterBars();
+      renderGrid();
+    }
+
+    async function pullSheet() {
+      try {
+        const resp = await fetch(SYNC_URL, { cache: 'no-store' });
+        const json = await resp.json();
+        if (Array.isArray(json.ratings)) remoteRatings = json.ratings;
+        toast(`Synced ${remoteRatings.length} rows from Google Sheet`);
+      } catch (err) {
+        toast(`Sheet sync failed: ${err.message}`);
+      }
+      renderAll();
+    }
+
+    async function init() {
+      try {
+        localData = { videos: { watched: [], starred: [], favoriteChannels: [], votes: {}, hidden: [] }, ...JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') };
+      } catch {}
+      const [vResp, pResp] = await Promise.all([
+        fetch('../data/videos.json', { cache: 'no-store' }),
+        fetch('../data/places.json', { cache: 'no-store' }),
+      ]);
+      videos = await vResp.json();
+      places = await pResp.json();
+      places.states.forEach((s) => stateById.set(s.id, s));
+      places.cities.forEach((c) => cityById.set(c.id, c));
+
+      // Populate dropdowns
+      const stateOpts = [{ id: 'india', name: 'General India' }, ...places.states.sort((a, b) => a.name.localeCompare(b.name))];
+      stateOpts.forEach((s) => {
+        const o = document.createElement('option');
+        o.value = s.id;
+        o.textContent = s.name;
+        $('f-state').append(o);
+      });
+      const channels = [...new Set(videos.map((v) => v.channel).filter(Boolean))].sort();
+      channels.forEach((ch) => {
+        const o = document.createElement('option');
+        o.value = ch;
+        o.textContent = ch;
+        $('f-channel').append(o);
+      });
+
+      $('f-search').oninput = (e) => { filterQuery = e.target.value; renderGrid(); };
+      $('f-state').onchange = (e) => { filterState = e.target.value; renderAll(); };
+      $('f-channel').onchange = (e) => { filterChannel = e.target.value; renderGrid(); };
+      $('f-sort').onchange = (e) => { sortBy = e.target.value; renderGrid(); };
+      $('btn-sync').onclick = pullSheet;
+      $('btn-clear-state').onclick = () => { filterState = 'all'; $('f-state').value = 'all'; renderAll(); };
+      $('btn-prompt-selected').onclick = () => copyText(buildStatePrompt(filterState), 'state discovery prompt');
+      $('btn-copy-starred-prompt').onclick = () => copyText(buildStarredPrompt(), 'starred discovery prompt');
+      $('btn-find-starred').onclick = () => {
+        filterStatus = 'starred';
+        renderAll();
+        copyText(buildStarredPrompt(), 'starred discovery prompt');
+      };
+      $('btn-copy-new-urls').onclick = () => {
+        const urls = remoteRatings.filter((r) => r.vote === 'NEW').map((r) => r.video_id).join('\n');
+        if (!urls) return toast('No NEW URLs to copy.');
+        copyText(urls, 'NEW URLs');
+      };
+      $('btn-export-filtered').onclick = () => {
+        const blob = new Blob([JSON.stringify(getFilteredVideos(), null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'videos_filtered.json';
+        a.click();
+        URL.revokeObjectURL(url);
+      };
+
+      renderAll();
+      pullSheet();
+    }
+
+    init();
+  </script>
+</body>
+</html>

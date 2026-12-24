@@ -103,12 +103,70 @@ export async function initSidebarVideos(app, storage) {
     };
   }
 
+  function openSuggestDialog() {
+    if (activeDialog) activeDialog.remove();
+    const urlInput = el('input', { type: 'url', className: 'editor-input', style: 'max-width:none; width:100%;', placeholder: 'https://www.youtube.com/watch?v=...' });
+    const placeInput = el('input', { type: 'text', className: 'editor-input', style: 'max-width:none; width:100%;', placeholder: 'City / State (optional, e.g. Jaipur)' });
+    const noteInput = el('input', { type: 'text', className: 'editor-input', style: 'max-width:none; width:100%;', placeholder: 'Why it is great (optional)' });
+    const statusMsg = el('p', { className: 'selection-meta' });
+
+    const close = () => {
+      activeDialog?.close();
+      activeDialog?.remove();
+      activeDialog = null;
+    };
+
+    const dlg = el('dialog', { className: 'video-dialog', style: 'max-width:460px;', onClick: (e) => { if (e.target === dlg) close(); } },
+      el('div', { className: 'video-dialog-head' },
+        el('div', {},
+          el('h3', { className: 'video-dialog-title' }, 'Suggest a Video'),
+          el('p', { className: 'selection-meta' }, 'Saved to the central Google Sheet tagged NEW for review.')
+        ),
+        el('button', { type: 'button', className: 'header-mini-btn', onClick: close }, 'Close')
+      ),
+      el('div', { style: 'padding:14px 16px; display:flex; flex-direction:column; gap:10px;' },
+        urlInput,
+        placeInput,
+        noteInput,
+        statusMsg,
+        el('button', {
+          type: 'button',
+          className: 'pill-btn active',
+          onClick: async () => {
+            if (!urlInput.value.trim()) {
+              statusMsg.textContent = 'Paste a YouTube URL first.';
+              return;
+            }
+            statusMsg.textContent = 'Sending…';
+            try {
+              await storage.submitRecommendation({
+                url: urlInput.value.trim(),
+                place: placeInput.value.trim(),
+                note: noteInput.value.trim(),
+              });
+              statusMsg.textContent = '✓ Sent! Thank you for the recommendation.';
+              urlInput.value = '';
+              placeInput.value = '';
+              noteInput.value = '';
+            } catch (err) {
+              statusMsg.textContent = `Could not send: ${err.message}`;
+            }
+          },
+        }, 'Submit Recommendation')
+      )
+    );
+    document.body.append(dlg);
+    activeDialog = dlg;
+    dlg.showModal();
+  }
+
   function buildVideoCard(v) {
     const watched = storage.isWatched(v.id);
     const starred = storage.isStarred(v.id, v.channel);
     const favCh = storage.isFavoriteChannel(v.channel);
     const vote = storage.getVote(v.id);
     const hidden = storage.isHidden(v.id);
+    const gc = storage.getGroupCounts ? storage.getGroupCounts(v.id) : { up: 0, down: 0, starred: 0 };
     const isHighlighted = highlightedVideoId === v.id;
 
     const thumbWrap = el('div', {
@@ -197,21 +255,21 @@ export async function initSidebarVideos(app, storage) {
             title: favCh ? 'Starred via favorite channel' : 'Star as Outstanding',
             'aria-label': 'Star video as Outstanding',
             onClick: () => storage.toggleStar(v.id),
-          }, starred ? '★' : '☆'),
+          }, `${starred ? '★' : '☆'}${gc.starred ? ` ${gc.starred}` : ''}`),
           el('button', {
             type: 'button',
             className: `video-action-btn${vote === 'up' ? ' is-up' : ''}`,
             title: 'Thumbs up',
             'aria-label': 'Thumbs up',
             onClick: () => storage.setVote(v.id, 'up'),
-          }, '👍'),
+          }, `👍${gc.up ? ` ${gc.up}` : ''}`),
           el('button', {
             type: 'button',
             className: `video-action-btn${vote === 'down' ? ' is-down' : ''}`,
             title: 'Thumbs down (hide)',
             'aria-label': 'Thumbs down',
             onClick: () => storage.setVote(v.id, 'down'),
-          }, '👎')
+          }, `👎${gc.down ? ` ${gc.down}` : ''}`)
         )
       )
     );
@@ -316,6 +374,11 @@ export async function initSidebarVideos(app, storage) {
     }
 
     const headerActions = el('div', { style: 'display:flex; gap:5px; flex-wrap:wrap; justify-content:flex-end;' },
+      el('button', {
+        type: 'button',
+        className: 'section-toggle-chip',
+        onClick: openSuggestDialog,
+      }, '+ Suggest'),
       !sel || sel.mode !== 'modern'
         ? el('button', {
             type: 'button',

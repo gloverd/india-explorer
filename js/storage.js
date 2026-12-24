@@ -71,6 +71,23 @@ export function createStorage(app) {
     syncBtnRef.textContent = syncStatus ? `${base} (${syncStatus})` : base;
   }
 
+  function getGroupCounts(videoId) {
+    const out = { up: 0, down: 0, starred: 0, watched: 0 };
+    for (const row of remoteRatings) {
+      if (row.video_id !== videoId) continue;
+      if (row.vote === 'up') out.up += 1;
+      else if (row.vote === 'down') out.down += 1;
+      if (row.starred) out.starred += 1;
+      if (row.watched) out.watched += 1;
+    }
+    return out;
+  }
+
+  function isGroupDisliked(videoId) {
+    if (data.videos.votes[videoId] === 'up') return false;
+    return remoteRatings.some((r) => r.video_id === videoId && r.vote === 'down');
+  }
+
   async function pullRemote() {
     if (!SYNC_URL) return;
     syncStatus = '…';
@@ -86,6 +103,7 @@ export function createStorage(app) {
           const me = voterName.toLowerCase();
           for (const row of remoteRatings) {
             if (String(row.voter || '').toLowerCase() !== me) continue;
+            if (row.vote === 'NEW') continue;
             const id = row.video_id;
             if (!id) continue;
             if (row.watched && !data.videos.watched.includes(id)) data.videos.watched.push(id);
@@ -118,8 +136,31 @@ export function createStorage(app) {
     }
   }
 
+  async function pushLocalSelectionsBulk() {
+    if (!SYNC_URL || !voterName) return;
+    const allIds = new Set([
+      ...data.videos.watched,
+      ...data.videos.starred,
+      ...Object.keys(data.videos.votes),
+    ]);
+    if (!allIds.size) return;
+    syncStatus = 'syncing';
+    updateSyncUI();
+    for (const id of allIds) {
+      await pushRemote(id);
+    }
+    syncStatus = 'ok';
+    updateSyncUI();
+    setTimeout(() => {
+      if (syncStatus === 'ok') {
+        syncStatus = '';
+        updateSyncUI();
+      }
+    }, 2200);
+  }
+
   function pushRemote(videoId) {
-    if (!SYNC_URL || !voterName || !videoId) return;
+    if (!SYNC_URL || !voterName || !videoId) return Promise.resolve();
     const payload = {
       token: SHARED_TOKEN,
       video_id: videoId,
@@ -128,15 +169,33 @@ export function createStorage(app) {
       starred: data.videos.starred.includes(videoId),
       watched: data.videos.watched.includes(videoId),
     };
-    // Use text/plain so Google Apps Script accepts POST without CORS preflight rejection
-    fetch(SYNC_URL, {
+    return fetch(SYNC_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(payload),
     }).catch((err) => console.warn('Google Sheet sync push failed:', err));
   }
 
-  function promptVoterName() {
+  function submitRecommendation({ url, place = '', note = '' }) {
+    if (!SYNC_URL) return Promise.reject(new Error('Sync URL not configured'));
+    const who = voterName || 'Guest';
+    const label = [who, place, note].filter(Boolean).join(' | ');
+    const payload = {
+      token: SHARED_TOKEN,
+      video_id: url.trim(),
+      voter: label,
+      vote: 'NEW',
+      starred: false,
+      watched: false,
+    };
+    return fetch(SYNC_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload),
+    });
+  }
+
+  async function promptVoterName() {
     const entered = prompt('Enter your display name for shared video ratings (e.g. Alex):', voterName || '');
     if (entered === null) return;
     voterName = entered.trim();
@@ -145,7 +204,10 @@ export function createStorage(app) {
       else localStorage.removeItem(VOTER_KEY);
     } catch {}
     updateSyncUI();
-    if (voterName) pullRemote();
+    if (voterName) {
+      await pushLocalSelectionsBulk();
+      await pullRemote();
+    }
   }
 
   function load() {
@@ -205,7 +267,7 @@ export function createStorage(app) {
   }
 
   function isHidden(id) {
-    return data.videos.hidden.includes(id);
+    return data.videos.hidden.includes(id) || isGroupDisliked(id);
   }
 
   function isFavoriteChannel(channel) {
@@ -330,7 +392,8 @@ export function createStorage(app) {
   }
 
   mountControls();
-  if (voterName) pullRemote();
+  // Auto-pull on load even without a voter name so read-only visitors see live group counts
+  pullRemote();
 
   return {
     getData,
@@ -343,6 +406,8 @@ export function createStorage(app) {
     getVote,
     setVote,
     isHidden,
+    getGroupCounts,
+    submitRecommendation,
     unhideAll,
     getQuizStats,
     updateQuizStats,
