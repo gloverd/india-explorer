@@ -97,10 +97,8 @@ function createApp() {
   }
 
   function setActiveTab(tab, opts = {}) {
-    if (!['info', 'videos', 'movies', 'cluster'].includes(tab)) return;
+    if (!['info', 'videos', 'movies'].includes(tab)) return;
     state.activeTab = tab;
-    const clusterBtn = document.getElementById('tab-btn-cluster');
-    if (tab === 'cluster' && clusterBtn) clusterBtn.hidden = false;
     const buttons = document.querySelectorAll('#sidebar-tabs .tab-btn');
     buttons.forEach((btn) => {
       const isMatch = btn.dataset.tab === tab;
@@ -111,7 +109,6 @@ function createApp() {
       info: 'sidebar-info',
       videos: 'sidebar-videos',
       movies: 'sidebar-movies',
-      cluster: 'sidebar-cluster',
     };
     for (const [k, id] of Object.entries(mapIds)) {
       const p = document.getElementById(id);
@@ -240,6 +237,8 @@ function createApp() {
       name: payload.name || payload.id,
       parentStateId: payload.parentStateId || null,
     });
+    // Always switch to Overview when clicking a city or state on the map
+    if (state.activeTab !== 'info') setActiveTab('info');
   });
 
   on('mode:set', (mode) => setMode(mode));

@@ -1,29 +1,41 @@
-// Temporary "Cluster" Tab — displays 2-wide cards for any clicked landmark, video, or movie cluster.
-// Hides cleanly when closed or when navigating away.
+// Unified Cluster Renderer — displays clicked Landmark, YouTube Video, or Movie clusters
+// directly inside the Overview tab (#sidebar-info), followed by the anchored City Overview below
+// (no cramped 4th Cluster tab).
 
 export async function initClusterTab(app) {
-  const panel = document.getElementById('sidebar-cluster');
-  const tabBtn = document.getElementById('tab-btn-cluster');
-  const badge = document.getElementById('cluster-count-badge');
-  if (!panel || !tabBtn) return;
+  const panel = document.getElementById('sidebar-info');
+  if (!panel) return;
 
   const places = await app.loadJSON('data/places.json');
   const cityById = new Map(places.cities.map((c) => [c.id, c]));
   const el = app.el;
 
-  function closeClusterTab() {
-    tabBtn.hidden = true;
-    panel.hidden = true;
-    panel.classList.remove('active');
-    app.setActiveTab('info');
+  function findClosestCity(items) {
+    // First prefer explicit cityId on the clustered items
+    for (const item of items) {
+      if (item.cityId && cityById.has(item.cityId)) return cityById.get(item.cityId);
+      if (item.placeId && cityById.has(item.placeId)) return cityById.get(item.placeId);
+    }
+    // Otherwise check coordinate proximity (~0.45 deg)
+    const sample = items.find((i) => typeof i.lat === 'number' && typeof i.lon === 'number');
+    if (!sample) return null;
+    let best = null;
+    let bestDist = 0.45;
+    for (const c of places.cities) {
+      const d = Math.hypot(c.lat - sample.lat, c.lon - sample.lon);
+      if (d < bestDist) {
+        bestDist = d;
+        best = c;
+      }
+    }
+    return best;
   }
 
   function renderCluster({ title = 'Cluster', landmarks = [], videos = [], movies = [], cityId = null }) {
-    const total = landmarks.length + videos.length + movies.length;
-    if (badge) badge.textContent = String(total);
-    tabBtn.hidden = false;
+    const allItems = [...landmarks, ...videos, ...movies];
+    const total = allItems.length;
+    const city = cityId ? cityById.get(cityId) : findClosestCity(allItems);
 
-    const city = cityId ? cityById.get(cityId) : null;
     const cards = [];
 
     for (const lm of landmarks) {
@@ -78,38 +90,35 @@ export async function initClusterTab(app) {
       );
     }
 
+    const cityNode = city && app.buildCityOverviewNode
+      ? el('div', { className: 'cluster-city-divider' }, app.buildCityOverviewNode(city.id))
+      : null;
+
+    const heading = city ? `${city.name} · ${total} Clustered` : title;
+
+    app.setActiveTab('info');
     panel.replaceChildren(
       el('div', { className: 'info-article' },
-        el('div', { className: 'videos-header' },
-          el('div', {},
-            el('h3', { className: 'videos-scope-title' }, title),
-            el('p', { className: 'selection-meta' }, `${total} item${total === 1 ? '' : 's'} clustered`)
+        el('header', { className: 'info-header' },
+          el('div', { className: 'info-title-row' },
+            el('h2', { className: 'info-title' }, heading),
+            city
+              ? el('div', { className: 'info-badges' },
+                  el('span', { className: `info-badge tier-badge tier-${city.tier}` }, `Tier ${city.tier}`)
+                )
+              : null
           ),
-          el('button', { type: 'button', className: 'section-toggle-chip', onClick: closeClusterTab }, '× Close')
+          el('p', { className: 'selection-meta' }, 'Click any item below to open it, or scroll down for the city overview.')
         ),
-        city
-          ? el('button', {
-              type: 'button',
-              className: 'pill-btn active',
-              style: 'align-self:flex-start;',
-              onClick: () => app.emit('map:focusPlace', { type: 'city', id: city.id, zoom: true }),
-            }, `View ${city.name} Overview →`)
-          : null,
-        el('div', { className: 'cluster-grid-2' }, ...cards)
+        el('div', { className: 'cluster-grid-2' }, ...cards),
+        cityNode
       )
     );
-
-    app.setActiveTab('cluster');
+    panel.scrollTop = 0;
   }
 
   app.on('cluster:open', renderCluster);
-  // Also mirror landmark clusters into the clean 2-wide Cluster tab
-  app.on('landmark:clusterSelected', ({ items, cityId }) => {
-    const city = cityId ? cityById.get(cityId) : null;
-    renderCluster({
-      title: city ? `${city.name} (${items.length})` : `${items.length} Clustered Sites`,
-      landmarks: items,
-      cityId,
-    });
+  app.on('landmark:clusterSelected', () => {
+    app.setActiveTab('info');
   });
 }

@@ -585,6 +585,8 @@ export async function initSidebarInfo(app) {
     panel.scrollTop = 0;
   }
 
+  app.buildCityOverviewNode = (cityId) => buildPlaceArticle({ mode: 'modern', type: 'city', id: cityId });
+
   app.on('place:selected', (sel) => {
     const newStateId = sel?.type === 'state' ? sel.id : sel?.parentStateId || null;
     if (activeTempStateId && newStateId !== activeTempStateId) {
