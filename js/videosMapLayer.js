@@ -67,6 +67,7 @@ export async function initVideosMapLayer(app) {
   let hoveredKey = null;
   let previewVideo = null;
   let tooltipTimer = null;
+  let rafPending = false;
   let cbVidRef = null;
   let cbLblRef = null;
 
@@ -151,22 +152,30 @@ export async function initVideosMapLayer(app) {
       .text(label);
   }
 
-  function render() {
-    pinsGroup.selectAll('*').remove();
-    const visibleVids = videosVisible
-      ? mappedVideos.filter((v) => {
-          if (filterAllowedIds) return filterAllowedIds.has(v.id);
-          return app.storage ? !app.storage.isHidden(v.id) : true;
-        })
-      : [];
-
-    if (app.setActiveMediaPins) {
-      if (videosVisible) app.setActiveMediaPins('youtube', visibleVids);
-      else if (app.getActiveMediaPins?.().type === 'youtube') app.setActiveMediaPins(null, []);
+  function publishActivePins() {
+    if (!app.setActiveMediaPins) return;
+    if (videosVisible) {
+      const visibleVids = mappedVideos.filter((v) => {
+        if (filterAllowedIds) return filterAllowedIds.has(v.id);
+        return app.storage ? !app.storage.isHidden(v.id) : true;
+      });
+      app.setActiveMediaPins('youtube', visibleVids);
+    } else if (app.getActiveMediaPins?.().type === 'youtube') {
+      app.setActiveMediaPins(null, []);
     }
+  }
+
+  function render(shouldPublish = false) {
+    pinsGroup.selectAll('*').remove();
+    if (shouldPublish) publishActivePins();
 
     // When a Landmarks layer is active, landmarksLayer renders unified merged clusters
     if (!videosVisible || app.getState().mode === '1911' || app.isLandmarksLayerOn?.()) return;
+
+    const visibleVids = mappedVideos.filter((v) => {
+      if (filterAllowedIds) return filterAllowedIds.has(v.id);
+      return app.storage ? !app.storage.isHidden(v.id) : true;
+    });
     if (!visibleVids.length) return;
 
     const k = ctx.getTransform().k || 1;
@@ -273,7 +282,7 @@ export async function initVideosMapLayer(app) {
         videosVisible = e.target.checked;
         cbLbl.disabled = !videosVisible;
         if (videosVisible) app.emit('mediaLayer:active', { layer: 'youtube' });
-        render();
+        render(true);
       },
     });
     cbVidRef = cbVid;
@@ -297,22 +306,31 @@ export async function initVideosMapLayer(app) {
     );
   }
 
-  app.on('map:zoomChanged', () => {
-    render();
-    renderPulse();
+  let lastZoomK = ctx.getTransform().k || 1;
+  app.on('map:zoomChanged', ({ k }) => {
+    const nextK = k || ctx.getTransform().k || 1;
+    if (Math.abs(nextK - lastZoomK) < 0.001) return;
+    lastZoomK = nextK;
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(() => {
+      rafPending = false;
+      render(false);
+      renderPulse();
+    });
   });
-  app.on('storage:changed', render);
-  app.on('landmarksLayer:toggled', render);
+  app.on('storage:changed', () => render(true));
+  app.on('landmarksLayer:toggled', () => render(false));
   app.on('videos:filterChanged', ({ visibleIds, isFiltered }) => {
     filterAllowedIds = isFiltered ? new Set(visibleIds) : null;
-    if (videosVisible) render();
+    if (videosVisible) render(true);
   });
   app.on('mediaLayer:active', ({ layer }) => {
     if (layer !== 'youtube' && videosVisible) {
       videosVisible = false;
       if (cbVidRef) cbVidRef.checked = false;
       if (cbLblRef) cbLblRef.disabled = true;
-      render();
+      render(true);
     }
   });
   app.on('preview:video', (v) => {

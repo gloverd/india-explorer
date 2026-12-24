@@ -98,6 +98,20 @@ export async function initLandmarksLayer(app) {
     return { ...c, px, py };
   });
 
+  let visibleExtraCityIds = new Set();
+  let rafZoomPending = false;
+
+  function refreshVisibleExtraCities() {
+    const next = new Set();
+    document.querySelectorAll('.cities-group .city-group').forEach((node) => {
+      if (node.style.display !== 'none') {
+        const id = node.getAttribute('data-city-id');
+        if (id) next.add(id);
+      }
+    });
+    visibleExtraCityIds = next;
+  }
+
   function findNearestVisibleCity(px, py, k) {
     const { layers } = app.getState();
     let best = null;
@@ -105,10 +119,7 @@ export async function initLandmarksLayer(app) {
     let bestDist = NEAR_CITY_PX;
     for (const c of cityPoints) {
       if (!c.category && !layers.cityPins[c.tier]) continue;
-      if (c.category) {
-        const node = document.querySelector(`.city-group[data-city-id="${c.id}"]`);
-        if (!node || node.style.display === 'none') continue;
-      }
+      if (c.category && !visibleExtraCityIds.has(c.id)) continue;
       const d = Math.hypot((c.px - px) * k, (c.py - py) * k);
       if (d < NEAR_CITY_PX) {
         const prio = getCityPriority(c);
@@ -594,8 +605,37 @@ export async function initLandmarksLayer(app) {
     layerPanel.append(section);
   }
 
-  app.on('map:zoomChanged', renderAll);
-  app.on('layers:changed', renderUnifiedLandmarks);
+  let lastZoomK = ctx.getTransform().k || 1;
+
+  function renderAllThrottled(payload) {
+    const nextK = payload?.k || ctx.getTransform().k || 1;
+    // Pan-only drags do not change zoom scale — GPU transform handles them at 0ms JS cost
+    if (Math.abs(nextK - lastZoomK) < 0.001) return;
+    lastZoomK = nextK;
+    if (rafZoomPending) return;
+    rafZoomPending = true;
+    requestAnimationFrame(() => {
+      rafZoomPending = false;
+      renderAll();
+    });
+  }
+
+  setTimeout(refreshVisibleExtraCities, 0);
+
+  app.on('map:zoomChanged', renderAllThrottled);
+  app.on('layers:changed', () => {
+    setTimeout(() => {
+      refreshVisibleExtraCities();
+      renderUnifiedLandmarks();
+    }, 0);
+  });
+  app.on('place:selected', (sel) => {
+    if (!sel) {
+      activeFocus = null;
+      renderFocusedPin();
+    }
+    setTimeout(refreshVisibleExtraCities, 0);
+  });
   app.on('mediaPins:changed', renderUnifiedLandmarks);
   app.on('mode:changed', () => {
     hoveredKey = null;
@@ -605,12 +645,7 @@ export async function initLandmarksLayer(app) {
     previewLandmark = null;
     renderAll();
   });
-  app.on('place:selected', (sel) => {
-    if (!sel) {
-      activeFocus = null;
-      renderFocusedPin();
-    }
-  });
+  // Remove duplicate place:selected handler below (handled above)
   app.on('landmarks:tempState', ({ stateId }) => {
     tempStateId = stateId || null;
     renderTempState();

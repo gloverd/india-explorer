@@ -27,6 +27,7 @@ export async function initMoviesMapLayer(app) {
   let filterAllowedIds = null;
   let previewMovie = null;
   let hoveredKey = null;
+  let rafPending = false;
   let cbMovRef = null;
   let cbLblRef = null;
 
@@ -94,19 +95,26 @@ export async function initMoviesMapLayer(app) {
       .text(`${previewMovie.title} (${previewMovie.year})`);
   }
 
-  function render() {
-    pinsGroup.selectAll('*').remove();
-    const activeList = moviesVisible
-      ? (filterAllowedIds ? mappedMovies.filter((m) => filterAllowedIds.has(m.id)) : mappedMovies)
-      : [];
-
-    if (app.setActiveMediaPins) {
-      if (moviesVisible) app.setActiveMediaPins('movies', activeList);
-      else if (app.getActiveMediaPins?.().type === 'movies') app.setActiveMediaPins(null, []);
+  function publishActivePins() {
+    if (!app.setActiveMediaPins) return;
+    if (moviesVisible) {
+      const activeList = filterAllowedIds ? mappedMovies.filter((m) => filterAllowedIds.has(m.id)) : mappedMovies;
+      app.setActiveMediaPins('movies', activeList);
+    } else if (app.getActiveMediaPins?.().type === 'movies') {
+      app.setActiveMediaPins(null, []);
     }
+  }
+
+  function render(shouldPublish = false) {
+    pinsGroup.selectAll('*').remove();
+    if (shouldPublish) publishActivePins();
 
     // When a Landmarks layer is active, landmarksLayer renders unified merged clusters
     if (!moviesVisible || app.getState().mode === '1911' || app.isLandmarksLayerOn?.()) return;
+
+    const activeList = filterAllowedIds
+      ? mappedMovies.filter((m) => filterAllowedIds.has(m.id))
+      : mappedMovies;
     if (!activeList.length) return;
 
     const k = ctx.getTransform().k || 1;
@@ -208,7 +216,7 @@ export async function initMoviesMapLayer(app) {
         moviesVisible = e.target.checked;
         cbLbl.disabled = !moviesVisible;
         if (moviesVisible) app.emit('mediaLayer:active', { layer: 'movies' });
-        render();
+        render(true);
       },
     });
     cbMovRef = cbMov;
@@ -226,27 +234,36 @@ export async function initMoviesMapLayer(app) {
     );
   }
 
-  app.on('map:zoomChanged', () => {
-    render();
-    renderPulse();
+  let lastZoomK = ctx.getTransform().k || 1;
+  app.on('map:zoomChanged', ({ k }) => {
+    const nextK = k || ctx.getTransform().k || 1;
+    if (Math.abs(nextK - lastZoomK) < 0.001) return;
+    lastZoomK = nextK;
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(() => {
+      rafPending = false;
+      render(false);
+      renderPulse();
+    });
   });
   app.on('movies:filterChanged', ({ visibleIds, isFiltered }) => {
     filterAllowedIds = isFiltered ? new Set(visibleIds) : null;
-    if (moviesVisible) render();
+    if (moviesVisible) render(true);
   });
   app.on('mediaLayer:active', ({ layer }) => {
     if (layer !== 'movies' && moviesVisible) {
       moviesVisible = false;
       if (cbMovRef) cbMovRef.checked = false;
       if (cbLblRef) cbLblRef.disabled = true;
-      render();
+      render(true);
     }
   });
   app.on('preview:movie', (m) => {
     previewMovie = m || null;
     renderPulse();
   });
-  app.on('landmarksLayer:toggled', render);
+  app.on('landmarksLayer:toggled', () => render(false));
   app.on('mode:changed', () => {
     hoveredKey = null;
     previewMovie = null;
