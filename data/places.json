@@ -5052,6 +5052,2175 @@
         "Wrapping around three sides of Delhi, Haryana lies across the historic plains of the Indo-Gangetic divide. Sites such as Kurukshetra and Rakhigarhi tie the state to both ancient epics and the Indus Valley Civilization."
       ],
       "coverImage": "assets/covers/city-gurugram.jpg"
+    },
+    {
+      "id": "thanjavur",
+      "name": "Thanjavur",
+      "stateId": "tamil-nadu",
+      "tier": 3,
+      "category": "historic",
+      "lat": 10.787,
+      "lon": 79.1378,
+      "transliteration": "Thanjavur",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Tanjore"
+      ],
+      "population": "~222K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Ancient Chola capital famed for the UNESCO Brihadeeswarar Temple, classical Carnatic music, and bronze sculpture.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "kanchipuram",
+      "name": "Kanchipuram",
+      "stateId": "tamil-nadu",
+      "tier": 3,
+      "category": "historic",
+      "lat": 12.8342,
+      "lon": 79.7036,
+      "transliteration": "Kanchipuram",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Kanchi"
+      ],
+      "population": "~164K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Historic Pallava capital known as the 'City of a Thousand Temples' and renowned for handwoven Kanjeevaram silk sarees.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "gwalior",
+      "name": "Gwalior",
+      "stateId": "madhya-pradesh",
+      "tier": 2,
+      "category": "historic",
+      "lat": 26.2183,
+      "lon": 78.1828,
+      "transliteration": "Gwalior",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Gopachal"
+      ],
+      "population": "~1.1M",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Historic fortress city in northern Madhya Pradesh, anchored by the monumental hilltop Gwalior Fort and classical music gharana.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ]
+    },
+    {
+      "id": "orchha",
+      "name": "Orchha",
+      "stateId": "madhya-pradesh",
+      "tier": 3,
+      "category": "historic",
+      "lat": 25.3519,
+      "lon": 78.6419,
+      "transliteration": "Orchha",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Bundelkhand capital"
+      ],
+      "population": "~11K",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Former Bundela royal capital set along the Betwa River, famous for palaces, chhatri cenotaphs, and murals.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ]
+    },
+    {
+      "id": "ujjain",
+      "name": "Ujjain",
+      "stateId": "madhya-pradesh",
+      "tier": 2,
+      "category": "historic",
+      "lat": 23.1765,
+      "lon": 75.7885,
+      "transliteration": "Ujjain",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Avanti",
+        "Ujjayini"
+      ],
+      "population": "~515K",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Ancient pilgrimage and astronomical center on the Shipra River, home to Mahakaleshwar Jyotirlinga and Kumbh Mela.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ]
+    },
+    {
+      "id": "bikaner",
+      "name": "Bikaner",
+      "stateId": "rajasthan",
+      "tier": 2,
+      "category": "historic",
+      "lat": 28.0229,
+      "lon": 73.3119,
+      "transliteration": "Bikaner",
+      "devanagari": "राजस्थान",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Jangladesh"
+      ],
+      "population": "~644K",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Desert princely city famed for Junagarh Fort, painted havelis, camel heritage, and savory Bikaneri bhujia.",
+        "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
+      ]
+    },
+    {
+      "id": "ajmer",
+      "name": "Ajmer",
+      "stateId": "rajasthan",
+      "tier": 2,
+      "category": "historic",
+      "lat": 26.4499,
+      "lon": 74.6399,
+      "transliteration": "Ajmer",
+      "devanagari": "राजस्थान",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Ajayameru"
+      ],
+      "population": "~542K",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Historic Aravalli city housing the revered Sufi shrine of Khwaja Moinuddin Chishti (Ajmer Sharif Dargah).",
+        "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
+      ]
+    },
+    {
+      "id": "pushkar",
+      "name": "Pushkar",
+      "stateId": "rajasthan",
+      "tier": 3,
+      "category": "historic",
+      "lat": 26.4899,
+      "lon": 74.5511,
+      "transliteration": "Pushkar",
+      "devanagari": "राजस्थान",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Tirtha-Raj"
+      ],
+      "population": "~22K",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Sacred lake town surrounded by 52 ghats, one of India's few Brahma temples, and an iconic annual camel fair.",
+        "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
+      ]
+    },
+    {
+      "id": "puri",
+      "name": "Puri",
+      "stateId": "odisha",
+      "tier": 3,
+      "category": "historic",
+      "lat": 19.8135,
+      "lon": 85.8312,
+      "transliteration": "Puri",
+      "devanagari": "ओडिशा",
+      "localScript": {
+        "label": "Odia",
+        "text": "ଓଡ଼ିଶା"
+      },
+      "historicalNames": [
+        "Jagannath Puri"
+      ],
+      "population": "~200K",
+      "languages": [
+        "Odia",
+        "Sambalpuri",
+        "Hindi"
+      ],
+      "religions": "Hinduism 93.6%, Christianity 2.8%, Islam 2.2%",
+      "summary": [
+        "Coastal pilgrimage city famous for the 12th-century Jagannath Temple, monumental Rath Yatra, and Bay of Bengal beaches.",
+        "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
+      ]
+    },
+    {
+      "id": "konark",
+      "name": "Konark",
+      "stateId": "odisha",
+      "tier": 3,
+      "category": "historic",
+      "lat": 19.8876,
+      "lon": 86.0945,
+      "transliteration": "Konark",
+      "devanagari": "ओडिशा",
+      "localScript": {
+        "label": "Odia",
+        "text": "ଓଡ଼ିଶା"
+      },
+      "historicalNames": [
+        "Black Pagoda"
+      ],
+      "population": "~16K",
+      "languages": [
+        "Odia",
+        "Sambalpuri",
+        "Hindi"
+      ],
+      "religions": "Hinduism 93.6%, Christianity 2.8%, Islam 2.2%",
+      "summary": [
+        "Coastal heritage town housing the 13th-century UNESCO Sun Temple sculpted as a giant stone chariot.",
+        "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
+      ]
+    },
+    {
+      "id": "nalanda",
+      "name": "Nalanda",
+      "stateId": "bihar",
+      "tier": 3,
+      "category": "historic",
+      "lat": 25.1357,
+      "lon": 85.4439,
+      "transliteration": "Nalanda",
+      "devanagari": "बिहार",
+      "localScript": {
+        "label": "Hindi / Maithili",
+        "text": "बिहार"
+      },
+      "historicalNames": [
+        "Nalanda Mahavihara"
+      ],
+      "population": "~25K",
+      "languages": [
+        "Hindi",
+        "Bhojpuri",
+        "Maithili",
+        "Magahi",
+        "Urdu"
+      ],
+      "religions": "Hinduism 82.7%, Islam 16.9%",
+      "summary": [
+        "Ancient monastic and university center (5th–12th century CE) that attracted scholars from across Asia.",
+        "Set across the fertile Gangetic plain in eastern India, Bihar was the cradle of ancient empires including the Maurya and Gupta dynasties. Both Buddhism and Jainism took deep root here, making it a global pilgrimage corridor."
+      ]
+    },
+    {
+      "id": "dwarka",
+      "name": "Dwarka",
+      "stateId": "gujarat",
+      "tier": 3,
+      "category": "historic",
+      "lat": 22.2442,
+      "lon": 68.9685,
+      "transliteration": "Dwarka",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Dwaravati"
+      ],
+      "population": "~39K",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Ancient coastal pilgrimage town at the western tip of Gujarat's Kathiawar peninsula, part of the Char Dham.",
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
+      ]
+    },
+    {
+      "id": "somnath",
+      "name": "Somnath",
+      "stateId": "gujarat",
+      "tier": 3,
+      "category": "historic",
+      "lat": 20.888,
+      "lon": 70.4012,
+      "transliteration": "Somnath",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Prabhas Patan"
+      ],
+      "population": "~20K",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Revered Arabian Sea shrine site marking the first of the twelve sacred Jyotirlinga temples.",
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
+      ]
+    },
+    {
+      "id": "bhuj",
+      "name": "Bhuj",
+      "stateId": "gujarat",
+      "tier": 3,
+      "category": "historic",
+      "lat": 23.242,
+      "lon": 69.6669,
+      "transliteration": "Bhuj",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Kutch capital"
+      ],
+      "population": "~148K",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Historic gateway to the Rann of Kutch, celebrated for palaces, mirror-work embroidery, and craft villages.",
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
+      ]
+    },
+    {
+      "id": "rameswaram",
+      "name": "Rameswaram",
+      "stateId": "tamil-nadu",
+      "tier": 3,
+      "category": "historic",
+      "lat": 9.2876,
+      "lon": 79.3129,
+      "transliteration": "Rameswaram",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Pamban Island"
+      ],
+      "population": "~45K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Sacred island pilgrimage town linked to mainland India by the iconic Pamban sea bridge.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "kanyakumari",
+      "name": "Kanyakumari",
+      "stateId": "tamil-nadu",
+      "tier": 3,
+      "category": "historic",
+      "lat": 8.0883,
+      "lon": 77.5385,
+      "transliteration": "Kanyakumari",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Cape Comorin"
+      ],
+      "population": "~22K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Mainland India's southernmost tip where the Arabian Sea, Bay of Bengal, and Indian Ocean meet.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "sanchi",
+      "name": "Sanchi",
+      "stateId": "madhya-pradesh",
+      "tier": 3,
+      "category": "historic",
+      "lat": 23.4793,
+      "lon": 77.7399,
+      "transliteration": "Sanchi",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Kaknam"
+      ],
+      "population": "~8K",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Hilltop heritage town preserving India's oldest stone Buddhist stupa ensemble, commissioned by Emperor Ashoka.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ]
+    },
+    {
+      "id": "jhansi",
+      "name": "Jhansi",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "category": "historic",
+      "lat": 25.4484,
+      "lon": 78.5685,
+      "transliteration": "Jhansi",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Balwantnagar"
+      ],
+      "population": "~506K",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Historic Bundelkhand stronghold closely tied to Rani Lakshmibai and India's 1857 uprising.",
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
+      ]
+    },
+    {
+      "id": "panipat",
+      "name": "Panipat",
+      "stateId": "haryana",
+      "tier": 3,
+      "category": "historic",
+      "lat": 29.3909,
+      "lon": 76.9635,
+      "transliteration": "Panipat",
+      "devanagari": "हरियाणा",
+      "localScript": {
+        "label": "Hindi / Haryanvi",
+        "text": "हरियाणा"
+      },
+      "historicalNames": [
+        "Panduprastha"
+      ],
+      "population": "~294K",
+      "languages": [
+        "Hindi",
+        "Haryanvi",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 87.5%, Islam 7.0%, Sikhism 4.9%",
+      "summary": [
+        "Famed site of three decisive battles in Indian history and today a major textile weaving hub.",
+        "Wrapping around three sides of Delhi, Haryana lies across the historic plains of the Indo-Gangetic divide. Sites such as Kurukshetra and Rakhigarhi tie the state to both ancient epics and the Indus Valley Civilization."
+      ]
+    },
+    {
+      "id": "hisar",
+      "name": "Hisar",
+      "stateId": "haryana",
+      "tier": 3,
+      "category": "historic",
+      "lat": 29.1492,
+      "lon": 75.7217,
+      "transliteration": "Hisar",
+      "devanagari": "हरियाणा",
+      "localScript": {
+        "label": "Hindi / Haryanvi",
+        "text": "हरियाणा"
+      },
+      "historicalNames": [
+        "Hisar-e-Firoza"
+      ],
+      "population": "~307K",
+      "languages": [
+        "Hindi",
+        "Haryanvi",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 87.5%, Islam 7.0%, Sikhism 4.9%",
+      "summary": [
+        "Historic city founded by Firoz Shah Tughlaq near the major Indus Valley archaeological site of Rakhigarhi.",
+        "Wrapping around three sides of Delhi, Haryana lies across the historic plains of the Indo-Gangetic divide. Sites such as Kurukshetra and Rakhigarhi tie the state to both ancient epics and the Indus Valley Civilization."
+      ]
+    },
+    {
+      "id": "patiala",
+      "name": "Patiala",
+      "stateId": "punjab",
+      "tier": 2,
+      "category": "historic",
+      "lat": 30.3398,
+      "lon": 76.3869,
+      "transliteration": "Patiala",
+      "devanagari": "पंजाब",
+      "localScript": {
+        "label": "Punjabi (Gurmukhi)",
+        "text": "ਪੰਜਾਬ"
+      },
+      "historicalNames": [
+        "Patiala State"
+      ],
+      "population": "~406K",
+      "languages": [
+        "Punjabi",
+        "Hindi"
+      ],
+      "religions": "Sikhism 57.7%, Hinduism 38.5%, Islam 1.9%",
+      "summary": [
+        "Former royal Sikh princely capital noted for Qila Mubarak, distinctive cuisine, and classical music traditions.",
+        "Named for the five rivers of the Indus system, Punjab occupies a flat, extraordinarily fertile alluvial plain in northwestern India. It is the spiritual heartland of Sikhism and an agricultural powerhouse."
+      ]
+    },
+    {
+      "id": "mahabalipuram",
+      "name": "Mahabalipuram",
+      "stateId": "tamil-nadu",
+      "tier": 3,
+      "category": "historic",
+      "lat": 12.6208,
+      "lon": 80.1945,
+      "transliteration": "Mahabalipuram",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Mamallapuram"
+      ],
+      "population": "~15K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "UNESCO Pallava coastal town famed for 7th-century rock-cut rathas, cave temples, and the granite Shore Temple.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "kanpur",
+      "name": "Kanpur",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 26.4499,
+      "lon": 80.3319,
+      "transliteration": "Kanpur",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Cawnpore"
+      ],
+      "population": "~2.9M",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Major industrial and commercial center on the Ganga, historically renowned for leather and textile manufacturing.",
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
+      ]
+    },
+    {
+      "id": "prayagraj",
+      "name": "Prayagraj",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 25.4358,
+      "lon": 81.8463,
+      "transliteration": "Prayagraj",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Allahabad",
+        "Prayag"
+      ],
+      "population": "~1.2M",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Historic city at the sacred confluence (Triveni Sangam) of the Ganga and Yamuna, host of the Maha Kumbh Mela.",
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
+      ]
+    },
+    {
+      "id": "ludhiana",
+      "name": "Ludhiana",
+      "stateId": "punjab",
+      "tier": 2,
+      "category": "hub",
+      "lat": 30.901,
+      "lon": 75.8573,
+      "transliteration": "Ludhiana",
+      "devanagari": "पंजाब",
+      "localScript": {
+        "label": "Punjabi (Gurmukhi)",
+        "text": "ਪੰਜਾਬ"
+      },
+      "historicalNames": [
+        "Lodiana"
+      ],
+      "population": "~1.6M",
+      "languages": [
+        "Punjabi",
+        "Hindi"
+      ],
+      "religions": "Sikhism 57.7%, Hinduism 38.5%, Islam 1.9%",
+      "summary": [
+        "Punjab's largest city and an industrial powerhouse famous for woolens, hosiery, and bicycle manufacturing.",
+        "Named for the five rivers of the Indus system, Punjab occupies a flat, extraordinarily fertile alluvial plain in northwestern India. It is the spiritual heartland of Sikhism and an agricultural powerhouse."
+      ]
+    },
+    {
+      "id": "jalandhar",
+      "name": "Jalandhar",
+      "stateId": "punjab",
+      "tier": 2,
+      "category": "hub",
+      "lat": 31.326,
+      "lon": 75.5762,
+      "transliteration": "Jalandhar",
+      "devanagari": "पंजाब",
+      "localScript": {
+        "label": "Punjabi (Gurmukhi)",
+        "text": "ਪੰਜਾਬ"
+      },
+      "historicalNames": [
+        "Jullundur"
+      ],
+      "population": "~862K",
+      "languages": [
+        "Punjabi",
+        "Hindi"
+      ],
+      "religions": "Sikhism 57.7%, Hinduism 38.5%, Islam 1.9%",
+      "summary": [
+        "Major Doaba region commercial city known globally for sports goods manufacturing and vibrant Punjabi culture.",
+        "Named for the five rivers of the Indus system, Punjab occupies a flat, extraordinarily fertile alluvial plain in northwestern India. It is the spiritual heartland of Sikhism and an agricultural powerhouse."
+      ]
+    },
+    {
+      "id": "jamshedpur",
+      "name": "Jamshedpur",
+      "stateId": "jharkhand",
+      "tier": 2,
+      "category": "hub",
+      "lat": 22.8046,
+      "lon": 86.2029,
+      "transliteration": "Jamshedpur",
+      "devanagari": "झारखंड",
+      "localScript": {
+        "label": "Ol Chiki (Santali)",
+        "text": "ᱡᱷᱟᱨᱠᱷᱚᱸᱰ"
+      },
+      "historicalNames": [
+        "Tatanagar",
+        "Sakchi"
+      ],
+      "population": "~1.3M",
+      "languages": [
+        "Hindi",
+        "Santali",
+        "Bengali",
+        "Nagpuri",
+        "Mundari"
+      ],
+      "religions": "Hinduism 67.8%, Islam 14.5%, Sarna & others 12.8%, Christianity 4.3%",
+      "summary": [
+        "India's first planned industrial city, founded around Tata Steel and known for wide green avenues and parks.",
+        "Situated on the forested Chota Nagpur Plateau in eastern India, Jharkhand—literally 'Land of Forests'—contains rich mineral reserves, rolling hills, waterfalls, and deep Sal forests."
+      ]
+    },
+    {
+      "id": "dhanbad",
+      "name": "Dhanbad",
+      "stateId": "jharkhand",
+      "tier": 2,
+      "category": "hub",
+      "lat": 23.7957,
+      "lon": 86.4304,
+      "transliteration": "Dhanbad",
+      "devanagari": "झारखंड",
+      "localScript": {
+        "label": "Ol Chiki (Santali)",
+        "text": "ᱡᱷᱟᱨᱠᱷᱚᱸᱰ"
+      },
+      "historicalNames": [
+        "Coal Capital of India"
+      ],
+      "population": "~1.2M",
+      "languages": [
+        "Hindi",
+        "Santali",
+        "Bengali",
+        "Nagpuri",
+        "Mundari"
+      ],
+      "religions": "Hinduism 67.8%, Islam 14.5%, Sarna & others 12.8%, Christianity 4.3%",
+      "summary": [
+        "Major eastern mining, railway, and engineering center anchored by the Jharia coalfields.",
+        "Situated on the forested Chota Nagpur Plateau in eastern India, Jharkhand—literally 'Land of Forests'—contains rich mineral reserves, rolling hills, waterfalls, and deep Sal forests."
+      ]
+    },
+    {
+      "id": "nashik",
+      "name": "Nashik",
+      "stateId": "maharashtra",
+      "tier": 2,
+      "category": "hub",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "transliteration": "Nashik",
+      "devanagari": "महाराष्ट्र",
+      "localScript": {
+        "label": "Marathi",
+        "text": "महाराष्ट्र"
+      },
+      "historicalNames": [
+        "Nasik"
+      ],
+      "population": "~1.5M",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Historic Godavari river city known as India's wine capital, Kumbh Mela host, and gateway to Trimbakeshwar.",
+        "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
+      ]
+    },
+    {
+      "id": "warangal",
+      "name": "Warangal",
+      "stateId": "telangana",
+      "tier": 2,
+      "category": "hub",
+      "lat": 17.9689,
+      "lon": 79.5941,
+      "transliteration": "Warangal",
+      "devanagari": "तेलंगाना",
+      "localScript": {
+        "label": "Telugu",
+        "text": "తెలంగాణ"
+      },
+      "historicalNames": [
+        "Orugallu"
+      ],
+      "population": "~811K",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 85.1%, Islam 12.7%, Christianity 1.3%",
+      "summary": [
+        "Historic Kakatiya capital celebrated for Warangal Fort, the Thousand Pillar Temple, and stone gateways.",
+        "Formed as India's youngest state in 2014, Telangana sits across the rocky, semi-arid Deccan Plateau. Historic forts, granite hills, and step-terraced lakes characterize its interior landscape."
+      ]
+    },
+    {
+      "id": "tirupati",
+      "name": "Tirupati",
+      "stateId": "andhra-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 13.6288,
+      "lon": 79.4192,
+      "transliteration": "Tirupati",
+      "devanagari": "आंध्र प्रदेश",
+      "localScript": {
+        "label": "Telugu",
+        "text": "ఆంధ్రప్రదేశ్"
+      },
+      "historicalNames": [
+        "Tirumala foothills"
+      ],
+      "population": "~374K",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 90.9%, Islam 7.3%, Christianity 1.4%",
+      "summary": [
+        "Major Rayalaseema pilgrimage and urban hub at the foot of the sacred seven hills of Tirumala.",
+        "Stretching along India's southeastern Bay of Bengal coast, Andhra Pradesh blends fertile river deltas of the Krishna and Godavari with the rugged Eastern Ghats. It is the heartland of Telugu literature, Kuchipudi classical dance, and vibrant spicy coastal cuisine."
+      ]
+    },
+    {
+      "id": "guntur",
+      "name": "Guntur",
+      "stateId": "andhra-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 16.3067,
+      "lon": 80.4365,
+      "transliteration": "Guntur",
+      "devanagari": "आंध्र प्रदेश",
+      "localScript": {
+        "label": "Telugu",
+        "text": "ఆంధ్రప్రదేశ్"
+      },
+      "historicalNames": [
+        "Guntur delta"
+      ],
+      "population": "~743K",
+      "languages": [
+        "Telugu",
+        "Urdu"
+      ],
+      "religions": "Hinduism 90.9%, Islam 7.3%, Christianity 1.4%",
+      "summary": [
+        "Coastal Andhra agricultural hub famous worldwide for Guntur chillies and proximity to ancient Amaravati.",
+        "Stretching along India's southeastern Bay of Bengal coast, Andhra Pradesh blends fertile river deltas of the Krishna and Godavari with the rugged Eastern Ghats. It is the heartland of Telugu literature, Kuchipudi classical dance, and vibrant spicy coastal cuisine."
+      ]
+    },
+    {
+      "id": "tiruchirappalli",
+      "name": "Tiruchirappalli",
+      "stateId": "tamil-nadu",
+      "tier": 2,
+      "category": "hub",
+      "lat": 10.7905,
+      "lon": 78.7047,
+      "transliteration": "Tiruchirappalli",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Trichinopoly",
+        "Trichy"
+      ],
+      "population": "~917K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Strategic Kaveri delta city crowned by the dramatic Rockfort Temple and the vast Srirangam shrine.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "salem",
+      "name": "Salem",
+      "stateId": "tamil-nadu",
+      "tier": 2,
+      "category": "hub",
+      "lat": 11.6643,
+      "lon": 78.146,
+      "transliteration": "Salem",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Shevaroy valley"
+      ],
+      "population": "~831K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Major western Tamil Nadu industrial and textile hub nestled beneath the Yercaud hills.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "vellore",
+      "name": "Vellore",
+      "stateId": "tamil-nadu",
+      "tier": 2,
+      "category": "hub",
+      "lat": 12.9165,
+      "lon": 79.1325,
+      "transliteration": "Vellore",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Fort City"
+      ],
+      "population": "~423K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Historic Palar valley city famed for the 16th-century granite Vellore Fort and premier medical institutions.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "jabalpur",
+      "name": "Jabalpur",
+      "stateId": "madhya-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 23.1815,
+      "lon": 79.9864,
+      "transliteration": "Jabalpur",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Jubbulpore"
+      ],
+      "population": "~1.3M",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Major Narmada valley hub celebrated for the dramatic white Marble Rocks and Dhuandhar Falls at Bhedaghat.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ]
+    },
+    {
+      "id": "kota",
+      "name": "Kota",
+      "stateId": "rajasthan",
+      "tier": 2,
+      "category": "hub",
+      "lat": 25.2138,
+      "lon": 75.8648,
+      "transliteration": "Kota",
+      "devanagari": "राजस्थान",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Hadoti capital"
+      ],
+      "population": "~1.0M",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Chambal River city known for Kota Doria textiles, sandstone palaces, and its large educational coaching sector.",
+        "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
+      ]
+    },
+    {
+      "id": "rajkot",
+      "name": "Rajkot",
+      "stateId": "gujarat",
+      "tier": 2,
+      "category": "hub",
+      "lat": 22.3039,
+      "lon": 70.8022,
+      "transliteration": "Rajkot",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Saurashtra capital"
+      ],
+      "population": "~1.3M",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Major Saurashtra industrial and engineering hub with deep ties to Mahatma Gandhi's early years.",
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
+      ]
+    },
+    {
+      "id": "bhavnagar",
+      "name": "Bhavnagar",
+      "stateId": "gujarat",
+      "tier": 2,
+      "category": "hub",
+      "lat": 21.7645,
+      "lon": 72.1519,
+      "transliteration": "Bhavnagar",
+      "devanagari": "गुजरात",
+      "localScript": {
+        "label": "Gujarati",
+        "text": "ગુજરાત"
+      },
+      "historicalNames": [
+        "Gohilwad"
+      ],
+      "population": "~605K",
+      "languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "religions": "Hinduism 88.6%, Islam 9.7%, Jainism 1.0%",
+      "summary": [
+        "Historic Gulf of Khambhat port city and cultural center of southeastern Saurashtra.",
+        "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
+      ]
+    },
+    {
+      "id": "cuttack",
+      "name": "Cuttack",
+      "stateId": "odisha",
+      "tier": 2,
+      "category": "hub",
+      "lat": 20.4625,
+      "lon": 85.883,
+      "transliteration": "Cuttack",
+      "devanagari": "ओडिशा",
+      "localScript": {
+        "label": "Odia",
+        "text": "ଓଡ଼ିଶା"
+      },
+      "historicalNames": [
+        "Silver City"
+      ],
+      "population": "~610K",
+      "languages": [
+        "Odia",
+        "Sambalpuri",
+        "Hindi"
+      ],
+      "religions": "Hinduism 93.6%, Christianity 2.8%, Islam 2.2%",
+      "summary": [
+        "Odisha's former capital famed for intricate silver filigree (Tarakasi) craftsmanship and historic Barabati Fort.",
+        "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
+      ]
+    },
+    {
+      "id": "siliguri",
+      "name": "Siliguri",
+      "stateId": "west-bengal",
+      "tier": 2,
+      "category": "hub",
+      "lat": 26.7271,
+      "lon": 88.3953,
+      "transliteration": "Siliguri",
+      "devanagari": "पश्चिम बंगाल",
+      "localScript": {
+        "label": "Bengali",
+        "text": "পশ্চিমবঙ্গ"
+      },
+      "historicalNames": [
+        "Chicken's Neck gateway"
+      ],
+      "population": "~513K",
+      "languages": [
+        "Bengali",
+        "Hindi",
+        "Nepali",
+        "Santali"
+      ],
+      "religions": "Hinduism 70.5%, Islam 27.0%, Christianity 0.7%",
+      "summary": [
+        "Vital strategic corridor linking mainland India to Darjeeling, Sikkim, Bhutan, Nepal, and the Northeast.",
+        "Stretching from the Himalayan tea hills of Darjeeling down through the fertile Hooghly-Ganga delta to the tidal mangrove forests of the Sundarbans, West Bengal encompasses extraordinary geographic contrast."
+      ]
+    },
+    {
+      "id": "jammu",
+      "name": "Jammu",
+      "stateId": "jammu-kashmir",
+      "tier": 2,
+      "category": "hub",
+      "lat": 32.7266,
+      "lon": 74.857,
+      "transliteration": "Jammu",
+      "devanagari": "जम्मू और कश्मीर",
+      "localScript": {
+        "label": "Urdu",
+        "text": "جموں و کشمیر"
+      },
+      "historicalNames": [
+        "City of Temples"
+      ],
+      "population": "~502K",
+      "languages": [
+        "Kashmiri",
+        "Dogri",
+        "Urdu",
+        "Hindi"
+      ],
+      "religions": "Islam 68.3%, Hinduism 28.4%, Sikhism 1.9%",
+      "summary": [
+        "Winter capital of Jammu & Kashmir overlooking the Tawi River, gateway to Vaishno Devi and the Kashmir Valley.",
+        "Celebrated for centuries for the alpine Vale of Kashmir, Jammu and Kashmir unites two distinct geographic zones: the sub-tropical plains and foothills of Jammu, and the snow-ringed basin of Srinagar and the Jhelum River."
+      ]
+    },
+    {
+      "id": "belagavi",
+      "name": "Belagavi",
+      "stateId": "karnataka",
+      "tier": 2,
+      "category": "hub",
+      "lat": 15.8497,
+      "lon": 74.4977,
+      "transliteration": "Belagavi",
+      "devanagari": "कर्नाटक",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಕರ್ನಾಟಕ"
+      },
+      "historicalNames": [
+        "Belgaum"
+      ],
+      "population": "~490K",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Lush Western Ghats foothill hub blending Kannada and Marathi cultures along the Karnataka–Maharashtra border.",
+        "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
+      ]
+    },
+    {
+      "id": "hubballi",
+      "name": "Hubballi",
+      "stateId": "karnataka",
+      "tier": 2,
+      "category": "hub",
+      "lat": 15.3647,
+      "lon": 75.124,
+      "transliteration": "Hubballi",
+      "devanagari": "कर्नाटक",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಕರ್ನಾಟಕ"
+      },
+      "historicalNames": [
+        "Hubli-Dharwad"
+      ],
+      "population": "~943K",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Twin-city commercial and railway hub of northern Karnataka linking coastal, Deccan, and southern corridors.",
+        "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
+      ]
+    },
+    {
+      "id": "kolhapur",
+      "name": "Kolhapur",
+      "stateId": "maharashtra",
+      "tier": 2,
+      "category": "hub",
+      "lat": 16.705,
+      "lon": 74.2433,
+      "transliteration": "Kolhapur",
+      "devanagari": "महाराष्ट्र",
+      "localScript": {
+        "label": "Marathi",
+        "text": "महाराष्ट्र"
+      },
+      "historicalNames": [
+        "Karveer"
+      ],
+      "population": "~549K",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Historic Maratha royal city famed for Mahalaxmi Temple, handcrafted Kolhapuri chappals, and fiery cuisine.",
+        "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
+      ]
+    },
+    {
+      "id": "kollam",
+      "name": "Kollam",
+      "stateId": "kerala",
+      "tier": 2,
+      "category": "hub",
+      "lat": 8.8932,
+      "lon": 76.6141,
+      "transliteration": "Kollam",
+      "devanagari": "केरल",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കേരളം"
+      },
+      "historicalNames": [
+        "Quilon"
+      ],
+      "population": "~390K",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "Historic Malabar cashew and spice port marking the southern gateway to Kerala's backwaters.",
+        "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
+      ]
+    },
+    {
+      "id": "thrissur",
+      "name": "Thrissur",
+      "stateId": "kerala",
+      "tier": 2,
+      "category": "hub",
+      "lat": 10.5276,
+      "lon": 76.2144,
+      "transliteration": "Thrissur",
+      "devanagari": "केरल",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കേരളം"
+      },
+      "historicalNames": [
+        "Trichur"
+      ],
+      "population": "~316K",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "Cultural capital of Kerala, famed for the grand Vadakkunnathan Temple and spectacular Thrissur Pooram festival.",
+        "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
+      ]
+    },
+    {
+      "id": "bilaspur",
+      "name": "Bilaspur",
+      "stateId": "chhattisgarh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 22.0797,
+      "lon": 82.1391,
+      "transliteration": "Bilaspur",
+      "devanagari": "छत्तीसगढ़",
+      "localScript": {
+        "label": "Hindi / Chhattisgarhi",
+        "text": "छत्तीसगढ़"
+      },
+      "historicalNames": [
+        "Nyayadhani"
+      ],
+      "population": "~365K",
+      "languages": [
+        "Hindi",
+        "Chhattisgarhi",
+        "Gondi"
+      ],
+      "religions": "Hinduism 93.2%, Islam 2.0%, Christianity 1.9%",
+      "summary": [
+        "Major central railway zone headquarters and agricultural center in northern Chhattisgarh.",
+        "Carved out of Madhya Pradesh in 2000, Chhattisgarh spans lush forested plateaus, river basins, and mineral-rich highlands in central India. Rice cultivation in the central plain earned it the nickname 'Rice Bowl of Central India.'"
+      ]
+    },
+    {
+      "id": "bareilly",
+      "name": "Bareilly",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 28.367,
+      "lon": 79.4304,
+      "transliteration": "Bareilly",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Rohilkhand"
+      ],
+      "population": "~903K",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Historic northern commercial city noted for zari embroidery, furniture craft, and major railway links.",
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
+      ]
+    },
+    {
+      "id": "meerut",
+      "name": "Meerut",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 28.9845,
+      "lon": 77.7064,
+      "transliteration": "Meerut",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Mayarashtra"
+      ],
+      "population": "~1.3M",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Major NCR-adjacent industrial city known for sports goods and as the spark point of the 1857 uprising.",
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
+      ]
+    },
+    {
+      "id": "aligarh",
+      "name": "Aligarh",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 27.8974,
+      "lon": 78.088,
+      "transliteration": "Aligarh",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Koil"
+      ],
+      "population": "~874K",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Historic educational and lock-making hub centered around Aligarh Muslim University.",
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
+      ]
+    },
+    {
+      "id": "gorakhpur",
+      "name": "Gorakhpur",
+      "stateId": "uttar-pradesh",
+      "tier": 2,
+      "category": "hub",
+      "lat": 26.7606,
+      "lon": 83.3732,
+      "transliteration": "Gorakhpur",
+      "devanagari": "उत्तर प्रदेश",
+      "localScript": {
+        "label": "Urdu",
+        "text": "اتر پردیش"
+      },
+      "historicalNames": [
+        "Gorakṣapura"
+      ],
+      "population": "~673K",
+      "languages": [
+        "Hindi",
+        "Urdu",
+        "Awadhi",
+        "Bhojpuri",
+        "Braj"
+      ],
+      "religions": "Hinduism 79.7%, Islam 19.3%",
+      "summary": [
+        "Major eastern UP hub near the Nepal border, housing Gorakhnath Temple and the North Eastern Railway HQ.",
+        "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
+      ]
+    },
+    {
+      "id": "erode",
+      "name": "Erode",
+      "stateId": "tamil-nadu",
+      "tier": 2,
+      "category": "hub",
+      "lat": 11.341,
+      "lon": 77.7172,
+      "transliteration": "Erode",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Turmeric City"
+      ],
+      "population": "~498K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Key Kaveri River trade junction celebrated as one of South India's largest turmeric and textile markets.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "mussoorie",
+      "name": "Mussoorie",
+      "stateId": "uttarakhand",
+      "tier": 3,
+      "category": "nature",
+      "lat": 30.4598,
+      "lon": 78.0644,
+      "transliteration": "Mussoorie",
+      "devanagari": "उत्तराखंड",
+      "localScript": {
+        "label": "Hindi / Garhwali",
+        "text": "उत्तराखंड"
+      },
+      "historicalNames": [
+        "Queen of the Hills"
+      ],
+      "population": "~30K",
+      "languages": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni"
+      ],
+      "religions": "Hinduism 83.0%, Islam 13.9%, Sikhism 2.3%",
+      "summary": [
+        "Classic Garhwal Himalayan hill station overlooking the Doon Valley, famed for Mall Road, mist, and Kempty Falls.",
+        "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
+      ]
+    },
+    {
+      "id": "nainital",
+      "name": "Nainital",
+      "stateId": "uttarakhand",
+      "tier": 3,
+      "category": "nature",
+      "lat": 29.3919,
+      "lon": 79.4542,
+      "transliteration": "Nainital",
+      "devanagari": "उत्तराखंड",
+      "localScript": {
+        "label": "Hindi / Garhwali",
+        "text": "उत्तराखंड"
+      },
+      "historicalNames": [
+        "Lake District of India"
+      ],
+      "population": "~41K",
+      "languages": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni"
+      ],
+      "religions": "Hinduism 83.0%, Islam 13.9%, Sikhism 2.3%",
+      "summary": [
+        "Charming Kumaon hill town wrapped around emerald Naini Lake amid forested Himalayan ridges.",
+        "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
+      ]
+    },
+    {
+      "id": "haridwar",
+      "name": "Haridwar",
+      "stateId": "uttarakhand",
+      "tier": 3,
+      "category": "nature",
+      "lat": 29.9457,
+      "lon": 78.1642,
+      "transliteration": "Haridwar",
+      "devanagari": "उत्तराखंड",
+      "localScript": {
+        "label": "Hindi / Garhwali",
+        "text": "उत्तराखंड"
+      },
+      "historicalNames": [
+        "Hardwar",
+        "Mayapuri"
+      ],
+      "population": "~228K",
+      "languages": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni"
+      ],
+      "religions": "Hinduism 83.0%, Islam 13.9%, Sikhism 2.3%",
+      "summary": [
+        "Sacred foothill city where the Ganga enters the plains, renowned for evening Ganga Aarti at Har Ki Pauri.",
+        "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
+      ]
+    },
+    {
+      "id": "manali",
+      "name": "Manali",
+      "stateId": "himachal-pradesh",
+      "tier": 3,
+      "category": "nature",
+      "lat": 32.2432,
+      "lon": 77.1892,
+      "transliteration": "Manali",
+      "devanagari": "हिमाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi / Pahari",
+        "text": "हिमाचल प्रदेश"
+      },
+      "historicalNames": [
+        "Kullu Valley"
+      ],
+      "population": "~8K",
+      "languages": [
+        "Hindi",
+        "Pahari",
+        "Kangri",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 95.2%, Islam 2.2%, Buddhism 1.1%",
+      "summary": [
+        "Popular high-altitude Himalayan resort town ringed by deodar forests, apple orchards, and Rohtang Pass.",
+        "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain."
+      ]
+    },
+    {
+      "id": "dharamshala",
+      "name": "Dharamshala",
+      "stateId": "himachal-pradesh",
+      "tier": 3,
+      "category": "nature",
+      "lat": 32.219,
+      "lon": 76.3234,
+      "transliteration": "Dharamshala",
+      "devanagari": "हिमाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi / Pahari",
+        "text": "हिमाचल प्रदेश"
+      },
+      "historicalNames": [
+        "McLeod Ganj"
+      ],
+      "population": "~30K",
+      "languages": [
+        "Hindi",
+        "Pahari",
+        "Kangri",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 95.2%, Islam 2.2%, Buddhism 1.1%",
+      "summary": [
+        "Hill town beneath the snowy Dhauladhar range, seat of the Dalai Lama and vibrant Tibetan exile community.",
+        "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain."
+      ]
+    },
+    {
+      "id": "kaza",
+      "name": "Spiti Valley (Kaza)",
+      "stateId": "himachal-pradesh",
+      "tier": 3,
+      "category": "nature",
+      "lat": 32.2276,
+      "lon": 78.0714,
+      "transliteration": "Spiti Valley (Kaza)",
+      "devanagari": "हिमाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi / Pahari",
+        "text": "हिमाचल प्रदेश"
+      },
+      "historicalNames": [
+        "Middle Land"
+      ],
+      "population": "~2K",
+      "languages": [
+        "Hindi",
+        "Pahari",
+        "Kangri",
+        "Punjabi"
+      ],
+      "religions": "Hinduism 95.2%, Islam 2.2%, Buddhism 1.1%",
+      "summary": [
+        "High-altitude cold desert valley dotted with stark cliffside Buddhist monasteries and starlit skies.",
+        "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain."
+      ]
+    },
+    {
+      "id": "munnar",
+      "name": "Munnar",
+      "stateId": "kerala",
+      "tier": 3,
+      "category": "nature",
+      "lat": 10.0889,
+      "lon": 77.0595,
+      "transliteration": "Munnar",
+      "devanagari": "केरल",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കേരളം"
+      },
+      "historicalNames": [
+        "High Range"
+      ],
+      "population": "~32K",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "Rolling Western Ghats hill station carpeted in emerald tea plantations, misty peaks, and Eravikulam wildlife.",
+        "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
+      ]
+    },
+    {
+      "id": "alappuzha",
+      "name": "Alappuzha (Alleppey)",
+      "stateId": "kerala",
+      "tier": 3,
+      "category": "nature",
+      "lat": 9.4981,
+      "lon": 76.3388,
+      "transliteration": "Alappuzha (Alleppey)",
+      "devanagari": "केरल",
+      "localScript": {
+        "label": "Malayalam",
+        "text": "കേരളം"
+      },
+      "historicalNames": [
+        "Alleppey"
+      ],
+      "population": "~174K",
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "religions": "Hinduism 54.7%, Islam 26.6%, Christianity 18.4%",
+      "summary": [
+        "Heart of Kerala's palm-lined backwaters, renowned for traditional kettuvallam houseboats and snake-boat races.",
+        "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
+      ]
+    },
+    {
+      "id": "ooty",
+      "name": "Ooty",
+      "stateId": "tamil-nadu",
+      "tier": 3,
+      "category": "nature",
+      "lat": 11.4102,
+      "lon": 76.695,
+      "transliteration": "Ooty",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Udhagamandalam"
+      ],
+      "population": "~88K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Classic Nilgiri hill station reached via the UNESCO rack-and-pinion mountain railway through tea estates.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "kodaikanal",
+      "name": "Kodaikanal",
+      "stateId": "tamil-nadu",
+      "tier": 3,
+      "category": "nature",
+      "lat": 10.2381,
+      "lon": 77.4892,
+      "transliteration": "Kodaikanal",
+      "devanagari": "तमिलनाडु",
+      "localScript": {
+        "label": "Tamil",
+        "text": "தமிழ்நாடு"
+      },
+      "historicalNames": [
+        "Princess of Hill Stations"
+      ],
+      "population": "~36K",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "religions": "Hinduism 87.6%, Christianity 6.1%, Islam 5.9%",
+      "summary": [
+        "Cool Palani Hills retreat centered on a star-shaped lake, shola forests, and dramatic cliffside viewpoints.",
+        "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
+      ]
+    },
+    {
+      "id": "madikeri",
+      "name": "Coorg (Madikeri)",
+      "stateId": "karnataka",
+      "tier": 3,
+      "category": "nature",
+      "lat": 12.4244,
+      "lon": 75.7382,
+      "transliteration": "Coorg (Madikeri)",
+      "devanagari": "कर्नाटक",
+      "localScript": {
+        "label": "Kannada",
+        "text": "ಕರ್ನಾಟಕ"
+      },
+      "historicalNames": [
+        "Kodagu"
+      ],
+      "population": "~33K",
+      "languages": [
+        "Kannada",
+        "Urdu",
+        "Tulu",
+        "Konkani"
+      ],
+      "religions": "Hinduism 84.0%, Islam 12.9%, Christianity 1.9%",
+      "summary": [
+        "Misty Western Ghats coffee-and-spice highland celebrated for waterfalls, Kodava cuisine, and lush estates.",
+        "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
+      ]
+    },
+    {
+      "id": "cherrapunji",
+      "name": "Cherrapunji (Sohra)",
+      "stateId": "meghalaya",
+      "tier": 3,
+      "category": "nature",
+      "lat": 25.2702,
+      "lon": 91.7323,
+      "transliteration": "Cherrapunji (Sohra)",
+      "devanagari": "मेघालय",
+      "localScript": {
+        "label": "Khasi / English",
+        "text": "Meghalaya"
+      },
+      "historicalNames": [
+        "Sohra"
+      ],
+      "population": "~15K",
+      "languages": [
+        "English",
+        "Khasi",
+        "Garo",
+        "Pnar"
+      ],
+      "religions": "Christianity 74.6%, Hinduism 11.5%, Islam 4.4%, Indigenous faiths 8.7%",
+      "summary": [
+        "Rain-swept Khasi plateau famous for dramatic plunge waterfalls, limestone caves, and living root bridges.",
+        "Meaning 'Abode of Clouds,' Meghalaya rises over the Khasi, Jaintia, and Garo Hills above the plains of Bangladesh. Towns like Cherrapunji and Mawsynram receive some of the heaviest monsoon rainfall on Earth."
+      ]
+    },
+    {
+      "id": "tawang",
+      "name": "Tawang",
+      "stateId": "arunachal-pradesh",
+      "tier": 3,
+      "category": "nature",
+      "lat": 27.5861,
+      "lon": 91.8594,
+      "transliteration": "Tawang",
+      "devanagari": "अरुणाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "अरुणाचल प्रदेश"
+      },
+      "historicalNames": [
+        "Monpa heartland"
+      ],
+      "population": "~11K",
+      "languages": [
+        "English",
+        "Nyishi",
+        "Adi",
+        "Monpa",
+        "Apatani",
+        "Hindi"
+      ],
+      "religions": "Christianity 30.3%, Hinduism 29.0%, Donyi-Polo & others 26.2%, Buddhism 11.8%",
+      "summary": [
+        "High-altitude Eastern Himalayan town crowned by India's largest Buddhist monastery and snowy mountain passes.",
+        "India's easternmost state, nicknamed the 'Land of the Dawn-Lit Mountains,' rises from Brahmaputra foothills into snowbound Eastern Himalayan passes. More than twenty major tribes preserve distinct languages, weaving traditions, and harvest festivals."
+      ]
+    },
+    {
+      "id": "ziro",
+      "name": "Ziro Valley",
+      "stateId": "arunachal-pradesh",
+      "tier": 3,
+      "category": "nature",
+      "lat": 27.5949,
+      "lon": 93.8384,
+      "transliteration": "Ziro Valley",
+      "devanagari": "अरुणाचल प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "अरुणाचल प्रदेश"
+      },
+      "historicalNames": [
+        "Apatani plateau"
+      ],
+      "population": "~13K",
+      "languages": [
+        "English",
+        "Nyishi",
+        "Adi",
+        "Monpa",
+        "Apatani",
+        "Hindi"
+      ],
+      "religions": "Christianity 30.3%, Hinduism 29.0%, Donyi-Polo & others 26.2%, Buddhism 11.8%",
+      "summary": [
+        "Lush pine-ringed valley renowned for sustainable rice-fish farming and the annual Ziro Music Festival.",
+        "India's easternmost state, nicknamed the 'Land of the Dawn-Lit Mountains,' rises from Brahmaputra foothills into snowbound Eastern Himalayan passes. More than twenty major tribes preserve distinct languages, weaving traditions, and harvest festivals."
+      ]
+    },
+    {
+      "id": "mount-abu",
+      "name": "Mount Abu",
+      "stateId": "rajasthan",
+      "tier": 3,
+      "category": "nature",
+      "lat": 24.5926,
+      "lon": 72.7156,
+      "transliteration": "Mount Abu",
+      "devanagari": "राजस्थान",
+      "localScript": {
+        "label": "Hindi / Rajasthani",
+        "text": "राजस्थान"
+      },
+      "historicalNames": [
+        "Arbuda"
+      ],
+      "population": "~23K",
+      "languages": [
+        "Hindi",
+        "Marwari",
+        "Mewari",
+        "Dhundhari"
+      ],
+      "religions": "Hinduism 88.5%, Islam 9.1%, Sikhism 1.3%, Jainism 0.9%",
+      "summary": [
+        "Rajasthan's sole hill station in the Aravalli Range, famed for Nakki Lake and intricate Dilwara Jain temples.",
+        "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
+      ]
+    },
+    {
+      "id": "mahabaleshwar",
+      "name": "Mahabaleshwar",
+      "stateId": "maharashtra",
+      "tier": 3,
+      "category": "nature",
+      "lat": 17.9307,
+      "lon": 73.6477,
+      "transliteration": "Mahabaleshwar",
+      "devanagari": "महाराष्ट्र",
+      "localScript": {
+        "label": "Marathi",
+        "text": "महाराष्ट्र"
+      },
+      "historicalNames": [
+        "Sahyadri ridge"
+      ],
+      "population": "~13K",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Forested Western Ghats plateau retreat celebrated for dramatic cliff viewpoints and strawberry farms.",
+        "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
+      ]
+    },
+    {
+      "id": "lonavala",
+      "name": "Lonavala",
+      "stateId": "maharashtra",
+      "tier": 3,
+      "category": "nature",
+      "lat": 18.7557,
+      "lon": 73.4091,
+      "transliteration": "Lonavala",
+      "devanagari": "महाराष्ट्र",
+      "localScript": {
+        "label": "Marathi",
+        "text": "महाराष्ट्र"
+      },
+      "historicalNames": [
+        "Khandala"
+      ],
+      "population": "~58K",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religions": "Hinduism 79.8%, Islam 11.5%, Buddhism 5.8%, Jainism 1.2%",
+      "summary": [
+        "Monsoon-misty hill getaway between Mumbai and Pune known for chikki sweets, forts, and Karla Caves.",
+        "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
+      ]
+    },
+    {
+      "id": "pachmarhi",
+      "name": "Pachmarhi",
+      "stateId": "madhya-pradesh",
+      "tier": 3,
+      "category": "nature",
+      "lat": 22.4674,
+      "lon": 78.4346,
+      "transliteration": "Pachmarhi",
+      "devanagari": "मध्य प्रदेश",
+      "localScript": {
+        "label": "Hindi",
+        "text": "मध्य प्रदेश"
+      },
+      "historicalNames": [
+        "Satpura ki Rani"
+      ],
+      "population": "~12K",
+      "languages": [
+        "Hindi",
+        "Bundeli",
+        "Malwi",
+        "Bagheli"
+      ],
+      "religions": "Hinduism 90.9%, Islam 6.6%, Jainism 0.8%",
+      "summary": [
+        "Central India's lush Satpura hill station filled with sandstone waterfalls, caves, and sal forests.",
+        "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
+      ]
+    },
+    {
+      "id": "gulmarg",
+      "name": "Gulmarg",
+      "stateId": "jammu-kashmir",
+      "tier": 3,
+      "category": "nature",
+      "lat": 34.0484,
+      "lon": 74.3805,
+      "transliteration": "Gulmarg",
+      "devanagari": "जम्मू और कश्मीर",
+      "localScript": {
+        "label": "Urdu",
+        "text": "جموں و کشمیر"
+      },
+      "historicalNames": [
+        "Meadow of Flowers"
+      ],
+      "population": "~2K",
+      "languages": [
+        "Kashmiri",
+        "Dogri",
+        "Urdu",
+        "Hindi"
+      ],
+      "religions": "Islam 68.3%, Hinduism 28.4%, Sikhism 1.9%",
+      "summary": [
+        "Alpine Kashmiri ski resort and summer meadow linked by one of the world's highest cable car gondolas.",
+        "Celebrated for centuries for the alpine Vale of Kashmir, Jammu and Kashmir unites two distinct geographic zones: the sub-tropical plains and foothills of Jammu, and the snow-ringed basin of Srinagar and the Jhelum River."
+      ]
+    },
+    {
+      "id": "pahalgam",
+      "name": "Pahalgam",
+      "stateId": "jammu-kashmir",
+      "tier": 3,
+      "category": "nature",
+      "lat": 34.0161,
+      "lon": 75.315,
+      "transliteration": "Pahalgam",
+      "devanagari": "जम्मू और कश्मीर",
+      "localScript": {
+        "label": "Urdu",
+        "text": "جموں و کشمیر"
+      },
+      "historicalNames": [
+        "Valley of Shepherds"
+      ],
+      "population": "~9K",
+      "languages": [
+        "Kashmiri",
+        "Dogri",
+        "Urdu",
+        "Hindi"
+      ],
+      "religions": "Islam 68.3%, Hinduism 28.4%, Sikhism 1.9%",
+      "summary": [
+        "Scenic Lidder River valley town framed by pine slopes, glacial trails, and Amarnath pilgrimage routes.",
+        "Celebrated for centuries for the alpine Vale of Kashmir, Jammu and Kashmir unites two distinct geographic zones: the sub-tropical plains and foothills of Jammu, and the snow-ringed basin of Srinagar and the Jhelum River."
+      ]
+    },
+    {
+      "id": "majuli",
+      "name": "Majuli",
+      "stateId": "assam",
+      "tier": 3,
+      "category": "nature",
+      "lat": 26.9504,
+      "lon": 94.1657,
+      "transliteration": "Majuli",
+      "devanagari": "असम",
+      "localScript": {
+        "label": "Assamese",
+        "text": "অসম"
+      },
+      "historicalNames": [
+        "Brahmaputra River Island"
+      ],
+      "population": "~167K",
+      "languages": [
+        "Assamese",
+        "Bengali",
+        "Bodo"
+      ],
+      "religions": "Hinduism 61.5%, Islam 34.2%, Christianity 3.7%",
+      "summary": [
+        "One of the world's largest river islands, celebrated for Neo-Vaishnavite satra monasteries and serene sunsets.",
+        "Anchored by the sweeping Brahmaputra River valley, Assam is the gateway to Northeast India. Lush tea gardens, river islands like Majuli, and monsoon floodplains define its geography and agricultural rhythm."
+      ]
     }
   ]
 }

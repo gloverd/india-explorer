@@ -6,6 +6,7 @@ import { createStorage } from './storage.js';
 import { initSidebarVideos } from './sidebarVideos.js';
 import { initSearch } from './search.js';
 import { initVideosMapLayer } from './videosMapLayer.js';
+import { initCityGroupsLayer } from './cityGroupsLayer.js';
 
 const DEFAULT_LAYERS = {
   regions: {
@@ -304,6 +305,7 @@ async function bootstrap() {
     await initSidebarVideos(app, storage);
     await initSearch(app);
     await initVideosMapLayer(app);
+    await initCityGroupsLayer(app);
   } catch (err) {
     console.error('India Explorer initialization failed:', err);
     const canvas = document.getElementById('map-canvas');

@@ -2863,7 +2863,7 @@
     "channel": "EPIC TV",
     "duration": "22:42",
     "scope": "city",
-    "placeId": "mangalore",
+    "placeId": "mangaluru",
     "tags": [
       "food",
       "history",
@@ -6733,5 +6733,207 @@
     "locationLabel": "Delhi Metro",
     "lat": 28.6328,
     "lon": 77.2197
+  },
+  {
+    "id": "oe9PCgONfd0",
+    "title": "These Kati Rolls are One of India's Best Street Foods | Street Eats | Bon Appétit",
+    "channel": "Bon Appétit",
+    "duration": "09:32",
+    "scope": "city",
+    "placeId": "delhi",
+    "tags": [
+      "food",
+      "neighborhood",
+      "culture"
+    ],
+    "stateId": "delhi",
+    "locationLabel": "New Zaika Kathi Roll, Delhi",
+    "lat": 28.6139,
+    "lon": 77.209
+  },
+  {
+    "id": "gC8wGB2J--4",
+    "title": "The Man Running a 50-Year-Old Paratha Stand on the Delhi Streets | Street Eats | Bon Appétit",
+    "channel": "Bon Appétit",
+    "duration": "10:53",
+    "scope": "city",
+    "placeId": "delhi",
+    "tags": [
+      "food",
+      "neighborhood",
+      "culture"
+    ],
+    "stateId": "delhi",
+    "locationLabel": "Sardar Ji Parathe Wale, Delhi",
+    "lat": 28.6517,
+    "lon": 77.2219
+  },
+  {
+    "id": "Q_gCIPsk3jY",
+    "title": "This Kebab is Delhi’s Holy Grail of Street Food | Street Eats | Bon Appétit",
+    "channel": "Bon Appétit",
+    "duration": "11:47",
+    "scope": "city",
+    "placeId": "delhi",
+    "tags": [
+      "food",
+      "neighborhood",
+      "culture"
+    ],
+    "stateId": "delhi",
+    "locationLabel": "Bismillah Kebab Point, Old Delhi",
+    "lat": 28.6507,
+    "lon": 77.2334
+  },
+  {
+    "id": "dI_xuwQqmSg",
+    "title": "Inside Delhi’s Legendary Shawarma Spot | Street Eats | Bon Appétit",
+    "channel": "Bon Appétit",
+    "duration": "14:15",
+    "scope": "city",
+    "placeId": "delhi",
+    "tags": [
+      "food",
+      "neighborhood",
+      "culture"
+    ],
+    "stateId": "delhi",
+    "locationLabel": "Al-Bake, New Friends Colony, Delhi",
+    "lat": 28.5625,
+    "lon": 77.2683
+  },
+  {
+    "id": "UfhVuZyhIxA",
+    "title": "The Man Who Cooks Biryani for 300 People on the Mumbai Streets | Street Eats | Bon Appétit",
+    "channel": "Bon Appétit",
+    "duration": "14:05",
+    "scope": "city",
+    "placeId": "mumbai",
+    "tags": [
+      "food",
+      "neighborhood",
+      "culture"
+    ],
+    "stateId": "maharashtra",
+    "locationLabel": "Hotel Theresa, Mumbai",
+    "lat": 19.076,
+    "lon": 72.8777
+  },
+  {
+    "id": "m3nvefwqWW0",
+    "title": "This Sandwich is Mumbai’s #1 Street Food | Street Eats | Bon Appétit",
+    "channel": "Bon Appétit",
+    "duration": "08:09",
+    "scope": "city",
+    "placeId": "mumbai",
+    "tags": [
+      "food",
+      "culture",
+      "neighborhood"
+    ],
+    "stateId": "maharashtra",
+    "locationLabel": "Mumbai",
+    "lat": 19.076,
+    "lon": 72.8777
+  },
+  {
+    "id": "ahEesHYyyvk",
+    "title": "Exploring Mumbai's Busiest Street Food Market | Street Eats | Bon Appétit",
+    "channel": "Bon Appétit",
+    "duration": "15:53",
+    "scope": "city",
+    "placeId": "mumbai",
+    "tags": [
+      "food",
+      "neighborhood",
+      "culture"
+    ],
+    "stateId": "maharashtra",
+    "locationLabel": "Mohammed Ali Road, Mumbai",
+    "lat": 18.9572,
+    "lon": 72.8339
+  },
+  {
+    "id": "KpnL6DJ_B8c",
+    "title": "The Chickpea Curry King of New Delhi",
+    "channel": "Munchies",
+    "duration": "07:56",
+    "scope": "city",
+    "placeId": "delhi",
+    "tags": [
+      "food",
+      "neighborhood",
+      "history"
+    ],
+    "stateId": "delhi",
+    "locationLabel": "Chache Di Hatti, Kamla Nagar",
+    "lat": 28.6806,
+    "lon": 77.2045
+  },
+  {
+    "id": "7xAzLyzd2h8",
+    "title": "How 150,000 People Are Fed For Onam In Kerala, India | Big Batches | Insider Food",
+    "channel": "Insider Food",
+    "duration": "12:28",
+    "scope": "state",
+    "placeId": "kerala",
+    "tags": [
+      "food",
+      "culture",
+      "religion"
+    ],
+    "lat": 9.9312,
+    "lon": 76.2673
+  },
+  {
+    "id": "l6IgZaqzuPg",
+    "title": "How 700 Kg Of Legendary Gulab Halwa Is Handmade Every Day In India | Big Batches | Food Insider",
+    "channel": "Insider Food",
+    "duration": "08:21",
+    "scope": "location",
+    "placeId": "pali",
+    "tags": [
+      "food",
+      "craft",
+      "culture"
+    ],
+    "stateId": "rajasthan",
+    "locationLabel": "Pali, Rajasthan",
+    "lat": 25.7711,
+    "lon": 73.3234
+  },
+  {
+    "id": "qsaiX8iBEME",
+    "title": "How 40,000 People Are Fed Daily During Baba Milan In Rajasthan, India | Big Batches | Insider Food",
+    "channel": "Insider Food",
+    "duration": "10:00",
+    "scope": "location",
+    "placeId": "mount-abu",
+    "tags": [
+      "food",
+      "religion",
+      "culture"
+    ],
+    "stateId": "rajasthan",
+    "locationLabel": "Mount Abu, Rajasthan",
+    "lat": 24.5926,
+    "lon": 72.7156
+  },
+  {
+    "id": "RBNAnn7xya8",
+    "title": "Chikki: The sweet truth behind the Indian nut brittle | The Great Indian Food Story | BBC News India",
+    "channel": "BBC News India",
+    "duration": "03:47",
+    "scope": "location",
+    "placeId": "lonavala",
+    "tags": [
+      "food",
+      "history",
+      "culture"
+    ],
+    "stateId": "maharashtra",
+    "locationLabel": "Lonavala, Maharashtra",
+    "lat": 18.7557,
+    "lon": 73.4091
   }
 ]
