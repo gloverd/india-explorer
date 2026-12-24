@@ -10,6 +10,7 @@ import { initCityGroupsLayer } from './cityGroupsLayer.js';
 import { initSidebarMovies } from './sidebarMovies.js';
 import { initMoviesMapLayer } from './moviesMapLayer.js';
 import { initClusterTab } from './clusterTab.js';
+import { initNeighborsLayer } from './neighborsLayer.js';
 
 const DEFAULT_LAYERS = {
   regions: {
@@ -346,6 +347,7 @@ async function bootstrap() {
     await initSidebarMovies(app);
     await initMoviesMapLayer(app);
     await initClusterTab(app);
+    await initNeighborsLayer(app);
   } catch (err) {
     console.error('India Explorer initialization failed:', err);
     const canvas = document.getElementById('map-canvas');
