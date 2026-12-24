@@ -63,9 +63,12 @@ export async function initVideosMapLayer(app) {
 
   let videosVisible = false;
   let videoLabels = false;
+  let filterAllowedIds = null; // null = no filter active (show all non-hidden)
   let hoveredKey = null;
   let previewVideo = null;
   let tooltipTimer = null;
+  let cbVidRef = null;
+  let cbLblRef = null;
 
   function buildClusters(items, k) {
     const clusters = [];
@@ -152,9 +155,10 @@ export async function initVideosMapLayer(app) {
     pinsGroup.selectAll('*').remove();
     if (!videosVisible || app.getState().mode === '1911') return;
 
-    const visibleVids = app.storage
-      ? mappedVideos.filter((v) => !app.storage.isHidden(v.id))
-      : mappedVideos;
+    const visibleVids = mappedVideos.filter((v) => {
+      if (filterAllowedIds) return filterAllowedIds.has(v.id);
+      return app.storage ? !app.storage.isHidden(v.id) : true;
+    });
     if (!visibleVids.length) return;
 
     const k = ctx.getTransform().k || 1;
@@ -195,9 +199,9 @@ export async function initVideosMapLayer(app) {
           })
           .on('click', (event) => {
             event.stopPropagation();
-            app.emit('sidebar:openTab', {
-              tab: 'videos',
-              clusterVideoIds: d.items.map((i) => i.id),
+            app.emit('cluster:open', {
+              title: `${count} YouTube Videos`,
+              videos: d.items,
             });
           });
       } else {
@@ -248,7 +252,7 @@ export async function initVideosMapLayer(app) {
       type: 'checkbox',
       checked: videoLabels,
       disabled: !videosVisible,
-      title: 'Show video pin labels',
+      title: 'Show YouTube video labels',
       onChange: (e) => {
         videoLabels = e.target.checked;
         render();
@@ -260,21 +264,24 @@ export async function initVideosMapLayer(app) {
       onChange: (e) => {
         videosVisible = e.target.checked;
         cbLbl.disabled = !videosVisible;
+        if (videosVisible) app.emit('mediaLayer:active', { layer: 'youtube' });
         render();
       },
     });
+    cbVidRef = cbVid;
+    cbLblRef = cbLbl;
 
     layerPanel.append(
-      app.el('div', { className: 'layer-section' },
+      app.el('div', { className: 'layer-section', id: 'layer-section-media' },
         app.el('div', { className: 'layer-header-row' },
-          app.el('h3', { className: 'layer-section-title' }, 'Videos'),
+          app.el('h3', { className: 'layer-section-title' }, 'Media'),
           app.el('span', { className: 'layer-col-label' }, 'Labels')
         ),
         app.el('div', { className: 'layer-row-split' },
           app.el('label', { className: 'layer-row' },
             cbVid,
             app.el('span', { className: 'pin-swatch', style: 'background:#be123c;' }),
-            `Video Pins (${mappedVideos.length})`
+            `YouTube Videos (${mappedVideos.length})`
           ),
           cbLbl
         )
@@ -287,6 +294,18 @@ export async function initVideosMapLayer(app) {
     renderPulse();
   });
   app.on('storage:changed', render);
+  app.on('videos:filterChanged', ({ visibleIds, isFiltered }) => {
+    filterAllowedIds = isFiltered ? new Set(visibleIds) : null;
+    if (videosVisible) render();
+  });
+  app.on('mediaLayer:active', ({ layer }) => {
+    if (layer !== 'youtube' && videosVisible) {
+      videosVisible = false;
+      if (cbVidRef) cbVidRef.checked = false;
+      if (cbLblRef) cbLblRef.disabled = true;
+      render();
+    }
+  });
   app.on('preview:video', (v) => {
     previewVideo = v || null;
     renderPulse();

@@ -19,6 +19,7 @@ export async function initSidebarVideos(app, storage) {
   let showHidden = false;
   let watchFilter = 'all'; // 'all' | 'unwatched' | 'watched' | 'starred' | 'up' | 'down'
   let tagFilter = 'all';
+  let density = 'list'; // 'list' (1-wide) | 'grid' (2-wide)
   let showAllScope = true; // when nothing is selected, default to All Videos so tag filters work across the catalog
   let highlightedVideoId = null;
   let clusterVideoIds = null;
@@ -288,10 +289,36 @@ export async function initSidebarVideos(app, storage) {
       mk('all', 'All'),
       mk('unwatched', 'Unwatched'),
       mk('watched', 'Watched'),
-      mk('starred', '★ Excellent'),
+      mk('starred', '★'),
       mk('up', '👍'),
       mk('down', '👎')
     );
+  }
+
+  function buildDensityToggle() {
+    return el('div', { className: 'density-toggle', role: 'group', 'aria-label': 'Card layout' },
+      el('button', {
+        type: 'button',
+        className: `density-btn${density === 'list' ? ' active' : ''}`,
+        title: '1 column',
+        'aria-label': '1 column',
+        onClick: () => { density = 'list'; render(); },
+      }, '☰'),
+      el('button', {
+        type: 'button',
+        className: `density-btn${density === 'grid' ? ' active' : ''}`,
+        title: '2 columns',
+        'aria-label': '2 columns',
+        onClick: () => { density = 'grid'; render(); },
+      }, '⊞')
+    );
+  }
+
+  function emitFilteredIds(list) {
+    app.emit('videos:filterChanged', {
+      visibleIds: list.map((v) => v.id),
+      isFiltered: watchFilter !== 'all' || tagFilter !== 'all' || showHidden,
+    });
   }
 
   function buildTagBar() {
@@ -373,7 +400,8 @@ export async function initSidebarVideos(app, storage) {
       badge.hidden = visibleItems.length === 0;
     }
 
-    const headerActions = el('div', { style: 'display:flex; gap:5px; flex-wrap:wrap; justify-content:flex-end;' },
+    const headerActions = el('div', { style: 'display:flex; gap:5px; flex-wrap:wrap; justify-content:flex-end; align-items:center;' },
+      buildDensityToggle(),
       el('button', {
         type: 'button',
         className: 'section-toggle-chip',
@@ -411,6 +439,8 @@ export async function initSidebarVideos(app, storage) {
       headerActions
     );
 
+    emitFilteredIds(applyFilters(videos));
+
     if (visibleItems.length === 0) {
       panel.replaceChildren(
         headerRow,
@@ -431,7 +461,7 @@ export async function initSidebarVideos(app, storage) {
       headerRow,
       buildFilterBar(),
       buildTagBar(),
-      el('div', { className: 'videos-list' }, ...visibleItems.map(buildVideoCard))
+      el('div', { className: `videos-list${density === 'grid' ? ' is-grid-2' : ''}` }, ...visibleItems.map(buildVideoCard))
     );
 
     if (highlightedVideoId) {

@@ -274,7 +274,7 @@ export async function initMapEngine(app) {
 
   const zoom = d3
     .zoom()
-    .scaleExtent([0.85, 16])
+    .scaleExtent([0.85, 24])
     .translateExtent([[-350, -250], [WIDTH + 350, HEIGHT + 260]])
     .on('zoom', (event) => {
       currentTransform = event.transform;
@@ -347,62 +347,52 @@ export async function initMapEngine(app) {
     if (!layerPanel) return;
     layerPanel.replaceChildren();
 
-    // Regions section
-    const regSection = app.el(
-      'div',
-      { className: 'layer-section' },
-      app.el('h3', { className: 'layer-section-title' }, 'Regional Layers')
-    );
-    for (const [key, info] of Object.entries(places.regions)) {
-      const cb = app.el('input', {
-        type: 'checkbox',
-        checked: Boolean(layers.regions[key]),
-        onChange: (e) => {
-          app.setLayers((prev) => {
-            prev.regions[key] = e.target.checked;
-            return prev;
-          });
-        },
-      });
-      layerCheckboxes.regions[key] = cb;
-      regSection.append(
-        app.el(
-          'label',
-          { className: 'layer-row' },
-          cb,
-          app.el('span', { className: 'region-swatch', style: `background:${info.color}` }),
-          info.label
-        )
-      );
-    }
-
-    // Labels section
+    // Collapsed States section: single "State Colors" checkbox + right-aligned "State Labels" checkbox
+    const allRegionsOn = Object.values(layers.regions).every(Boolean);
+    const cbStateColors = app.el('input', {
+      type: 'checkbox',
+      checked: allRegionsOn,
+      onChange: (e) => {
+        const checked = e.target.checked;
+        app.setLayers((prev) => {
+          for (const key of Object.keys(prev.regions)) {
+            prev.regions[key] = checked;
+          }
+          return prev;
+        });
+      },
+    });
     const cbStateLabels = app.el('input', {
       type: 'checkbox',
       checked: layers.stateLabels,
+      title: 'Show state labels',
       onChange: (e) => app.setLayers((p) => ({ ...p, stateLabels: e.target.checked })),
     });
-    const cbCityLabels = app.el('input', {
-      type: 'checkbox',
-      checked: layers.cityLabels,
-      onChange: (e) => app.setLayers((p) => ({ ...p, cityLabels: e.target.checked })),
-    });
+    layerCheckboxes.regions = { __all: cbStateColors };
     layerCheckboxes.stateLabels = cbStateLabels;
-    layerCheckboxes.cityLabels = cbCityLabels;
 
-    const displaySection = app.el(
+    const statesSection = app.el(
       'div',
       { className: 'layer-section' },
-      app.el('h3', { className: 'layer-section-title' }, 'Labels'),
-      app.el('label', { className: 'layer-row' }, cbStateLabels, 'State Labels'),
-      app.el('label', { className: 'layer-row' }, cbCityLabels, 'City Labels')
+      app.el('div', { className: 'layer-header-row' },
+        app.el('h3', { className: 'layer-section-title' }, 'States'),
+        app.el('span', { className: 'layer-col-label' }, 'Labels')
+      ),
+      app.el('div', { className: 'layer-row-split' },
+        app.el('label', { className: 'layer-row' }, cbStateColors, 'State Colors'),
+        cbStateLabels
+      )
     );
 
-    // City Pins section
+    // City Pins section with counts (base Tier 1/2/3 cities only, excluding extra categorized cities)
+    const tierCounts = { 1: 0, 2: 0, 3: 0 };
+    for (const c of places.cities) {
+      if (!c.category && tierCounts[c.tier] !== undefined) tierCounts[c.tier] += 1;
+    }
     const tierMeta = [
-      { tier: 1, label: 'Tier 1 Metros', color: 'var(--pin-t1)' },
-      { tier: 2, label: 'Tier 2 Capitals & Hubs', color: 'var(--pin-t2)' },
-      { tier: 3, label: 'Tier 3 Cultural Towns', color: 'var(--pin-t3)' },
+      { tier: 1, label: `Tier 1 Metros (${tierCounts[1]})`, color: 'var(--pin-t1)' },
+      { tier: 2, label: `Tier 2 Capitals & Hubs (${tierCounts[2]})`, color: 'var(--pin-t2)' },
+      { tier: 3, label: `Tier 3 Cultural Towns (${tierCounts[3]})`, color: 'var(--pin-t3)' },
     ];
     const pinsSection = app.el(
       'div',
@@ -432,15 +422,14 @@ export async function initMapEngine(app) {
       );
     }
 
-    layerPanel.append(regSection, displaySection, pinsSection);
+    layerPanel.append(statesSection, pinsSection);
   }
 
   function syncLayerPanel(layers) {
-    for (const [key, cb] of Object.entries(layerCheckboxes.regions)) {
-      cb.checked = Boolean(layers.regions[key]);
+    if (layerCheckboxes.regions.__all) {
+      layerCheckboxes.regions.__all.checked = Object.values(layers.regions).every(Boolean);
     }
     if (layerCheckboxes.stateLabels) layerCheckboxes.stateLabels.checked = Boolean(layers.stateLabels);
-    if (layerCheckboxes.cityLabels) layerCheckboxes.cityLabels.checked = Boolean(layers.cityLabels);
     for (const [tier, cb] of Object.entries(layerCheckboxes.cityPins)) {
       cb.checked = Boolean(layers.cityPins[tier]);
     }

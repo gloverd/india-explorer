@@ -7,6 +7,9 @@ import { initSidebarVideos } from './sidebarVideos.js';
 import { initSearch } from './search.js';
 import { initVideosMapLayer } from './videosMapLayer.js';
 import { initCityGroupsLayer } from './cityGroupsLayer.js';
+import { initSidebarMovies } from './sidebarMovies.js';
+import { initMoviesMapLayer } from './moviesMapLayer.js';
+import { initClusterTab } from './clusterTab.js';
 
 const DEFAULT_LAYERS = {
   regions: {
@@ -94,23 +97,33 @@ function createApp() {
   }
 
   function setActiveTab(tab, opts = {}) {
-    if (tab !== 'info' && tab !== 'videos') return;
+    if (!['info', 'videos', 'movies', 'cluster'].includes(tab)) return;
     state.activeTab = tab;
+    const clusterBtn = document.getElementById('tab-btn-cluster');
+    if (tab === 'cluster' && clusterBtn) clusterBtn.hidden = false;
     const buttons = document.querySelectorAll('#sidebar-tabs .tab-btn');
     buttons.forEach((btn) => {
       const isMatch = btn.dataset.tab === tab;
       btn.classList.toggle('active', isMatch);
       btn.setAttribute('aria-selected', String(isMatch));
     });
-    const infoPanel = document.getElementById('sidebar-info');
-    const videoPanel = document.getElementById('sidebar-videos');
-    if (infoPanel) {
-      infoPanel.hidden = tab !== 'info';
-      infoPanel.classList.toggle('active', tab === 'info');
+    const mapIds = {
+      info: 'sidebar-info',
+      videos: 'sidebar-videos',
+      movies: 'sidebar-movies',
+      cluster: 'sidebar-cluster',
+    };
+    for (const [k, id] of Object.entries(mapIds)) {
+      const p = document.getElementById(id);
+      if (p) {
+        p.hidden = tab !== k;
+        p.classList.toggle('active', tab === k);
+      }
     }
-    if (videoPanel) {
-      videoPanel.hidden = tab !== 'videos';
-      videoPanel.classList.toggle('active', tab === 'videos');
+    const menuPanel = document.getElementById('sidebar-menu');
+    if (menuPanel) {
+      menuPanel.hidden = true;
+      menuPanel.classList.remove('active');
     }
     emit('sidebar:tabChanged', { tab, ...opts });
   }
@@ -306,6 +319,9 @@ async function bootstrap() {
     await initSearch(app);
     await initVideosMapLayer(app);
     await initCityGroupsLayer(app);
+    await initSidebarMovies(app);
+    await initMoviesMapLayer(app);
+    await initClusterTab(app);
   } catch (err) {
     console.error('India Explorer initialization failed:', err);
     const canvas = document.getElementById('map-canvas');

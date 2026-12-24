@@ -2048,6 +2048,222 @@ input:focus-visible,
   background: var(--accent-soft);
 }
 
+/* Phase 8: Density Toggle, Movies Tab, Movies Layer & 2-Wide Cluster Tab */
+.density-toggle {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--surface-muted);
+}
+
+.density-btn {
+  border: none;
+  background: transparent;
+  padding: 2px 7px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.density-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.videos-list.is-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.videos-list.is-grid-2 .video-title-btn {
+  font-size: 0.76rem;
+}
+
+.videos-list.is-grid-2 .video-card-body {
+  padding: 7px;
+}
+
+.videos-list.is-grid-2 .video-actions {
+  flex-wrap: wrap;
+}
+
+.movie-poster-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #1e1b4b;
+  overflow: hidden;
+}
+
+.movie-poster-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-poster-fallback {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #4c1d95, #1e1b4b);
+  color: #ede9fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.movie-poster-year {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.movie-poster-init {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  opacity: 0.45;
+}
+
+.movie-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.movie-rating {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #92400e;
+  white-space: nowrap;
+}
+
+.movie-desc {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.platform-chip {
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #ede9fe;
+  border: 1px solid #c4b5fd;
+  color: #5b21b6;
+}
+
+.movie-map-pin { cursor: pointer; }
+.movie-pin-circle {
+  fill: #6d28d9;
+  stroke: #ffffff;
+  stroke-width: 1.4;
+  vector-effect: non-scaling-stroke;
+}
+.movie-cluster-circle {
+  fill: #5b21b6;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.movie-pin-glyph {
+  fill: #ffffff;
+  font-weight: 800;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+.movie-pin-label {
+  font-size: 9.2px;
+  font-weight: 600;
+  fill: #4c1d95;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: rgba(255, 255, 255, 0.95);
+  stroke-width: 0.34em;
+  pointer-events: none;
+}
+.movie-radar-ring {
+  fill: rgba(109, 40, 217, 0.14);
+  stroke: #6d28d9;
+  stroke-width: 2.2;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: radarShrink 1.15s ease-out infinite;
+}
+
+:root[data-mode="1911"] .overlay-movies {
+  display: none;
+}
+
+.cluster-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.cluster-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 120ms ease;
+}
+
+.cluster-card:hover {
+  border-color: var(--accent);
+}
+
+.cluster-card.is-unesco {
+  border-color: #f6d57a;
+}
+
+.cluster-card-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.cluster-card-fallback {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: var(--surface-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--ink-muted);
+}
+
+.cluster-card-body {
+  padding: 6px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cluster-card-title {
+  font-size: 0.74rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
 @media (max-width: 900px) {
   .workspace {
     grid-template-columns: 1fr;

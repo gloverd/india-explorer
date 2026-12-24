@@ -13,6 +13,25 @@ const TIER_COLORS = {
   3: '#0f766e',
 };
 
+const CAT_COLORS = {
+  historic: '#64748b',
+  hub: '#334155',
+  nature: '#166534',
+};
+
+// Priority order matching Layers panel:
+// T1 (1) > T2 (2) > T3 (3) > Historic+Temple (4) > Regional Hubs (5) > Nature & Scenic (6) > UNESCO (7) > State Landmark (8)
+function getCityPriority(c) {
+  if (c.category === 'historic') return 4;
+  if (c.category === 'hub') return 5;
+  if (c.category === 'nature') return 6;
+  return c.tier || 3;
+}
+
+function getCityColor(c) {
+  return c.category ? (CAT_COLORS[c.category] || '#64748b') : (TIER_COLORS[c.tier] || '#0f766e');
+}
+
 export async function initLandmarksLayer(app) {
   const ctx = app.getMapContext();
   if (!ctx) return;
@@ -55,6 +74,7 @@ export async function initLandmarksLayer(app) {
         description: lm.description || null,
         wikipedia: lm.wikipedia || null,
         image: lm.image || null,
+        iconicIcon: lm.iconicIcon || null, // Phase 9 hook for modernist SVG/vector icons
         stateId: st.id,
         stateName: st.name,
         city: lm.city || null,
@@ -81,13 +101,22 @@ export async function initLandmarksLayer(app) {
   function findNearestVisibleCity(px, py, k) {
     const { layers } = app.getState();
     let best = null;
+    let bestPrio = 999;
     let bestDist = NEAR_CITY_PX;
     for (const c of cityPoints) {
-      if (!layers.cityPins[c.tier]) continue;
+      if (!c.category && !layers.cityPins[c.tier]) continue;
+      if (c.category) {
+        const node = document.querySelector(`.city-group[data-city-id="${c.id}"]`);
+        if (!node || node.style.display === 'none') continue;
+      }
       const d = Math.hypot((c.px - px) * k, (c.py - py) * k);
-      if (d < bestDist) {
-        bestDist = d;
-        best = c;
+      if (d < NEAR_CITY_PX) {
+        const prio = getCityPriority(c);
+        if (prio < bestPrio || (prio === bestPrio && d < bestDist)) {
+          bestPrio = prio;
+          bestDist = d;
+          best = c;
+        }
       }
     }
     return best;
@@ -198,7 +227,7 @@ export async function initLandmarksLayer(app) {
 
       if (count > 1 || hasCityAnchor) {
         const badgeFill = hasCityAnchor
-          ? TIER_COLORS[d.city.tier] || '#b45309'
+          ? getCityColor(d.city)
           : d.items.some((i) => i.unesco)
             ? '#b45309'
             : '#0f766e';
@@ -245,7 +274,18 @@ export async function initLandmarksLayer(app) {
       } else {
         const site = d.items[0];
         const size = (site.unesco ? 6 : 5.4) * invScale;
-        drawLandmarkShape(g, site.unesco, size);
+        if (site.iconicIcon && k >= 4.0) {
+          // Phase 9 hook: render modernist iconic SVG/PNG landmark icon when unclustered & zoomed in
+          const iconSz = 22 * invScale;
+          g.append('image')
+            .attr('href', site.iconicIcon)
+            .attr('x', -iconSz / 2)
+            .attr('y', -iconSz / 2)
+            .attr('width', iconSz)
+            .attr('height', iconSz);
+        } else {
+          drawLandmarkShape(g, site.unesco, size);
+        }
 
         const labelEnabled = site.unesco ? unescoLabels : stateLmLabels;
         const nearCity = isNearMappedCity(site.px, site.py, k);
