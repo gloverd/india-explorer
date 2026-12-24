@@ -275,6 +275,22 @@ export async function initLandmarksLayer(app) {
             .text(String(count));
         }
 
+        const labelEnabled = singleIconSite.unesco ? unescoLabels : stateLmLabels;
+        const nearCity = hasCityAnchor || isNearMappedCity(singleIconSite.px, singleIconSite.py, k);
+        const shouldShowLabel =
+          labelEnabled &&
+          (nearCity
+            ? (!cityLabelsOn && k >= SHOW_STANDALONE_LABEL_ZOOM) || k >= SHOW_CITY_LABEL_ZOOM
+            : k >= SHOW_STANDALONE_LABEL_ZOOM);
+
+        const iconLabelEl = g
+          .append('text')
+          .attr('class', singleIconSite.unesco ? 'unesco-label' : 'state-lm-label')
+          .attr('y', iconSz / 2 + 9.5 * labelScale)
+          .style('font-size', `${(9.4 * labelScale).toFixed(2)}px`)
+          .style('display', shouldShowLabel ? null : 'none')
+          .text(singleIconSite.name.replace(/ Group of Monuments| Complex| National Park/g, ''));
+
         const lmsInCluster = d.items.filter((i) => i._kind === 'landmark');
         const vidsInCluster = d.items.filter((i) => i._kind === 'youtube');
         const movsInCluster = d.items.filter((i) => i._kind === 'movies');
@@ -282,8 +298,16 @@ export async function initLandmarksLayer(app) {
           ? `${hasCityAnchor ? d.city.name : singleIconSite.name} (${count}): ${d.items.map((i) => i.name || i.title).join(' · ')}`
           : `${singleIconSite.unesco ? 'UNESCO: ' : ''}${singleIconSite.name} · ${singleIconSite.stateName}`;
 
-        g.on('pointerenter', () => { hoveredKey = key; showTooltip(tipText); })
-          .on('pointerleave', () => { if (hoveredKey === key) hoveredKey = null; hideTooltip(); })
+        g.on('pointerenter', () => {
+          hoveredKey = key;
+          iconLabelEl.style('display', null);
+          showTooltip(tipText);
+        })
+          .on('pointerleave', () => {
+            if (hoveredKey === key) hoveredKey = null;
+            if (!shouldShowLabel) iconLabelEl.style('display', 'none');
+            hideTooltip();
+          })
           .on('click', (event) => {
             event.stopPropagation();
             activeFocus = null;
