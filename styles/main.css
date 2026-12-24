@@ -2055,6 +2055,8 @@ input:focus-visible,
   .topbar {
     gap: 8px;
     padding: 0 10px;
+    position: sticky;
+    top: 0;
   }
 
   .brand-title {
@@ -2086,9 +2088,17 @@ input:focus-visible,
     display: none;
   }
 
+  /* Natural page scroll so the map scrolls out of the way and returns at scroll top */
   .workspace {
-    grid-template-columns: 1fr;
-    grid-template-rows: 22vh 1fr;
+    display: block;
+    height: auto;
+    overflow: visible;
+  }
+
+  .map-stage {
+    height: 22vh;
+    width: 100%;
+    overflow: hidden;
   }
 
   .map-toolbar {
@@ -2103,10 +2113,12 @@ input:focus-visible,
   }
 
   .layer-panel {
-    top: 44px;
+    top: 42px;
     right: 8px;
     width: min(248px, calc(100vw - 16px));
-    max-height: 55vh;
+    max-height: calc(100% - 48px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   .map-tooltip {
@@ -2116,6 +2128,19 @@ input:focus-visible,
   .sidebar {
     border-left: none;
     border-top: 1px solid var(--border);
+    min-height: calc(100vh - var(--topbar-h));
+    overflow: visible;
+  }
+
+  .sidebar-tabs {
+    position: sticky;
+    top: var(--topbar-h);
+    z-index: 20;
+    background: var(--surface);
+  }
+
+  .sidebar-panel {
+    overflow-y: visible;
   }
 
   .landmarks-grid {
