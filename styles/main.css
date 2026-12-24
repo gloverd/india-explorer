@@ -2045,3 +2045,80 @@ input:focus-visible,
     border-top: 1px solid var(--border);
   }
 }
+
+/* Mobile-first compact layout */
+@media (max-width: 768px) {
+  :root {
+    --topbar-h: 48px;
+  }
+
+  .topbar {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .brand-title {
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+
+  .brand-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .topbar-search {
+    margin-left: 0;
+    max-width: none;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .search-input {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+
+  /* Move everything except title, search, and Menu button into the Menu panel */
+  #mode-switch-mount,
+  #quiz-toggle-mount,
+  .sync-header-btn {
+    display: none;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+    grid-template-rows: 22vh 1fr;
+  }
+
+  .map-toolbar {
+    justify-content: flex-end;
+    top: 8px;
+    right: 8px;
+    left: auto;
+  }
+
+  #quick-zoom-bar {
+    display: none;
+  }
+
+  .layer-panel {
+    top: 44px;
+    right: 8px;
+    width: min(248px, calc(100vw - 16px));
+    max-height: 55vh;
+  }
+
+  .map-tooltip {
+    display: none;
+  }
+
+  .sidebar {
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+
+  .landmarks-grid {
+    grid-template-columns: 1fr;
+  }
+}

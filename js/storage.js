@@ -402,6 +402,22 @@ export function createStorage(app) {
           el('h2', { className: 'info-title' }, 'Menu & Tools'),
 
           el('section', { className: 'infobox' },
+            el('h3', { className: 'info-section-title', style: 'margin-bottom:6px;' }, 'Map Mode'),
+            el('div', { className: 'landmark-actions' },
+              el('button', {
+                type: 'button',
+                className: `pill-btn${app.getState().mode === 'modern' ? ' active' : ''}`,
+                onClick: () => { app.emit('mode:set', 'modern'); openMenuPanel(); },
+              }, 'Modern India'),
+              el('button', {
+                type: 'button',
+                className: `pill-btn${app.getState().mode === '1911' ? ' active' : ''}`,
+                onClick: () => { app.emit('mode:set', '1911'); openMenuPanel(); },
+              }, '1911 (Ticket to Ride)')
+            )
+          ),
+
+          el('section', { className: 'infobox' },
             el('h3', { className: 'info-section-title', style: 'margin-bottom:6px;' }, 'Shared Ratings Sync'),
             el('p', { className: 'selection-meta', style: 'margin-bottom:8px;' },
               voterName
@@ -473,7 +489,7 @@ export function createStorage(app) {
 
     syncBtnRef = el('button', {
       type: 'button',
-      className: 'header-mini-btn',
+      className: 'header-mini-btn sync-header-btn',
       title: 'Set your name to sync votes, stars & watched state with the shared Google Sheet',
       onClick: promptVoterName,
     }, voterName ? `Sync: ${voterName}` : 'Join Sync');
