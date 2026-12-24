@@ -88,6 +88,10 @@ export function createStorage(app) {
     return remoteRatings.some((r) => r.video_id === videoId && r.vote === 'down');
   }
 
+  function isGroupStarred(videoId) {
+    return remoteRatings.some((r) => r.video_id === videoId && r.vote !== 'NEW' && r.starred === true);
+  }
+
   async function pullRemote() {
     if (!SYNC_URL) return;
     syncStatus = '…';
@@ -289,7 +293,8 @@ export function createStorage(app) {
 
   function isStarred(id, channel = '') {
     if (data.videos.starred.includes(id)) return true;
-    return Boolean(channel && isFavoriteChannel(channel));
+    if (channel && isFavoriteChannel(channel)) return true;
+    return isGroupStarred(id);
   }
 
   function toggleStar(id) {
@@ -364,6 +369,103 @@ export function createStorage(app) {
       },
     });
 
+    function openMenuPanel() {
+      const infoPanel = document.getElementById('sidebar-info');
+      const videoPanel = document.getElementById('sidebar-videos');
+      const sidebar = document.getElementById('sidebar');
+      if (!sidebar) return;
+
+      let menuPanel = document.getElementById('sidebar-menu');
+      if (!menuPanel) {
+        menuPanel = el('div', { id: 'sidebar-menu', className: 'sidebar-panel active' });
+        sidebar.append(menuPanel);
+      }
+
+      if (infoPanel) { infoPanel.hidden = true; infoPanel.classList.remove('active'); }
+      if (videoPanel) { videoPanel.hidden = true; videoPanel.classList.remove('active'); }
+      document.querySelectorAll('#sidebar-tabs .tab-btn').forEach((btn) => {
+        btn.classList.remove('active');
+        btn.setAttribute('aria-selected', 'false');
+      });
+      menuPanel.hidden = false;
+      menuPanel.classList.add('active');
+
+      const closeMenu = () => {
+        menuPanel.hidden = true;
+        menuPanel.classList.remove('active');
+        app.setActiveTab(app.getState().activeTab || 'info');
+      };
+
+      menuPanel.replaceChildren(
+        el('div', { className: 'info-article' },
+          el('button', { type: 'button', className: 'back-chip-btn', onClick: closeMenu }, '← Back to Sidebar'),
+          el('h2', { className: 'info-title' }, 'Menu & Tools'),
+
+          el('section', { className: 'infobox' },
+            el('h3', { className: 'info-section-title', style: 'margin-bottom:6px;' }, 'Shared Ratings Sync'),
+            el('p', { className: 'selection-meta', style: 'margin-bottom:8px;' },
+              voterName
+                ? `Connected as "${voterName}". Votes, stars, and watched status sync automatically with the shared Google Sheet.`
+                : 'Set a display name to sync your ratings, stars, and watched status with the shared Google Sheet.'
+            ),
+            el('div', { className: 'landmark-actions' },
+              el('button', {
+                type: 'button',
+                className: 'pill-btn active',
+                onClick: async () => { await promptVoterName(); openMenuPanel(); },
+              }, voterName ? `Change Name (${voterName})` : 'Join Sync'),
+              el('button', {
+                type: 'button',
+                className: 'pill-btn',
+                onClick: async () => { await pullRemote(); openMenuPanel(); },
+              }, 'Refresh Sync')
+            )
+          ),
+
+          el('section', { className: 'infobox' },
+            el('h3', { className: 'info-section-title', style: 'margin-bottom:6px;' }, 'Progress Backup (Export / Import)'),
+            el('p', { className: 'selection-meta', style: 'margin-bottom:8px;' },
+              'Export downloads your local browser progress (watched videos, stars, favorite channels, votes, and quiz stats) as a JSON backup file. Import restores a previously saved backup into this browser.'
+            ),
+            el('div', { className: 'landmark-actions' },
+              el('button', { type: 'button', className: 'pill-btn', onClick: exportJSON }, 'Export JSON'),
+              el('button', { type: 'button', className: 'pill-btn', onClick: () => fileInput.click() }, 'Import JSON')
+            )
+          ),
+
+          el('section', { className: 'infobox' },
+            el('h3', { className: 'info-section-title', style: 'margin-bottom:6px;' }, 'Video Management Pages'),
+            el('div', { className: 'menu-links' },
+              el('a', { href: 'curator/overview.html', className: 'menu-link-card' },
+                el('strong', {}, 'Full Video Overview & Discovery Hub ↗'),
+                el('span', { className: 'selection-meta' }, 'Browse all videos in a wide grid, check which states have low coverage, copy Gemini discovery prompts, find videos related to starred favorites, and review NEW user suggestions.')
+              ),
+              el('a', { href: 'curator/preview.html', className: 'menu-link-card' },
+                el('strong', {}, 'Video Triage Curator ↗'),
+                el('span', { className: 'selection-meta' }, 'Paste Gemini JSON batches or YouTube URLs, preview embeds, approve or block channels across multiple batches, and export an updated videos.json.')
+              )
+            )
+          )
+        )
+      );
+    }
+
+    // Automatically dismiss Menu when user clicks Overview or Videos tab or selects a place
+    document.querySelectorAll('#sidebar-tabs .tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mp = document.getElementById('sidebar-menu');
+        if (mp) { mp.hidden = true; mp.classList.remove('active'); }
+      });
+    });
+    app.on('place:selected', (sel) => {
+      const mp = document.getElementById('sidebar-menu');
+      if (sel && mp && !mp.hidden) {
+        mp.hidden = true;
+        mp.classList.remove('active');
+        app.setActiveTab(app.getState().activeTab || 'info');
+      }
+    });
+
     syncBtnRef = el('button', {
       type: 'button',
       className: 'header-mini-btn',
@@ -377,15 +479,18 @@ export function createStorage(app) {
         el('button', {
           type: 'button',
           className: 'header-mini-btn',
-          title: 'Export watched videos, votes & quiz progress',
-          onClick: exportJSON,
-        }, 'Export'),
-        el('button', {
-          type: 'button',
-          className: 'header-mini-btn',
-          title: 'Import saved progress JSON',
-          onClick: () => fileInput.click(),
-        }, 'Import'),
+          title: 'Open Menu (Sync, Export/Import, Overview & Curator links)',
+          onClick: () => {
+            const mp = document.getElementById('sidebar-menu');
+            if (mp && !mp.hidden) {
+              mp.hidden = true;
+              mp.classList.remove('active');
+              app.setActiveTab(app.getState().activeTab || 'info');
+            } else {
+              openMenuPanel();
+            }
+          },
+        }, 'Menu'),
         fileInput
       )
     );

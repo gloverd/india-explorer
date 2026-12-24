@@ -2010,6 +2010,31 @@ input:focus-visible,
   display: none;
 }
 
+.menu-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu-link-card {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.84rem;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.menu-link-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
 @media (max-width: 900px) {
   .workspace {
     grid-template-columns: 1fr;
