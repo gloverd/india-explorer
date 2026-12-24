@@ -134,6 +134,21 @@ function createApp() {
   const SYNC_URL = 'https://script.google.com/macros/s/AKfycbxq1wTofWw94Rao7rufjbXoMyhlbhD_FjKNGJFU0g37dUrXCfZFLc6Z5OEbfv8tl00hGg/exec';
   let cloudVideoCount = 0;
 
+  function formatDuration(raw) {
+    const s = String(raw || '').trim();
+    if (!s) return '';
+    if (/^\d{1,2}:\d{2}(:\d{2})?$/.test(s)) return s;
+    const d = new Date(s);
+    if (!Number.isNaN(d.getTime())) {
+      const hh = d.getHours();
+      const mm = String(d.getMinutes()).padStart(2, '0');
+      const ss = String(d.getSeconds()).padStart(2, '0');
+      // Google Sheets stores MM:SS as 1899-12-30 HH:MM:00 when unquoted
+      return hh > 0 ? `${hh}:${mm}:${ss}` : `${mm}:${ss}`;
+    }
+    return s;
+  }
+
   async function loadJSON(path) {
     if (dataCache.has(path)) return dataCache.get(path);
     const resp = await fetch(path, { cache: 'no-store' });
@@ -152,7 +167,9 @@ function createApp() {
           const sJson = await sResp.json();
           if (Array.isArray(sJson.videos) && sJson.videos.length > 0) {
             const seen = new Set(data.map((v) => v.id));
-            const extras = sJson.videos.filter((v) => v && v.id && !seen.has(v.id));
+            const extras = sJson.videos
+              .filter((v) => v && v.id && !seen.has(v.id))
+              .map((v) => ({ ...v, duration: formatDuration(v.duration) }));
             cloudVideoCount = extras.length;
             if (extras.length > 0) data = [...data, ...extras];
           }
@@ -160,6 +177,7 @@ function createApp() {
       } catch (err) {
         console.warn('Cloud Videos tab fetch skipped:', err);
       }
+      data = data.map((v) => ({ ...v, duration: formatDuration(v.duration) }));
     }
     dataCache.set(path, data);
     return data;

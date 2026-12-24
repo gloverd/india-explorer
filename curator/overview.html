@@ -371,8 +371,22 @@
       toast._timer = setTimeout(() => { t.hidden = true; }, 2600);
     }
 
+    function formatDuration(raw) {
+      const s = String(raw || '').trim();
+      if (!s) return '';
+      if (/^\d{1,2}:\d{2}(:\d{2})?$/.test(s)) return s;
+      const d = new Date(s);
+      if (!Number.isNaN(d.getTime())) {
+        const hh = d.getHours();
+        const mm = String(d.getMinutes()).padStart(2, '0');
+        const ss = String(d.getSeconds()).padStart(2, '0');
+        return hh > 0 ? `${hh}:${mm}:${ss}` : `${mm}:${ss}`;
+      }
+      return s;
+    }
+
     function parseDurationSec(dur) {
-      const parts = String(dur || '').split(':').map(Number);
+      const parts = formatDuration(dur).split(':').map(Number);
       if (parts.some((n) => Number.isNaN(n))) return 0;
       if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
       if (parts.length === 2) return parts[0] * 60 + parts[1];
@@ -757,7 +771,9 @@
         if (Array.isArray(json.ratings)) remoteRatings = json.ratings;
         if (Array.isArray(json.videos) && json.videos.length > 0) {
           const base = videos.filter((v) => staticVideoIds.has(v.id));
-          const extras = json.videos.filter((v) => v && v.id && !staticVideoIds.has(v.id));
+          const extras = json.videos
+            .filter((v) => v && v.id && !staticVideoIds.has(v.id))
+            .map((v) => ({ ...v, duration: formatDuration(v.duration) }));
           cloudVideoCount = extras.length;
           videos = [...base, ...extras];
           // Refresh channel dropdown with any newly added cloud channels
