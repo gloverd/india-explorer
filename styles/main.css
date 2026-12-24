@@ -425,6 +425,19 @@ input:focus-visible,
   fill: var(--pin-t3);
 }
 
+/* Custom colors for the 3 additional City Pins categories */
+.city-group.cat-historic .city-dot {
+  fill: #64748b !important;
+}
+
+.city-group.cat-hub .city-dot {
+  fill: #334155 !important;
+}
+
+.city-group.cat-nature .city-dot {
+  fill: #166534 !important;
+}
+
 .city-group.is-secondary .city-dot {
   stroke: #f59e0b;
   stroke-width: 2;
