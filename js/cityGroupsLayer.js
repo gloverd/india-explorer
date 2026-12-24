@@ -62,9 +62,9 @@ export async function initCityGroupsLayer(app) {
         applyAll();
       },
     });
-    const wrap = app.el('div', { className: 'layer-row-split' }, row, lblCb);
+    const wrap = app.el('div', { className: 'layer-row-split' });
     pinsSection.insertBefore(wrap, row);
-    wrap.insertBefore(row, lblCb);
+    wrap.append(row, lblCb);
   });
 
   // Append Historic+Temple, Regional Hubs, and Nature & Scenic rows to bottom of City Pins
