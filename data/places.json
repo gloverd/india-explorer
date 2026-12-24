@@ -70,7 +70,8 @@
           "cityId": "port-blair",
           "description": "Infamous British colonial prison in Port Blair used to exile Indian independence activists; now a national memorial.",
           "wikipedia": "https://en.wikipedia.org/wiki/Cellular_Jail",
-          "image": "assets/landmarks/cellular-jail.jpg"
+          "image": "assets/landmarks/cellular-jail.jpg",
+          "iconicIcon": "assets/icons/cellular-jail.svg"
         },
         {
           "name": "Radhanagar Beach",
@@ -88,7 +89,8 @@
           "lon": 93.8583,
           "description": "India's only confirmed active volcano, rising steeply from the Andaman Sea east of Port Blair.",
           "wikipedia": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
-          "image": "assets/landmarks/barren-island-volcano.jpg"
+          "image": "assets/landmarks/barren-island-volcano.jpg",
+          "iconicIcon": "assets/icons/barren-island.svg"
         }
       ],
       "coverImage": "assets/covers/state-andaman-nicobar.jpg"
@@ -132,7 +134,8 @@
           "lon": 79.3472,
           "description": "One of the world's most visited pilgrimage temples, perched across seven hills near Tirupati in classic Dravidian style.",
           "wikipedia": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",
-          "image": "assets/landmarks/tirumala-venkateswara-temple.jpg"
+          "image": "assets/landmarks/tirumala-venkateswara-temple.jpg",
+          "iconicIcon": "assets/icons/tirumala.svg"
         },
         {
           "name": "Borra Caves",
@@ -199,7 +202,8 @@
           "lon": 91.8594,
           "description": "India's largest Buddhist monastery, founded in 1680 atop a Himalayan ridge overlooking the Tawang Chu valley.",
           "wikipedia": "https://en.wikipedia.org/wiki/Tawang_Monastery",
-          "image": "assets/landmarks/tawang-monastery.jpg"
+          "image": "assets/landmarks/tawang-monastery.jpg",
+          "iconicIcon": "assets/icons/tawang-monastery.svg"
         },
         {
           "name": "Ziro Valley",
@@ -264,7 +268,8 @@
           "unescoYear": 1985,
           "description": "UNESCO-listed Brahmaputra floodplain reserve harboring roughly two-thirds of the world's greater one-horned rhinoceroses.",
           "wikipedia": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
-          "image": "assets/landmarks/kaziranga-national-park.jpg"
+          "image": "assets/landmarks/kaziranga-national-park.jpg",
+          "iconicIcon": "assets/icons/kaziranga.svg"
         },
         {
           "name": "Manas Wildlife Sanctuary",
@@ -294,7 +299,8 @@
           "cityId": "guwahati",
           "description": "Revered Shakti Peetha perched on Nilachal Hill above Guwahati, central to Assamese tantric traditions and Ambubachi Mela.",
           "wikipedia": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
-          "image": "assets/landmarks/kamakhya-temple.jpg"
+          "image": "assets/landmarks/kamakhya-temple.jpg",
+          "iconicIcon": "assets/icons/kamakhya.svg"
         },
         {
           "name": "Majuli River Island",
@@ -349,7 +355,8 @@
           "cityId": "bodh-gaya",
           "description": "Sacred Buddhist complex marking where Siddhartha Gautama attained enlightenment under the Bodhi Tree.",
           "wikipedia": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
-          "image": "assets/landmarks/mahabodhi-temple-complex.jpg"
+          "image": "assets/landmarks/mahabodhi-temple-complex.jpg",
+          "iconicIcon": "assets/icons/mahabodhi.svg"
         },
         {
           "name": "Nalanda Mahavihara Ruins",
@@ -359,7 +366,8 @@
           "unescoYear": 2016,
           "description": "Ruins of the ancient residential university (5th–12th century CE) that drew scholars from across Asia.",
           "wikipedia": "https://en.wikipedia.org/wiki/Nalanda",
-          "image": "assets/landmarks/nalanda-mahavihara-ruins.jpg"
+          "image": "assets/landmarks/nalanda-mahavihara-ruins.jpg",
+          "iconicIcon": "assets/icons/nalanda.svg"
         },
         {
           "name": "Golghar",
@@ -477,7 +485,8 @@
           "lon": 81.7001,
           "description": "Broad horseshoe waterfall on the Indravati River in Bastar, often called India's widest during the monsoon.",
           "wikipedia": "https://en.wikipedia.org/wiki/Chitrakote_Falls",
-          "image": "assets/landmarks/chitrakote-falls.jpg"
+          "image": "assets/landmarks/chitrakote-falls.jpg",
+          "iconicIcon": "assets/icons/chitrakote.svg"
         },
         {
           "name": "Bhoramdeo Temple",
@@ -537,7 +546,8 @@
           "lon": 70.996,
           "description": "Sixteenth-century Portuguese coastal citadel surrounded on three sides by the Arabian Sea at the tip of Diu island.",
           "wikipedia": "https://en.wikipedia.org/wiki/Diu_Fort",
-          "image": "assets/landmarks/diu-fort.jpg"
+          "image": "assets/landmarks/diu-fort.jpg",
+          "iconicIcon": "assets/icons/diu-fort.svg"
         },
         {
           "name": "St. Jerome Fort",
@@ -690,7 +700,8 @@
           "cityId": "panaji",
           "description": "UNESCO ensemble in Old Goa led by the Basilica of Bom Jesus, showcasing Baroque and Manueline architecture.",
           "wikipedia": "https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa",
-          "image": "assets/landmarks/churches-and-convents-of-goa.jpg"
+          "image": "assets/landmarks/churches-and-convents-of-goa.jpg",
+          "iconicIcon": "assets/icons/churches-goa.svg"
         },
         {
           "name": "Basilica of Bom Jesus",
@@ -708,7 +719,8 @@
           "lon": 74.3143,
           "description": "Four-tiered waterfall cascading 310 meters through the forested Western Ghats along the Goa–Karnataka border.",
           "wikipedia": "https://en.wikipedia.org/wiki/Dudhsagar_Falls",
-          "image": "assets/landmarks/dudhsagar-falls.jpg"
+          "image": "assets/landmarks/dudhsagar-falls.jpg",
+          "iconicIcon": "assets/icons/dudhsagar.svg"
         },
         {
           "name": "Fort Aguada",
@@ -762,7 +774,8 @@
           "unescoYear": 2014,
           "description": "Intricately sculpted seven-story subterranean stepwell in Patan built as an inverted temple in the 11th century.",
           "wikipedia": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
-          "image": "assets/landmarks/rani-ki-vav-queen-s-stepwell.jpg"
+          "image": "assets/landmarks/rani-ki-vav-queen-s-stepwell.jpg",
+          "iconicIcon": "assets/icons/rani-ki-vav.svg"
         },
         {
           "name": "Historic City of Ahmadabad",
@@ -784,7 +797,8 @@
           "unescoYear": 2004,
           "description": "UNESCO archaeological park uniting prehistoric hill sites, Sultanate mosques, and Kalika Mata temple.",
           "wikipedia": "https://en.wikipedia.org/wiki/Champaner-Pavagadh_Archaeological_Park",
-          "image": "assets/landmarks/champaner-pavagadh-park.jpg"
+          "image": "assets/landmarks/champaner-pavagadh-park.jpg",
+          "iconicIcon": "assets/icons/champaner.svg"
         },
         {
           "name": "Dholavira (Harappan City)",
@@ -794,7 +808,8 @@
           "unescoYear": 2021,
           "description": "Remarkably planned Harappan metropolis in the Rann of Kutch featuring advanced stone water-harvesting reservoirs.",
           "wikipedia": "https://en.wikipedia.org/wiki/Dholavira",
-          "image": "assets/landmarks/dholavira-harappan-city.jpg"
+          "image": "assets/landmarks/dholavira-harappan-city.jpg",
+          "iconicIcon": "assets/icons/dholavira.svg"
         },
         {
           "name": "Great Rann of Kutch",
@@ -929,7 +944,8 @@
           "cityId": "shimla",
           "description": "Narrow-gauge mountain railway climbing 1,400 meters over 102 tunnels and stone viaducts to Shimla.",
           "wikipedia": "https://en.wikipedia.org/wiki/Kalka%E2%80%93Shimla_railway",
-          "image": "assets/landmarks/kalka-shimla-railway.jpg"
+          "image": "assets/landmarks/kalka-shimla-railway.jpg",
+          "iconicIcon": "assets/icons/kalka-shimla-railway.svg"
         },
         {
           "name": "Key Monastery",
@@ -938,7 +954,8 @@
           "lon": 78.0119,
           "description": "Thousand-year-old hilltop Tibetan Buddhist monastery perched above the stark Spiti River valley.",
           "wikipedia": "https://en.wikipedia.org/wiki/Key_Monastery",
-          "image": "assets/landmarks/key-monastery.jpg"
+          "image": "assets/landmarks/key-monastery.jpg",
+          "iconicIcon": "assets/icons/key-monastery.svg"
         },
         {
           "name": "The Ridge & Christ Church",
@@ -999,7 +1016,8 @@
           "cityId": "srinagar",
           "description": "Iconic urban alpine lake in Srinagar framed by Zabarwan peaks, cedar houseboats, and floating gardens.",
           "wikipedia": "https://en.wikipedia.org/wiki/Dal_Lake",
-          "image": "assets/landmarks/dal-lake-houseboats.jpg"
+          "image": "assets/landmarks/dal-lake-houseboats.jpg",
+          "iconicIcon": "assets/icons/dal-lake.svg"
         },
         {
           "name": "Shalimar Bagh",
@@ -1119,7 +1137,8 @@
           "cityId": "hampi",
           "description": "Monumental boulder-strewn capital of the 14th–16th century Vijayanagara Empire along the Tungabhadra River.",
           "wikipedia": "https://en.wikipedia.org/wiki/Hampi",
-          "image": "assets/landmarks/group-of-monuments-at-hampi.jpg"
+          "image": "assets/landmarks/group-of-monuments-at-hampi.jpg",
+          "iconicIcon": "assets/icons/hampi.svg"
         },
         {
           "name": "Group of Monuments at Pattadakal",
@@ -1129,7 +1148,8 @@
           "unescoYear": 1987,
           "description": "UNESCO temple complex showcasing harmonious Chalukya blending of northern Nagara and southern Dravidian styles.",
           "wikipedia": "https://en.wikipedia.org/wiki/Pattadakal",
-          "image": "assets/landmarks/group-of-monuments-at-pattadakal.jpg"
+          "image": "assets/landmarks/group-of-monuments-at-pattadakal.jpg",
+          "iconicIcon": "assets/icons/pattadakal.svg"
         },
         {
           "name": "Sacred Ensembles of the Hoysalas",
@@ -1139,7 +1159,8 @@
           "unescoYear": 2023,
           "description": "Intricately star-planned 12th–13th century soapstone temples at Belur, Halebidu, and Somanathapura.",
           "wikipedia": "https://en.wikipedia.org/wiki/Sacred_Ensembles_of_the_Hoysalas",
-          "image": "assets/landmarks/sacred-ensembles-of-the-hoysalas.jpg"
+          "image": "assets/landmarks/sacred-ensembles-of-the-hoysalas.jpg",
+          "iconicIcon": "assets/icons/hoysalas.svg"
         },
         {
           "name": "Virupaksha Temple",
@@ -1159,7 +1180,8 @@
           "cityId": "mysuru",
           "description": "Opulent Indo-Saracenic royal residence in Mysuru illuminated by nearly 100,000 bulbs on Sunday evenings.",
           "wikipedia": "https://en.wikipedia.org/wiki/Mysore_Palace",
-          "image": "assets/landmarks/mysore-palace.jpg"
+          "image": "assets/landmarks/mysore-palace.jpg",
+          "iconicIcon": "assets/icons/mysore-palace.svg"
         },
         {
           "name": "Hoysaleswara Temple",
@@ -1285,7 +1307,8 @@
           "lon": 78.6674,
           "description": "High-altitude endorheic salt lake shifting between cobalt, teal, and violet hues at 4,225 meters.",
           "wikipedia": "https://en.wikipedia.org/wiki/Pangong_Tso",
-          "image": "assets/landmarks/pangong-tso-lake.jpg"
+          "image": "assets/landmarks/pangong-tso-lake.jpg",
+          "iconicIcon": "assets/icons/pangong-tso.svg"
         },
         {
           "name": "Thiksey Monastery",
@@ -1295,7 +1318,8 @@
           "cityId": "leh",
           "description": "Twelve-story tiered Tibetan Buddhist monastery mirroring the layout of Lhasa's Potala Palace.",
           "wikipedia": "https://en.wikipedia.org/wiki/Thiksey_Monastery",
-          "image": "assets/landmarks/thiksey-monastery.jpg"
+          "image": "assets/landmarks/thiksey-monastery.jpg",
+          "iconicIcon": "assets/icons/thiksey.svg"
         },
         {
           "name": "Leh Palace",
@@ -1413,7 +1437,8 @@
           "cityId": "khajuraho",
           "description": "Medieval Chandela sandstone temples celebrated for soaring spires and exquisitely carved sculpture.",
           "wikipedia": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
-          "image": "assets/landmarks/khajuraho-group-of-monuments.jpg"
+          "image": "assets/landmarks/khajuraho-group-of-monuments.jpg",
+          "iconicIcon": "assets/icons/khajuraho.svg"
         },
         {
           "name": "Rock Shelters of Bhimbetka",
@@ -1441,7 +1466,8 @@
           "lon": 78.1695,
           "description": "Towering hilltop citadel admired for its bright blue-tiled Man Singh Palace and ancient rock-cut statues.",
           "wikipedia": "https://en.wikipedia.org/wiki/Gwalior_Fort",
-          "image": "assets/landmarks/gwalior-fort.jpg"
+          "image": "assets/landmarks/gwalior-fort.jpg",
+          "iconicIcon": "assets/icons/gwalior-fort.svg"
         }
       ],
       "coverImage": "assets/covers/state-madhya-pradesh.jpg"
@@ -1488,7 +1514,8 @@
           "cityId": "sambhajinagar",
           "description": "Thirty rock-cut Buddhist cave sanctuaries carved into a horseshoe gorge, famed for luminous ancient murals.",
           "wikipedia": "https://en.wikipedia.org/wiki/Ajanta_Caves",
-          "image": "assets/landmarks/ajanta-caves.jpg"
+          "image": "assets/landmarks/ajanta-caves.jpg",
+          "iconicIcon": "assets/icons/ajanta-caves.svg"
         },
         {
           "name": "Ellora Caves",
@@ -1499,7 +1526,8 @@
           "city": "Chhatrapati Sambhajinagar",
           "cityId": "sambhajinagar",
           "description": "Monumental rock-cut complex uniting Buddhist, Hindu, and Jain shrines, crowned by the monolithic Kailasa Temple.",
-          "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves"
+          "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves",
+          "iconicIcon": "assets/icons/ellora-caves.svg"
         },
         {
           "name": "Elephanta Caves",
@@ -1511,7 +1539,8 @@
           "cityId": "mumbai",
           "description": "Island basalt cave temples off Mumbai centered on a colossal three-headed Trimurti Shiva sculpture.",
           "wikipedia": "https://en.wikipedia.org/wiki/Elephanta_Caves",
-          "image": "assets/landmarks/elephanta-caves.jpg"
+          "image": "assets/landmarks/elephanta-caves.jpg",
+          "iconicIcon": "assets/icons/elephanta-caves.svg"
         },
         {
           "name": "Chhatrapati Shivaji Maharaj Terminus",
@@ -1646,7 +1675,8 @@
           "lon": 91.6714,
           "description": "Centuries-old suspension bridges woven organically from living rubber-fig tree roots across monsoon gorges.",
           "wikipedia": "https://en.wikipedia.org/wiki/Living_root_bridge",
-          "image": "assets/landmarks/double-decker-living-root-bridge.jpg"
+          "image": "assets/landmarks/double-decker-living-root-bridge.jpg",
+          "iconicIcon": "assets/icons/living-root-bridge.svg"
         },
         {
           "name": "Nohkalikai Falls",
@@ -1838,7 +1868,8 @@
           "lon": 85.818,
           "description": "Iconic 12th-century Kalinga temple in Puri central to the monumental annual Rath Yatra procession.",
           "wikipedia": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",
-          "image": "assets/landmarks/jagannath-temple.jpg"
+          "image": "assets/landmarks/jagannath-temple.jpg",
+          "iconicIcon": "assets/icons/jagannath-puri.svg"
         },
         {
           "name": "Chilika Lake",
@@ -2035,7 +2066,8 @@
           "unescoYear": 2013,
           "description": "Sprawling hilltop Rajput citadel famed for monumental towers, palaces, and dramatic siege history.",
           "wikipedia": "https://en.wikipedia.org/wiki/Chittorgarh_Fort",
-          "image": "assets/landmarks/chittorgarh-fort-hill-forts.jpg"
+          "image": "assets/landmarks/chittorgarh-fort-hill-forts.jpg",
+          "iconicIcon": "assets/icons/chittorgarh.svg"
         },
         {
           "name": "Kumbhalgarh Fort (Hill Forts)",
@@ -2045,7 +2077,8 @@
           "unescoYear": 2013,
           "description": "Aravalli mountain fortress ringed by one of the world's longest continuous perimeter walls (36 km).",
           "wikipedia": "https://en.wikipedia.org/wiki/Kumbhalgarh",
-          "image": "assets/landmarks/kumbhalgarh-fort-hill-forts.jpg"
+          "image": "assets/landmarks/kumbhalgarh-fort-hill-forts.jpg",
+          "iconicIcon": "assets/icons/kumbhalgarh.svg"
         },
         {
           "name": "Jaisalmer Fort (Hill Forts)",
@@ -2057,7 +2090,8 @@
           "cityId": "jaisalmer",
           "description": "Golden sandstone 'living fort' rising from the Thar Desert, still home to residents, temples, and alleys.",
           "wikipedia": "https://en.wikipedia.org/wiki/Jaisalmer_Fort",
-          "image": "assets/landmarks/jaisalmer-fort-hill-forts.jpg"
+          "image": "assets/landmarks/jaisalmer-fort-hill-forts.jpg",
+          "iconicIcon": "assets/icons/jaisalmer-fort.svg"
         },
         {
           "name": "Hawa Mahal",
@@ -2078,7 +2112,8 @@
           "cityId": "jodhpur",
           "description": "Colossal cliffside fort towering 120 meters above Jodhpur's indigo-painted old city.",
           "wikipedia": "https://en.wikipedia.org/wiki/Mehrangarh",
-          "image": "assets/landmarks/mehrangarh-fort.jpg"
+          "image": "assets/landmarks/mehrangarh-fort.jpg",
+          "iconicIcon": "assets/icons/mehrangarh.svg"
         },
         {
           "name": "City Palace",
@@ -2088,7 +2123,8 @@
           "cityId": "udaipur",
           "description": "Sprawling white-marble and granite palace complex rising directly from the shore of Lake Pichola.",
           "wikipedia": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur",
-          "image": "assets/landmarks/city-palace.jpg"
+          "image": "assets/landmarks/city-palace.jpg",
+          "iconicIcon": "assets/icons/city-palace-udaipur.svg"
         }
       ],
       "coverImage": "assets/covers/state-rajasthan.jpg"
@@ -2144,7 +2180,8 @@
           "cityId": "gangtok",
           "description": "Grand Tibetan Buddhist monastery overlooking Gangtok, renowned for intricate murals and masked dances.",
           "wikipedia": "https://en.wikipedia.org/wiki/Rumtek_Monastery",
-          "image": "assets/landmarks/rumtek-monastery.jpg"
+          "image": "assets/landmarks/rumtek-monastery.jpg",
+          "iconicIcon": "assets/icons/rumtek.svg"
         },
         {
           "name": "Tsomgo Lake",
@@ -2211,7 +2248,8 @@
           "cityId": "chennai",
           "description": "Seventh-century Pallava coastal complex featuring rock-cut rathas, bas-reliefs, and the granite Shore Temple.",
           "wikipedia": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
-          "image": "assets/landmarks/group-of-monuments-at-mahabalipuram.jpg"
+          "image": "assets/landmarks/group-of-monuments-at-mahabalipuram.jpg",
+          "iconicIcon": "assets/icons/mahabalipuram.svg"
         },
         {
           "name": "Nilgiri Mountain Railway",
@@ -2221,7 +2259,8 @@
           "unescoYear": 2005,
           "description": "Historic rack-and-pinion mountain railway climbing through tea gardens and misty cloud forest to Ooty.",
           "wikipedia": "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
-          "image": "assets/landmarks/nilgiri-mountain-railway.jpg"
+          "image": "assets/landmarks/nilgiri-mountain-railway.jpg",
+          "iconicIcon": "assets/icons/nilgiri-railway.svg"
         },
         {
           "name": "Meenakshi Amman Temple",
@@ -2292,7 +2331,8 @@
           "unescoYear": 2021,
           "description": "Thirteenth-century Kakatiya Shiva temple famed for lightweight 'floating' roof bricks and sculpted black basalt.",
           "wikipedia": "https://en.wikipedia.org/wiki/Ramappa_Temple",
-          "image": "assets/landmarks/kakatiya-rudreshwara-ramappa-temple.jpg"
+          "image": "assets/landmarks/kakatiya-rudreshwara-ramappa-temple.jpg",
+          "iconicIcon": "assets/icons/ramappa.svg"
         },
         {
           "name": "Charminar",
@@ -2313,7 +2353,8 @@
           "cityId": "hyderabad",
           "description": "Acoustically engineered medieval citadel famed historically as the center of India's diamond trade.",
           "wikipedia": "https://en.wikipedia.org/wiki/Golconda",
-          "image": "assets/landmarks/golconda-fort.jpg"
+          "image": "assets/landmarks/golconda-fort.jpg",
+          "iconicIcon": "assets/icons/golconda.svg"
         }
       ],
       "coverImage": "assets/covers/state-telangana.jpg"
@@ -2367,7 +2408,8 @@
           "lon": 91.3217,
           "description": "Graceful red-and-white water palace built in the middle of Rudrasagar Lake.",
           "wikipedia": "https://en.wikipedia.org/wiki/Neermahal",
-          "image": "assets/landmarks/neermahal-water-palace.jpg"
+          "image": "assets/landmarks/neermahal-water-palace.jpg",
+          "iconicIcon": "assets/icons/neermahal.svg"
         },
         {
           "name": "Unakoti Rock Carvings",
@@ -2440,7 +2482,8 @@
           "cityId": "agra",
           "description": "Massive red sandstone imperial fortress enclosing marbled Mughal palaces with direct views of the Taj Mahal.",
           "wikipedia": "https://en.wikipedia.org/wiki/Agra_Fort",
-          "image": "assets/landmarks/agra-fort.jpg"
+          "image": "assets/landmarks/agra-fort.jpg",
+          "iconicIcon": "assets/icons/agra-fort.svg"
         },
         {
           "name": "Fatehpur Sikri",
@@ -2452,7 +2495,8 @@
           "cityId": "agra",
           "description": "Short-lived 16th-century Mughal capital built by Akbar in striking red sandstone outside Agra.",
           "wikipedia": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
-          "image": "assets/landmarks/fatehpur-sikri.jpg"
+          "image": "assets/landmarks/fatehpur-sikri.jpg",
+          "iconicIcon": "assets/icons/fatehpur-sikri.svg"
         },
         {
           "name": "Dashashwamedh Ghat",
@@ -2513,7 +2557,8 @@
           "unescoYear": 1988,
           "description": "High-altitude Himalayan biosphere famed for vivid seasonal carpets of alpine wildflowers.",
           "wikipedia": "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park",
-          "image": "assets/landmarks/nanda-devi-valley-of-flowers-parks.jpg"
+          "image": "assets/landmarks/nanda-devi-valley-of-flowers-parks.jpg",
+          "iconicIcon": "assets/icons/valley-of-flowers.svg"
         },
         {
           "name": "Kedarnath Temple",
@@ -2522,7 +2567,8 @@
           "lon": 79.0669,
           "description": "Stone Himalayan Shiva temple perched at 3,583 meters along the Char Dham pilgrimage circuit.",
           "wikipedia": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
-          "image": "assets/landmarks/kedarnath-temple.jpg"
+          "image": "assets/landmarks/kedarnath-temple.jpg",
+          "iconicIcon": "assets/icons/kedarnath.svg"
         },
         {
           "name": "Lakshman Jhula / Triveni Ghat",
@@ -2579,7 +2625,8 @@
           "unescoYear": 1987,
           "description": "World's largest tidal mangrove forest delta, home to the swimming Royal Bengal tiger.",
           "wikipedia": "https://en.wikipedia.org/wiki/Sundarbans",
-          "image": "assets/landmarks/sundarbans-national-park.jpg"
+          "image": "assets/landmarks/sundarbans-national-park.jpg",
+          "iconicIcon": "assets/icons/sundarbans.svg"
         },
         {
           "name": "Darjeeling Himalayan Railway",
@@ -2591,7 +2638,8 @@
           "cityId": "darjeeling",
           "description": "Iconic narrow-gauge 'Toy Train' winding through Himalayan tea estates and spiral loops.",
           "wikipedia": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
-          "image": "assets/landmarks/darjeeling-himalayan-railway.jpg"
+          "image": "assets/landmarks/darjeeling-himalayan-railway.jpg",
+          "iconicIcon": "assets/icons/darjeeling-railway.svg"
         },
         {
           "name": "Santiniketan",
@@ -2601,7 +2649,8 @@
           "unescoYear": 2023,
           "description": "UNESCO university town founded by Nobel laureate Rabindranath Tagore celebrating open-air arts and learning.",
           "wikipedia": "https://en.wikipedia.org/wiki/Santiniketan",
-          "image": "assets/landmarks/santiniketan.jpg"
+          "image": "assets/landmarks/santiniketan.jpg",
+          "iconicIcon": "assets/icons/santiniketan.svg"
         },
         {
           "name": "Victoria Memorial",
@@ -2631,7 +2680,8 @@
           "lon": 88.9468,
           "description": "World's largest tidal mangrove forest delta, home to the swimming Royal Bengal tiger.",
           "wikipedia": "https://en.wikipedia.org/wiki/Sundarbans",
-          "image": "assets/landmarks/sundarbans-national-park.jpg"
+          "image": "assets/landmarks/sundarbans-national-park.jpg",
+          "iconicIcon": "assets/icons/sundarbans.svg"
         }
       ],
       "coverImage": "assets/covers/state-west-bengal.jpg"
@@ -2941,7 +2991,8 @@
           "lon": 78.4011,
           "description": "Acoustically engineered medieval citadel famed historically as the center of India's diamond trade.",
           "wikipedia": "https://en.wikipedia.org/wiki/Golconda",
-          "image": "assets/landmarks/golconda-fort.jpg"
+          "image": "assets/landmarks/golconda-fort.jpg",
+          "iconicIcon": "assets/icons/golconda.svg"
         }
       ],
       "coverImage": "assets/covers/city-hyderabad.jpg"
@@ -3086,7 +3137,8 @@
           "lon": 75.8513,
           "description": "Hilltop Rajput sandstone-and-marble palace overlooking Maota Lake outside Jaipur.",
           "wikipedia": "https://en.wikipedia.org/wiki/Amber_Fort",
-          "image": "assets/landmarks/amber-fort.jpg"
+          "image": "assets/landmarks/amber-fort.jpg",
+          "iconicIcon": "assets/icons/amber-fort.svg"
         },
         {
           "name": "Jantar Mantar",
@@ -3243,7 +3295,8 @@
           "lon": 78.0211,
           "description": "Massive red sandstone imperial fortress enclosing marbled Mughal palaces with direct views of the Taj Mahal.",
           "wikipedia": "https://en.wikipedia.org/wiki/Agra_Fort",
-          "image": "assets/landmarks/agra-fort.jpg"
+          "image": "assets/landmarks/agra-fort.jpg",
+          "iconicIcon": "assets/icons/agra-fort.svg"
         }
       ],
       "coverImage": "assets/covers/city-agra.jpg"
@@ -3385,7 +3438,8 @@
           "lon": 74.8685,
           "description": "Iconic urban alpine lake in Srinagar framed by Zabarwan peaks, cedar houseboats, and floating gardens.",
           "wikipedia": "https://en.wikipedia.org/wiki/Dal_Lake",
-          "image": "assets/landmarks/dal-lake-houseboats.jpg"
+          "image": "assets/landmarks/dal-lake-houseboats.jpg",
+          "iconicIcon": "assets/icons/dal-lake.svg"
         },
         {
           "name": "Nishat Bagh",
@@ -3663,7 +3717,8 @@
           "lon": 91.7055,
           "description": "Revered Shakti Peetha perched on Nilachal Hill above Guwahati, central to Assamese tantric traditions and Ambubachi Mela.",
           "wikipedia": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
-          "image": "assets/landmarks/kamakhya-temple.jpg"
+          "image": "assets/landmarks/kamakhya-temple.jpg",
+          "iconicIcon": "assets/icons/kamakhya.svg"
         }
       ],
       "coverImage": "assets/covers/city-guwahati.jpg"
@@ -3743,7 +3798,8 @@
           "lon": 88.5618,
           "description": "Grand Tibetan Buddhist monastery overlooking Gangtok, renowned for intricate murals and masked dances.",
           "wikipedia": "https://en.wikipedia.org/wiki/Rumtek_Monastery",
-          "image": "assets/landmarks/rumtek-monastery.jpg"
+          "image": "assets/landmarks/rumtek-monastery.jpg",
+          "iconicIcon": "assets/icons/rumtek.svg"
         }
       ],
       "coverImage": "assets/covers/city-gangtok.jpg"
@@ -4428,7 +4484,8 @@
           "lon": 76.6552,
           "description": "Opulent Indo-Saracenic royal residence in Mysuru illuminated by nearly 100,000 bulbs on Sunday evenings.",
           "wikipedia": "https://en.wikipedia.org/wiki/Mysore_Palace",
-          "image": "assets/landmarks/mysore-palace.jpg"
+          "image": "assets/landmarks/mysore-palace.jpg",
+          "iconicIcon": "assets/icons/mysore-palace.svg"
         }
       ],
       "coverImage": "assets/covers/city-mysuru.jpg"
@@ -4499,7 +4556,8 @@
           "lon": 73.0185,
           "description": "Colossal cliffside fort towering 120 meters above Jodhpur's indigo-painted old city.",
           "wikipedia": "https://en.wikipedia.org/wiki/Mehrangarh",
-          "image": "assets/landmarks/mehrangarh-fort.jpg"
+          "image": "assets/landmarks/mehrangarh-fort.jpg",
+          "iconicIcon": "assets/icons/mehrangarh.svg"
         },
         {
           "name": "Toorji Ka Jhalra Stepwell",
@@ -4548,7 +4606,8 @@
           "lon": 73.6835,
           "description": "Sprawling white-marble and granite palace complex rising directly from the shore of Lake Pichola.",
           "wikipedia": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur",
-          "image": "assets/landmarks/city-palace.jpg"
+          "image": "assets/landmarks/city-palace.jpg",
+          "iconicIcon": "assets/icons/city-palace-udaipur.svg"
         },
         {
           "name": "Lake Pichola",
@@ -4596,7 +4655,8 @@
           "lon": 70.9129,
           "description": "Golden sandstone 'living fort' rising from the Thar Desert, still home to residents, temples, and alleys.",
           "wikipedia": "https://en.wikipedia.org/wiki/Jaisalmer_Fort",
-          "image": "assets/landmarks/jaisalmer-fort-hill-forts.jpg"
+          "image": "assets/landmarks/jaisalmer-fort-hill-forts.jpg",
+          "iconicIcon": "assets/icons/jaisalmer-fort.svg"
         },
         {
           "name": "Patwon Ki Haveli",
@@ -4691,7 +4751,8 @@
           "lon": 84.9914,
           "description": "Sacred Buddhist complex marking where Siddhartha Gautama attained enlightenment under the Bodhi Tree.",
           "wikipedia": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
-          "image": "assets/landmarks/mahabodhi-temple-complex.jpg"
+          "image": "assets/landmarks/mahabodhi-temple-complex.jpg",
+          "iconicIcon": "assets/icons/mahabodhi.svg"
         }
       ],
       "coverImage": "assets/covers/city-bodh-gaya.jpg"
@@ -4739,7 +4800,8 @@
           "lon": 88.2636,
           "description": "Iconic narrow-gauge 'Toy Train' winding through Himalayan tea estates and spiral loops.",
           "wikipedia": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
-          "image": "assets/landmarks/darjeeling-himalayan-railway.jpg"
+          "image": "assets/landmarks/darjeeling-himalayan-railway.jpg",
+          "iconicIcon": "assets/icons/darjeeling-railway.svg"
         }
       ],
       "coverImage": "assets/covers/city-darjeeling.jpg"
@@ -4818,14 +4880,16 @@
           "lon": 75.7033,
           "description": "Thirty rock-cut Buddhist cave sanctuaries carved into a horseshoe gorge, famed for luminous ancient murals.",
           "wikipedia": "https://en.wikipedia.org/wiki/Ajanta_Caves",
-          "image": "assets/landmarks/ajanta-caves.jpg"
+          "image": "assets/landmarks/ajanta-caves.jpg",
+          "iconicIcon": "assets/icons/ajanta-caves.svg"
         },
         {
           "name": "Ellora Caves",
           "lat": 20.0268,
           "lon": 75.178,
           "description": "Monumental rock-cut complex uniting Buddhist, Hindu, and Jain shrines, crowned by the monolithic Kailasa Temple.",
-          "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves"
+          "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves",
+          "iconicIcon": "assets/icons/ellora-caves.svg"
         },
         {
           "name": "Bibi Ka Maqbara",
@@ -5002,7 +5066,8 @@
           "lon": 92.7478,
           "description": "Infamous British colonial prison in Port Blair used to exile Indian independence activists; now a national memorial.",
           "wikipedia": "https://en.wikipedia.org/wiki/Cellular_Jail",
-          "image": "assets/landmarks/cellular-jail.jpg"
+          "image": "assets/landmarks/cellular-jail.jpg",
+          "iconicIcon": "assets/icons/cellular-jail.svg"
         }
       ],
       "coverImage": "assets/covers/city-port-blair.jpg"
