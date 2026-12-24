@@ -339,9 +339,9 @@ export async function initLandmarksLayer(app) {
           return;
         }
         const size = (site.unesco ? 6 : 5.4) * invScale;
-        if (site.iconicIcon && k >= 4.0) {
-          // Phase 9 hook: render modernist iconic SVG/PNG landmark icon when unclustered & zoomed in
-          const iconSz = 22 * invScale;
+        if (site.iconicIcon && k >= 3.2) {
+          // Phase 9: render modernist iconic SVG landmark icon when unclustered & zoomed in
+          const iconSz = 26 * invScale;
           g.append('image')
             .attr('href', site.iconicIcon)
             .attr('x', -iconSz / 2)

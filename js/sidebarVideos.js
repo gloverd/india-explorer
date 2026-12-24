@@ -19,7 +19,7 @@ export async function initSidebarVideos(app, storage) {
   let showHidden = false;
   let watchFilter = 'all'; // 'all' | 'unwatched' | 'watched' | 'starred' | 'up' | 'down'
   let tagFilter = 'all';
-  let density = 'list'; // 'list' (1-wide) | 'grid' (2-wide)
+  let density = 'grid'; // 'list' (1-wide) | 'grid' (2-wide)
   let showAllScope = true; // when nothing is selected, default to All Videos so tag filters work across the catalog
   let highlightedVideoId = null;
   let clusterVideoIds = null;

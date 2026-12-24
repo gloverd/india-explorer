@@ -29,7 +29,7 @@ export async function initSidebarMovies(app) {
   let genreFilter = 'all';
   let platformFilter = 'All';
   let decadeFilter = 'all'; // 'all' | '1980' | '1990' | '2000' | '2010' | '2020'
-  let density = 'list'; // 'list' | 'grid'
+  let density = 'grid'; // 'list' | 'grid'
   let clusterMovieIds = null;
 
   const allGenres = [...new Set(

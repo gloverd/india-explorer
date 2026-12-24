@@ -593,7 +593,8 @@
           "cityId": "delhi",
           "description": "Red sandstone imperial citadel built by Shah Jahan in 1648, anchoring Old Delhi's Mughal street grid.",
           "wikipedia": "https://en.wikipedia.org/wiki/Red_Fort",
-          "image": "assets/landmarks/red-fort-complex.jpg"
+          "image": "assets/landmarks/red-fort-complex.jpg",
+          "iconicIcon": "assets/icons/red-fort.svg"
         },
         {
           "name": "Qutub Minar & Monuments",
@@ -605,7 +606,8 @@
           "cityId": "delhi",
           "description": "Soaring 72.5-meter fluted sandstone victory tower begun in 1199, surrounded by early Sultanate monuments.",
           "wikipedia": "https://en.wikipedia.org/wiki/Qutb_Minar",
-          "image": "assets/landmarks/qutub-minar-monuments.jpg"
+          "image": "assets/landmarks/qutub-minar-monuments.jpg",
+          "iconicIcon": "assets/icons/qutub-minar.svg"
         },
         {
           "name": "Humayun's Tomb",
@@ -627,7 +629,8 @@
           "cityId": "delhi",
           "description": "Red sandstone imperial citadel built by Shah Jahan in 1648, anchoring Old Delhi's Mughal street grid.",
           "wikipedia": "https://en.wikipedia.org/wiki/Red_Fort",
-          "image": "assets/landmarks/red-fort-complex.jpg"
+          "image": "assets/landmarks/red-fort-complex.jpg",
+          "iconicIcon": "assets/icons/red-fort.svg"
         },
         {
           "name": "India Gate",
@@ -637,7 +640,8 @@
           "cityId": "delhi",
           "description": "42-meter sandstone war memorial anchoring the ceremonial axis of Lutyens' New Delhi.",
           "wikipedia": "https://en.wikipedia.org/wiki/India_Gate",
-          "image": "assets/landmarks/india-gate.jpg"
+          "image": "assets/landmarks/india-gate.jpg",
+          "iconicIcon": "assets/icons/india-gate.svg"
         }
       ],
       "coverImage": "assets/covers/state-delhi.jpg"
@@ -1354,7 +1358,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Minicoy_Island",
           "image": "assets/landmarks/minicoy-lighthouse.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-lakshadweep.jpg"
     },
     {
       "id": "madhya-pradesh",
@@ -1395,7 +1400,8 @@
           "unescoYear": 1989,
           "description": "Oldest surviving stone Buddhist stupa ensemble in India, originally commissioned by Emperor Ashoka.",
           "wikipedia": "https://en.wikipedia.org/wiki/Sanchi",
-          "image": "assets/landmarks/great-stupa-at-sanchi.jpg"
+          "image": "assets/landmarks/great-stupa-at-sanchi.jpg",
+          "iconicIcon": "assets/icons/sanchi-stupa.svg"
         },
         {
           "name": "Khajuraho Group of Monuments",
@@ -1539,7 +1545,8 @@
           "cityId": "mumbai",
           "description": "Basalt triumphal arch overlooking the Arabian Sea built in 1924 to commemorate the 1911 royal visit.",
           "wikipedia": "https://en.wikipedia.org/wiki/Gateway_of_India",
-          "image": "assets/landmarks/gateway-of-india.jpg"
+          "image": "assets/landmarks/gateway-of-india.jpg",
+          "iconicIcon": "assets/icons/gateway-of-india.svg"
         }
       ],
       "coverImage": "assets/covers/state-maharashtra.jpg"
@@ -1596,7 +1603,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Kangla_Fort",
           "image": "assets/landmarks/kangla-fort.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-manipur.jpg"
     },
     {
       "id": "meghalaya",
@@ -1711,7 +1719,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Vantawng_Falls",
           "image": "assets/landmarks/vantawng-falls.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-mizoram.jpg"
     },
     {
       "id": "nagaland",
@@ -1768,7 +1777,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Dz%C3%BCkou_Valley",
           "image": "assets/landmarks/dzukou-valley.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-nagaland.jpg"
     },
     {
       "id": "odisha",
@@ -1808,7 +1818,8 @@
           "unescoYear": 1984,
           "description": "Thirteenth-century sandstone Sun Temple shaped as a colossal 24-wheel stone chariot drawn by seven horses.",
           "wikipedia": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
-          "image": "assets/landmarks/sun-temple-konark.jpg"
+          "image": "assets/landmarks/sun-temple-konark.jpg",
+          "iconicIcon": "assets/icons/konark-sun-temple.svg"
         },
         {
           "name": "Konark Sun Temple",
@@ -1817,7 +1828,8 @@
           "lon": 86.0945,
           "description": "Thirteenth-century sandstone Sun Temple shaped as a colossal 24-wheel stone chariot drawn by seven horses.",
           "wikipedia": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
-          "image": "assets/landmarks/sun-temple-konark.jpg"
+          "image": "assets/landmarks/sun-temple-konark.jpg",
+          "iconicIcon": "assets/icons/konark-sun-temple.svg"
         },
         {
           "name": "Jagannath Temple",
@@ -1837,7 +1849,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Chilika_Lake",
           "image": "assets/landmarks/chilika-lake.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-odisha.jpg"
     },
     {
       "id": "puducherry",
@@ -1927,7 +1940,8 @@
           "cityId": "amritsar",
           "description": "Holiest shrine of Sikhism, floating within the reflective Amrit Sarovar tank and running the world's largest community kitchen.",
           "wikipedia": "https://en.wikipedia.org/wiki/Golden_Temple",
-          "image": "assets/landmarks/golden-temple-harmandir-sahib.jpg"
+          "image": "assets/landmarks/golden-temple-harmandir-sahib.jpg",
+          "iconicIcon": "assets/icons/golden-temple.svg"
         },
         {
           "name": "Jallianwala Bagh",
@@ -2053,7 +2067,8 @@
           "cityId": "jaipur",
           "description": "Honeycombed five-story pink sandstone palace facade pierced by 953 breeze-catching jharokha windows.",
           "wikipedia": "https://en.wikipedia.org/wiki/Hawa_Mahal",
-          "image": "assets/landmarks/hawa-mahal.jpg"
+          "image": "assets/landmarks/hawa-mahal.jpg",
+          "iconicIcon": "assets/icons/hawa-mahal.svg"
         },
         {
           "name": "Mehrangarh Fort",
@@ -2140,7 +2155,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Lake_Tsomgo",
           "image": "assets/landmarks/tsomgo-lake.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-sikkim.jpg"
     },
     {
       "id": "tamil-nadu",
@@ -2182,7 +2198,8 @@
           "unescoYear": 1987,
           "description": "Monumental 11th–12th century Dravidian temples led by Thanjavur's soaring granite Brihadeeswarar shrine.",
           "wikipedia": "https://en.wikipedia.org/wiki/Great_Living_Chola_Temples",
-          "image": "assets/landmarks/great-living-chola-temples-brihadeeswarar.jpg"
+          "image": "assets/landmarks/great-living-chola-temples-brihadeeswarar.jpg",
+          "iconicIcon": "assets/icons/temple-gopuram.svg"
         },
         {
           "name": "Group of Monuments at Mahabalipuram",
@@ -2214,7 +2231,8 @@
           "cityId": "madurai",
           "description": "Radiant historic temple complex in Madurai crowned by fourteen towering polychrome gopuram gateways.",
           "wikipedia": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
-          "image": "assets/landmarks/meenakshi-amman-temple.jpg"
+          "image": "assets/landmarks/meenakshi-amman-temple.jpg",
+          "iconicIcon": "assets/icons/temple-gopuram.svg"
         },
         {
           "name": "Brihadeeswarar Temple",
@@ -2223,7 +2241,8 @@
           "lon": 79.1318,
           "description": "Notable landmark (Brihadeeswarar Temple) in India.",
           "wikipedia": "https://en.wikipedia.org/wiki/Brihadeeswarar_Temple",
-          "image": "assets/landmarks/brihadeeswarar-temple.jpg"
+          "image": "assets/landmarks/brihadeeswarar-temple.jpg",
+          "iconicIcon": "assets/icons/temple-gopuram.svg"
         },
         {
           "name": "Shore Temple",
@@ -2283,7 +2302,8 @@
           "cityId": "hyderabad",
           "description": "Iconic 1591 four-minaret granite landmark anchoring Hyderabad's bustling Old City pearl and bangle bazaars.",
           "wikipedia": "https://en.wikipedia.org/wiki/Charminar",
-          "image": "assets/landmarks/charminar.jpg"
+          "image": "assets/landmarks/charminar.jpg",
+          "iconicIcon": "assets/icons/charminar.svg"
         },
         {
           "name": "Golconda Fort",
@@ -2295,7 +2315,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Golconda",
           "image": "assets/landmarks/golconda-fort.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-telangana.jpg"
     },
     {
       "id": "tripura",
@@ -2357,7 +2378,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Unakoti",
           "image": "assets/landmarks/unakoti-rock-carvings.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-tripura.jpg"
     },
     {
       "id": "uttar-pradesh",
@@ -2405,7 +2427,8 @@
           "cityId": "agra",
           "description": "Shah Jahan's iconic ivory-white marble mausoleum on the Yamuna, crowning achievement of Mughal architecture.",
           "wikipedia": "https://en.wikipedia.org/wiki/Taj_Mahal",
-          "image": "assets/landmarks/taj-mahal.jpg"
+          "image": "assets/landmarks/taj-mahal.jpg",
+          "iconicIcon": "assets/icons/taj-mahal.svg"
         },
         {
           "name": "Agra Fort",
@@ -2450,7 +2473,8 @@
           "description": "Monumental 18th-century Lucknow hall featuring an unsupported arched ceiling and labyrinthine Bhulbhulaiya passages.",
           "wikipedia": "https://en.wikipedia.org/wiki/Bara_Imambara"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-uttar-pradesh.jpg"
     },
     {
       "id": "uttarakhand",
@@ -2597,7 +2621,8 @@
           "cityId": "kolkata",
           "description": "Massive balanced cantilever steel bridge spanning the Hooghly River, a defining icon of Kolkata.",
           "wikipedia": "https://en.wikipedia.org/wiki/Howrah_Bridge",
-          "image": "assets/landmarks/howrah-bridge.jpg"
+          "image": "assets/landmarks/howrah-bridge.jpg",
+          "iconicIcon": "assets/icons/howrah-bridge.svg"
         },
         {
           "name": "Sundarbans Mangroves",
@@ -2650,7 +2675,8 @@
           "lon": 77.241,
           "description": "Red sandstone imperial citadel built by Shah Jahan in 1648, anchoring Old Delhi's Mughal street grid.",
           "wikipedia": "https://en.wikipedia.org/wiki/Red_Fort",
-          "image": "assets/landmarks/red-fort-complex.jpg"
+          "image": "assets/landmarks/red-fort-complex.jpg",
+          "iconicIcon": "assets/icons/red-fort.svg"
         },
         {
           "name": "Humayun's Tomb",
@@ -2666,9 +2692,11 @@
           "lon": 77.1855,
           "description": "Soaring 72.5-meter fluted sandstone victory tower begun in 1199, surrounded by early Sultanate monuments.",
           "wikipedia": "https://en.wikipedia.org/wiki/Qutb_Minar",
-          "image": "assets/landmarks/qutub-minar-monuments.jpg"
+          "image": "assets/landmarks/qutub-minar-monuments.jpg",
+          "iconicIcon": "assets/icons/qutub-minar.svg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-delhi.jpg"
     },
     {
       "id": "mumbai",
@@ -2704,7 +2732,8 @@
           "lon": 72.8347,
           "description": "Basalt triumphal arch overlooking the Arabian Sea built in 1924 to commemorate the 1911 royal visit.",
           "wikipedia": "https://en.wikipedia.org/wiki/Gateway_of_India",
-          "image": "assets/landmarks/gateway-of-india.jpg"
+          "image": "assets/landmarks/gateway-of-india.jpg",
+          "iconicIcon": "assets/icons/gateway-of-india.svg"
         },
         {
           "name": "Chhatrapati Shivaji Maharaj Terminus",
@@ -2863,9 +2892,11 @@
           "lon": 88.3468,
           "description": "Massive balanced cantilever steel bridge spanning the Hooghly River, a defining icon of Kolkata.",
           "wikipedia": "https://en.wikipedia.org/wiki/Howrah_Bridge",
-          "image": "assets/landmarks/howrah-bridge.jpg"
+          "image": "assets/landmarks/howrah-bridge.jpg",
+          "iconicIcon": "assets/icons/howrah-bridge.svg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-kolkata.jpg"
     },
     {
       "id": "hyderabad",
@@ -2901,7 +2932,8 @@
           "lon": 78.4747,
           "description": "Iconic 1591 four-minaret granite landmark anchoring Hyderabad's bustling Old City pearl and bangle bazaars.",
           "wikipedia": "https://en.wikipedia.org/wiki/Charminar",
-          "image": "assets/landmarks/charminar.jpg"
+          "image": "assets/landmarks/charminar.jpg",
+          "iconicIcon": "assets/icons/charminar.svg"
         },
         {
           "name": "Golconda Fort",
@@ -2911,7 +2943,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Golconda",
           "image": "assets/landmarks/golconda-fort.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-hyderabad.jpg"
     },
     {
       "id": "pune",
@@ -2957,7 +2990,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Aga_Khan_Palace",
           "image": "assets/landmarks/aga-khan-palace.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-pune.jpg"
     },
     {
       "id": "ahmedabad",
@@ -3004,7 +3038,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Adalaj_Stepwell",
           "image": "assets/landmarks/adalaj-stepwell.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-ahmedabad.jpg"
     },
     {
       "id": "jaipur",
@@ -3042,7 +3077,8 @@
           "lon": 75.8267,
           "description": "Honeycombed five-story pink sandstone palace facade pierced by 953 breeze-catching jharokha windows.",
           "wikipedia": "https://en.wikipedia.org/wiki/Hawa_Mahal",
-          "image": "assets/landmarks/hawa-mahal.jpg"
+          "image": "assets/landmarks/hawa-mahal.jpg",
+          "iconicIcon": "assets/icons/hawa-mahal.svg"
         },
         {
           "name": "Amber Fort",
@@ -3060,7 +3096,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur",
           "image": "assets/landmarks/jantar-mantar-jaipur.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-jaipur.jpg"
     },
     {
       "id": "lucknow",
@@ -3108,7 +3145,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Rumi_Darwaza",
           "image": "assets/landmarks/rumi-darwaza.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-lucknow.jpg"
     },
     {
       "id": "varanasi",
@@ -3157,7 +3195,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Sarnath",
           "image": "assets/landmarks/sarnath-dhamek-stupa.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-varanasi.jpg"
     },
     {
       "id": "agra",
@@ -3195,7 +3234,8 @@
           "lon": 78.0421,
           "description": "Shah Jahan's iconic ivory-white marble mausoleum on the Yamuna, crowning achievement of Mughal architecture.",
           "wikipedia": "https://en.wikipedia.org/wiki/Taj_Mahal",
-          "image": "assets/landmarks/taj-mahal.jpg"
+          "image": "assets/landmarks/taj-mahal.jpg",
+          "iconicIcon": "assets/icons/taj-mahal.svg"
         },
         {
           "name": "Agra Fort",
@@ -3205,7 +3245,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Agra_Fort",
           "image": "assets/landmarks/agra-fort.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-agra.jpg"
     },
     {
       "id": "chandigarh",
@@ -3295,7 +3336,8 @@
           "lon": 74.8765,
           "description": "Holiest shrine of Sikhism, floating within the reflective Amrit Sarovar tank and running the world's largest community kitchen.",
           "wikipedia": "https://en.wikipedia.org/wiki/Golden_Temple",
-          "image": "assets/landmarks/golden-temple-harmandir-sahib.jpg"
+          "image": "assets/landmarks/golden-temple-harmandir-sahib.jpg",
+          "iconicIcon": "assets/icons/golden-temple.svg"
         },
         {
           "name": "Partition Museum",
@@ -3402,7 +3444,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Shanti_Stupa,_Ladakh",
           "image": "assets/landmarks/shanti-stupa.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-leh.jpg"
     },
     {
       "id": "shimla",
@@ -3441,7 +3484,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
           "image": "assets/landmarks/the-ridge-christ-church.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-shimla.jpg"
     },
     {
       "id": "dehradun",
@@ -3469,7 +3513,8 @@
       "summary": [
         "Dehradun is a Tier 2 city in Uttarakhand (North India), located at 30.32°N, 78.03°E.",
         "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-dehradun.jpg"
     },
     {
       "id": "patna",
@@ -3510,7 +3555,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Golghar",
           "image": "assets/landmarks/golghar.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-patna.jpg"
     },
     {
       "id": "ranchi",
@@ -3550,7 +3596,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Hundru_Falls",
           "image": "assets/landmarks/hundru-falls.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-ranchi.jpg"
     },
     {
       "id": "bhubaneswar",
@@ -3578,7 +3625,8 @@
       "summary": [
         "Bhubaneswar is a Tier 2 city in Odisha (East India), located at 20.30°N, 85.82°E.",
         "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
-      ]
+      ],
+      "coverImage": "assets/covers/city-bhubaneswar.jpg"
     },
     {
       "id": "guwahati",
@@ -3617,7 +3665,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
           "image": "assets/landmarks/kamakhya-temple.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/city-guwahati.jpg"
     },
     {
       "id": "shillong",
@@ -4237,7 +4286,8 @@
           "lon": 78.1193,
           "description": "Radiant historic temple complex in Madurai crowned by fourteen towering polychrome gopuram gateways.",
           "wikipedia": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
-          "image": "assets/landmarks/meenakshi-amman-temple.jpg"
+          "image": "assets/landmarks/meenakshi-amman-temple.jpg",
+          "iconicIcon": "assets/icons/temple-gopuram.svg"
         },
         {
           "name": "Thirumalai Nayakkar Mahal",
@@ -5079,7 +5129,8 @@
       "summary": [
         "Ancient Chola capital famed for the UNESCO Brihadeeswarar Temple, classical Carnatic music, and bronze sculpture.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-thanjavur.jpg"
     },
     {
       "id": "kanchipuram",
@@ -5107,7 +5158,8 @@
       "summary": [
         "Historic Pallava capital known as the 'City of a Thousand Temples' and renowned for handwoven Kanjeevaram silk sarees.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kanchipuram.jpg"
     },
     {
       "id": "gwalior",
@@ -5137,7 +5189,8 @@
       "summary": [
         "Historic fortress city in northern Madhya Pradesh, anchored by the monumental hilltop Gwalior Fort and classical music gharana.",
         "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
-      ]
+      ],
+      "coverImage": "assets/covers/city-gwalior.jpg"
     },
     {
       "id": "orchha",
@@ -5167,7 +5220,8 @@
       "summary": [
         "Former Bundela royal capital set along the Betwa River, famous for palaces, chhatri cenotaphs, and murals.",
         "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
-      ]
+      ],
+      "coverImage": "assets/covers/city-orchha.jpg"
     },
     {
       "id": "ujjain",
@@ -5198,7 +5252,8 @@
       "summary": [
         "Ancient pilgrimage and astronomical center on the Shipra River, home to Mahakaleshwar Jyotirlinga and Kumbh Mela.",
         "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
-      ]
+      ],
+      "coverImage": "assets/covers/city-ujjain.jpg"
     },
     {
       "id": "bikaner",
@@ -5228,7 +5283,8 @@
       "summary": [
         "Desert princely city famed for Junagarh Fort, painted havelis, camel heritage, and savory Bikaneri bhujia.",
         "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
-      ]
+      ],
+      "coverImage": "assets/covers/city-bikaner.jpg"
     },
     {
       "id": "ajmer",
@@ -5258,7 +5314,8 @@
       "summary": [
         "Historic Aravalli city housing the revered Sufi shrine of Khwaja Moinuddin Chishti (Ajmer Sharif Dargah).",
         "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
-      ]
+      ],
+      "coverImage": "assets/covers/city-ajmer.jpg"
     },
     {
       "id": "pushkar",
@@ -5288,7 +5345,8 @@
       "summary": [
         "Sacred lake town surrounded by 52 ghats, one of India's few Brahma temples, and an iconic annual camel fair.",
         "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
-      ]
+      ],
+      "coverImage": "assets/covers/city-pushkar.jpg"
     },
     {
       "id": "puri",
@@ -5377,7 +5435,8 @@
       "summary": [
         "Ancient monastic and university center (5th–12th century CE) that attracted scholars from across Asia.",
         "Set across the fertile Gangetic plain in eastern India, Bihar was the cradle of ancient empires including the Maurya and Gupta dynasties. Both Buddhism and Jainism took deep root here, making it a global pilgrimage corridor."
-      ]
+      ],
+      "coverImage": "assets/covers/city-nalanda.jpg"
     },
     {
       "id": "dwarka",
@@ -5405,7 +5464,8 @@
       "summary": [
         "Ancient coastal pilgrimage town at the western tip of Gujarat's Kathiawar peninsula, part of the Char Dham.",
         "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-dwarka.jpg"
     },
     {
       "id": "somnath",
@@ -5433,7 +5493,8 @@
       "summary": [
         "Revered Arabian Sea shrine site marking the first of the twelve sacred Jyotirlinga temples.",
         "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-somnath.jpg"
     },
     {
       "id": "bhuj",
@@ -5461,7 +5522,8 @@
       "summary": [
         "Historic gateway to the Rann of Kutch, celebrated for palaces, mirror-work embroidery, and craft villages.",
         "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-bhuj.jpg"
     },
     {
       "id": "rameswaram",
@@ -5489,7 +5551,8 @@
       "summary": [
         "Sacred island pilgrimage town linked to mainland India by the iconic Pamban sea bridge.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-rameswaram.jpg"
     },
     {
       "id": "kanyakumari",
@@ -5517,7 +5580,8 @@
       "summary": [
         "Mainland India's southernmost tip where the Arabian Sea, Bay of Bengal, and Indian Ocean meet.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kanyakumari.jpg"
     },
     {
       "id": "sanchi",
@@ -5547,7 +5611,8 @@
       "summary": [
         "Hilltop heritage town preserving India's oldest stone Buddhist stupa ensemble, commissioned by Emperor Ashoka.",
         "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
-      ]
+      ],
+      "coverImage": "assets/covers/city-sanchi.jpg"
     },
     {
       "id": "jhansi",
@@ -5578,7 +5643,8 @@
       "summary": [
         "Historic Bundelkhand stronghold closely tied to Rani Lakshmibai and India's 1857 uprising.",
         "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
-      ]
+      ],
+      "coverImage": "assets/covers/city-jhansi.jpg"
     },
     {
       "id": "panipat",
@@ -5607,7 +5673,8 @@
       "summary": [
         "Famed site of three decisive battles in Indian history and today a major textile weaving hub.",
         "Wrapping around three sides of Delhi, Haryana lies across the historic plains of the Indo-Gangetic divide. Sites such as Kurukshetra and Rakhigarhi tie the state to both ancient epics and the Indus Valley Civilization."
-      ]
+      ],
+      "coverImage": "assets/covers/city-panipat.jpg"
     },
     {
       "id": "hisar",
@@ -5664,7 +5731,8 @@
       "summary": [
         "Former royal Sikh princely capital noted for Qila Mubarak, distinctive cuisine, and classical music traditions.",
         "Named for the five rivers of the Indus system, Punjab occupies a flat, extraordinarily fertile alluvial plain in northwestern India. It is the spiritual heartland of Sikhism and an agricultural powerhouse."
-      ]
+      ],
+      "coverImage": "assets/covers/city-patiala.jpg"
     },
     {
       "id": "mahabalipuram",
@@ -5692,7 +5760,8 @@
       "summary": [
         "UNESCO Pallava coastal town famed for 7th-century rock-cut rathas, cave temples, and the granite Shore Temple.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-mahabalipuram.jpg"
     },
     {
       "id": "kanpur",
@@ -5723,7 +5792,8 @@
       "summary": [
         "Major industrial and commercial center on the Ganga, historically renowned for leather and textile manufacturing.",
         "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kanpur.jpg"
     },
     {
       "id": "prayagraj",
@@ -5755,7 +5825,8 @@
       "summary": [
         "Historic city at the sacred confluence (Triveni Sangam) of the Ganga and Yamuna, host of the Maha Kumbh Mela.",
         "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
-      ]
+      ],
+      "coverImage": "assets/covers/city-prayagraj.jpg"
     },
     {
       "id": "ludhiana",
@@ -5783,7 +5854,8 @@
       "summary": [
         "Punjab's largest city and an industrial powerhouse famous for woolens, hosiery, and bicycle manufacturing.",
         "Named for the five rivers of the Indus system, Punjab occupies a flat, extraordinarily fertile alluvial plain in northwestern India. It is the spiritual heartland of Sikhism and an agricultural powerhouse."
-      ]
+      ],
+      "coverImage": "assets/covers/city-ludhiana.jpg"
     },
     {
       "id": "jalandhar",
@@ -5811,7 +5883,8 @@
       "summary": [
         "Major Doaba region commercial city known globally for sports goods manufacturing and vibrant Punjabi culture.",
         "Named for the five rivers of the Indus system, Punjab occupies a flat, extraordinarily fertile alluvial plain in northwestern India. It is the spiritual heartland of Sikhism and an agricultural powerhouse."
-      ]
+      ],
+      "coverImage": "assets/covers/city-jalandhar.jpg"
     },
     {
       "id": "jamshedpur",
@@ -5843,7 +5916,8 @@
       "summary": [
         "India's first planned industrial city, founded around Tata Steel and known for wide green avenues and parks.",
         "Situated on the forested Chota Nagpur Plateau in eastern India, Jharkhand—literally 'Land of Forests'—contains rich mineral reserves, rolling hills, waterfalls, and deep Sal forests."
-      ]
+      ],
+      "coverImage": "assets/covers/city-jamshedpur.jpg"
     },
     {
       "id": "dhanbad",
@@ -5874,7 +5948,8 @@
       "summary": [
         "Major eastern mining, railway, and engineering center anchored by the Jharia coalfields.",
         "Situated on the forested Chota Nagpur Plateau in eastern India, Jharkhand—literally 'Land of Forests'—contains rich mineral reserves, rolling hills, waterfalls, and deep Sal forests."
-      ]
+      ],
+      "coverImage": "assets/covers/city-dhanbad.jpg"
     },
     {
       "id": "nashik",
@@ -5902,7 +5977,8 @@
       "summary": [
         "Historic Godavari river city known as India's wine capital, Kumbh Mela host, and gateway to Trimbakeshwar.",
         "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
-      ]
+      ],
+      "coverImage": "assets/covers/city-nashik.jpg"
     },
     {
       "id": "warangal",
@@ -5930,7 +6006,8 @@
       "summary": [
         "Historic Kakatiya capital celebrated for Warangal Fort, the Thousand Pillar Temple, and stone gateways.",
         "Formed as India's youngest state in 2014, Telangana sits across the rocky, semi-arid Deccan Plateau. Historic forts, granite hills, and step-terraced lakes characterize its interior landscape."
-      ]
+      ],
+      "coverImage": "assets/covers/city-warangal.jpg"
     },
     {
       "id": "tirupati",
@@ -5958,7 +6035,8 @@
       "summary": [
         "Major Rayalaseema pilgrimage and urban hub at the foot of the sacred seven hills of Tirumala.",
         "Stretching along India's southeastern Bay of Bengal coast, Andhra Pradesh blends fertile river deltas of the Krishna and Godavari with the rugged Eastern Ghats. It is the heartland of Telugu literature, Kuchipudi classical dance, and vibrant spicy coastal cuisine."
-      ]
+      ],
+      "coverImage": "assets/covers/city-tirupati.jpg"
     },
     {
       "id": "guntur",
@@ -5986,7 +6064,8 @@
       "summary": [
         "Coastal Andhra agricultural hub famous worldwide for Guntur chillies and proximity to ancient Amaravati.",
         "Stretching along India's southeastern Bay of Bengal coast, Andhra Pradesh blends fertile river deltas of the Krishna and Godavari with the rugged Eastern Ghats. It is the heartland of Telugu literature, Kuchipudi classical dance, and vibrant spicy coastal cuisine."
-      ]
+      ],
+      "coverImage": "assets/covers/city-guntur.jpg"
     },
     {
       "id": "tiruchirappalli",
@@ -6015,7 +6094,8 @@
       "summary": [
         "Strategic Kaveri delta city crowned by the dramatic Rockfort Temple and the vast Srirangam shrine.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-tiruchirappalli.jpg"
     },
     {
       "id": "salem",
@@ -6071,7 +6151,8 @@
       "summary": [
         "Historic Palar valley city famed for the 16th-century granite Vellore Fort and premier medical institutions.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-vellore.jpg"
     },
     {
       "id": "jabalpur",
@@ -6101,7 +6182,8 @@
       "summary": [
         "Major Narmada valley hub celebrated for the dramatic white Marble Rocks and Dhuandhar Falls at Bhedaghat.",
         "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
-      ]
+      ],
+      "coverImage": "assets/covers/city-jabalpur.jpg"
     },
     {
       "id": "kota",
@@ -6159,7 +6241,8 @@
       "summary": [
         "Major Saurashtra industrial and engineering hub with deep ties to Mahatma Gandhi's early years.",
         "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-rajkot.jpg"
     },
     {
       "id": "bhavnagar",
@@ -6187,7 +6270,8 @@
       "summary": [
         "Historic Gulf of Khambhat port city and cultural center of southeastern Saurashtra.",
         "Bordering the Arabian Sea with India's longest state coastline, Gujarat spans the salt marshes of the Rann of Kutch, the dry forests of Gir, and prosperous merchant cities along the Sabarmati and Narmada rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-bhavnagar.jpg"
     },
     {
       "id": "cuttack",
@@ -6216,7 +6300,8 @@
       "summary": [
         "Odisha's former capital famed for intricate silver filigree (Tarakasi) craftsmanship and historic Barabati Fort.",
         "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
-      ]
+      ],
+      "coverImage": "assets/covers/city-cuttack.jpg"
     },
     {
       "id": "siliguri",
@@ -6246,7 +6331,8 @@
       "summary": [
         "Vital strategic corridor linking mainland India to Darjeeling, Sikkim, Bhutan, Nepal, and the Northeast.",
         "Stretching from the Himalayan tea hills of Darjeeling down through the fertile Hooghly-Ganga delta to the tidal mangrove forests of the Sundarbans, West Bengal encompasses extraordinary geographic contrast."
-      ]
+      ],
+      "coverImage": "assets/covers/city-siliguri.jpg"
     },
     {
       "id": "jammu",
@@ -6276,7 +6362,8 @@
       "summary": [
         "Winter capital of Jammu & Kashmir overlooking the Tawi River, gateway to Vaishno Devi and the Kashmir Valley.",
         "Celebrated for centuries for the alpine Vale of Kashmir, Jammu and Kashmir unites two distinct geographic zones: the sub-tropical plains and foothills of Jammu, and the snow-ringed basin of Srinagar and the Jhelum River."
-      ]
+      ],
+      "coverImage": "assets/covers/city-jammu.jpg"
     },
     {
       "id": "belagavi",
@@ -6306,7 +6393,8 @@
       "summary": [
         "Lush Western Ghats foothill hub blending Kannada and Marathi cultures along the Karnataka–Maharashtra border.",
         "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
-      ]
+      ],
+      "coverImage": "assets/covers/city-belagavi.jpg"
     },
     {
       "id": "hubballi",
@@ -6336,7 +6424,8 @@
       "summary": [
         "Twin-city commercial and railway hub of northern Karnataka linking coastal, Deccan, and southern corridors.",
         "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
-      ]
+      ],
+      "coverImage": "assets/covers/city-hubballi.jpg"
     },
     {
       "id": "kolhapur",
@@ -6364,7 +6453,8 @@
       "summary": [
         "Historic Maratha royal city famed for Mahalaxmi Temple, handcrafted Kolhapuri chappals, and fiery cuisine.",
         "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kolhapur.jpg"
     },
     {
       "id": "kollam",
@@ -6392,7 +6482,8 @@
       "summary": [
         "Historic Malabar cashew and spice port marking the southern gateway to Kerala's backwaters.",
         "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kollam.jpg"
     },
     {
       "id": "thrissur",
@@ -6420,7 +6511,8 @@
       "summary": [
         "Cultural capital of Kerala, famed for the grand Vadakkunnathan Temple and spectacular Thrissur Pooram festival.",
         "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
-      ]
+      ],
+      "coverImage": "assets/covers/city-thrissur.jpg"
     },
     {
       "id": "bilaspur",
@@ -6480,7 +6572,8 @@
       "summary": [
         "Historic northern commercial city noted for zari embroidery, furniture craft, and major railway links.",
         "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
-      ]
+      ],
+      "coverImage": "assets/covers/city-bareilly.jpg"
     },
     {
       "id": "meerut",
@@ -6511,7 +6604,8 @@
       "summary": [
         "Major NCR-adjacent industrial city known for sports goods and as the spark point of the 1857 uprising.",
         "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
-      ]
+      ],
+      "coverImage": "assets/covers/city-meerut.jpg"
     },
     {
       "id": "aligarh",
@@ -6542,7 +6636,8 @@
       "summary": [
         "Historic educational and lock-making hub centered around Aligarh Muslim University.",
         "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
-      ]
+      ],
+      "coverImage": "assets/covers/city-aligarh.jpg"
     },
     {
       "id": "gorakhpur",
@@ -6573,7 +6668,8 @@
       "summary": [
         "Major eastern UP hub near the Nepal border, housing Gorakhnath Temple and the North Eastern Railway HQ.",
         "India's most populous state spans the sweeping alluvial plains of the Ganga and Yamuna rivers. It has been a focal point of Indian religion, philosophy, poetry, and political history for millennia."
-      ]
+      ],
+      "coverImage": "assets/covers/city-gorakhpur.jpg"
     },
     {
       "id": "erode",
@@ -6601,7 +6697,8 @@
       "summary": [
         "Key Kaveri River trade junction celebrated as one of South India's largest turmeric and textile markets.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-erode.jpg"
     },
     {
       "id": "mussoorie",
@@ -6630,7 +6727,8 @@
       "summary": [
         "Classic Garhwal Himalayan hill station overlooking the Doon Valley, famed for Mall Road, mist, and Kempty Falls.",
         "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-mussoorie.jpg"
     },
     {
       "id": "nainital",
@@ -6659,7 +6757,8 @@
       "summary": [
         "Charming Kumaon hill town wrapped around emerald Naini Lake amid forested Himalayan ridges.",
         "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-nainital.jpg"
     },
     {
       "id": "haridwar",
@@ -6689,7 +6788,8 @@
       "summary": [
         "Sacred foothill city where the Ganga enters the plains, renowned for evening Ganga Aarti at Har Ki Pauri.",
         "Rising from the Terai plains into the glaciers and soaring peaks of the Central Himalayas, Uttarakhand contains the headwaters of both the Ganga and Yamuna rivers."
-      ]
+      ],
+      "coverImage": "assets/covers/city-haridwar.jpg"
     },
     {
       "id": "manali",
@@ -6749,7 +6849,8 @@
       "summary": [
         "Hill town beneath the snowy Dhauladhar range, seat of the Dalai Lama and vibrant Tibetan exile community.",
         "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain."
-      ]
+      ],
+      "coverImage": "assets/covers/city-dharamshala.jpg"
     },
     {
       "id": "kaza",
@@ -6807,7 +6908,8 @@
       "summary": [
         "Rolling Western Ghats hill station carpeted in emerald tea plantations, misty peaks, and Eravikulam wildlife.",
         "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
-      ]
+      ],
+      "coverImage": "assets/covers/city-munnar.jpg"
     },
     {
       "id": "alappuzha",
@@ -6863,7 +6965,8 @@
       "summary": [
         "Classic Nilgiri hill station reached via the UNESCO rack-and-pinion mountain railway through tea estates.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-ooty.jpg"
     },
     {
       "id": "kodaikanal",
@@ -6891,7 +6994,8 @@
       "summary": [
         "Cool Palani Hills retreat centered on a star-shaped lake, shola forests, and dramatic cliffside viewpoints.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kodaikanal.jpg"
     },
     {
       "id": "madikeri",
@@ -6983,7 +7087,8 @@
       "summary": [
         "High-altitude Eastern Himalayan town crowned by India's largest Buddhist monastery and snowy mountain passes.",
         "India's easternmost state, nicknamed the 'Land of the Dawn-Lit Mountains,' rises from Brahmaputra foothills into snowbound Eastern Himalayan passes. More than twenty major tribes preserve distinct languages, weaving traditions, and harvest festivals."
-      ]
+      ],
+      "coverImage": "assets/covers/city-tawang.jpg"
     },
     {
       "id": "ziro",
@@ -7045,7 +7150,8 @@
       "summary": [
         "Rajasthan's sole hill station in the Aravalli Range, famed for Nakki Lake and intricate Dilwara Jain temples.",
         "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
-      ]
+      ],
+      "coverImage": "assets/covers/city-mount-abu.jpg"
     },
     {
       "id": "mahabaleshwar",
@@ -7073,7 +7179,8 @@
       "summary": [
         "Forested Western Ghats plateau retreat celebrated for dramatic cliff viewpoints and strawberry farms.",
         "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
-      ]
+      ],
+      "coverImage": "assets/covers/city-mahabaleshwar.jpg"
     },
     {
       "id": "lonavala",
@@ -7101,7 +7208,8 @@
       "summary": [
         "Monsoon-misty hill getaway between Mumbai and Pune known for chikki sweets, forts, and Karla Caves.",
         "Stretching from the Arabian Sea Konkan coast across the Sahyadri (Western Ghats) escarpment into the vast Deccan Plateau, Maharashtra is India's second-most populous state and a major engine of commerce, cinema, and industry."
-      ]
+      ],
+      "coverImage": "assets/covers/city-lonavala.jpg"
     },
     {
       "id": "pachmarhi",
@@ -7131,7 +7239,8 @@
       "summary": [
         "Central India's lush Satpura hill station filled with sandstone waterfalls, caves, and sal forests.",
         "Positioned in the geographical heart of India, Madhya Pradesh encompasses rolling Vindhya and Satpura ranges, the Narmada River valley, and some of the country's largest tiger reserves including Kanha and Bandhavgarh."
-      ]
+      ],
+      "coverImage": "assets/covers/city-pachmarhi.jpg"
     },
     {
       "id": "gulmarg",
@@ -7161,7 +7270,8 @@
       "summary": [
         "Alpine Kashmiri ski resort and summer meadow linked by one of the world's highest cable car gondolas.",
         "Celebrated for centuries for the alpine Vale of Kashmir, Jammu and Kashmir unites two distinct geographic zones: the sub-tropical plains and foothills of Jammu, and the snow-ringed basin of Srinagar and the Jhelum River."
-      ]
+      ],
+      "coverImage": "assets/covers/city-gulmarg.jpg"
     },
     {
       "id": "pahalgam",
@@ -7191,7 +7301,8 @@
       "summary": [
         "Scenic Lidder River valley town framed by pine slopes, glacial trails, and Amarnath pilgrimage routes.",
         "Celebrated for centuries for the alpine Vale of Kashmir, Jammu and Kashmir unites two distinct geographic zones: the sub-tropical plains and foothills of Jammu, and the snow-ringed basin of Srinagar and the Jhelum River."
-      ]
+      ],
+      "coverImage": "assets/covers/city-pahalgam.jpg"
     },
     {
       "id": "majuli",
@@ -7220,7 +7331,8 @@
       "summary": [
         "One of the world's largest river islands, celebrated for Neo-Vaishnavite satra monasteries and serene sunsets.",
         "Anchored by the sweeping Brahmaputra River valley, Assam is the gateway to Northeast India. Lush tea gardens, river islands like Majuli, and monsoon floodplains define its geography and agricultural rhythm."
-      ]
+      ],
+      "coverImage": "assets/covers/city-majuli.jpg"
     }
   ]
 }
