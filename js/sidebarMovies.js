@@ -28,6 +28,7 @@ export async function initSidebarMovies(app) {
 
   let genreFilter = 'all';
   let platformFilter = 'All';
+  let decadeFilter = 'all'; // 'all' | '1980' | '1990' | '2000' | '2010' | '2020'
   let density = 'list'; // 'list' | 'grid'
   let clusterMovieIds = null;
 
@@ -45,6 +46,11 @@ export async function initSidebarMovies(app) {
     return list.filter((m) => {
       if (genreFilter !== 'all' && !(m.genres || []).includes(genreFilter)) return false;
       if (platformFilter !== 'All' && !getPlatformsList(m).includes(platformFilter)) return false;
+      if (decadeFilter !== 'all') {
+        const y = Number(m.year);
+        const start = Number(decadeFilter);
+        if (!Number.isFinite(y) || y < start || y >= start + 10) return false;
+      }
       return true;
     });
   }
@@ -136,7 +142,7 @@ export async function initSidebarMovies(app) {
     // Live sync filtered movies to the Movies map layer
     app.emit('movies:filterChanged', {
       visibleIds: applyFilters(movies).map((m) => m.id),
-      isFiltered: genreFilter !== 'all' || platformFilter !== 'All',
+      isFiltered: genreFilter !== 'all' || platformFilter !== 'All' || decadeFilter !== 'all',
     });
 
     const densityToggle = el('div', { className: 'density-toggle', role: 'group', 'aria-label': 'Movie layout' },
@@ -184,6 +190,16 @@ export async function initSidebarMovies(app) {
       }, g))
     );
 
+    const decadeBar = el('div', { className: 'videos-filter-bar' },
+      ...[['all', 'All Years'], ['1980', '80s'], ['1990', '90s'], ['2000', '00s'], ['2010', '10s'], ['2020', '20s']].map(([val, lbl]) =>
+        el('button', {
+          type: 'button',
+          className: `section-toggle-chip${decadeFilter === val ? ' active' : ''}`,
+          onClick: () => { decadeFilter = val; render(); },
+        }, lbl)
+      )
+    );
+
     const platBar = el('div', { className: 'videos-filter-bar videos-tag-bar' },
       ...PLATFORM_OPTIONS.map((p) => el('button', {
         type: 'button',
@@ -194,6 +210,7 @@ export async function initSidebarMovies(app) {
 
     panel.replaceChildren(
       header,
+      decadeBar,
       genreBar,
       platBar,
       visible.length

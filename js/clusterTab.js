@@ -81,7 +81,9 @@ export async function initClusterTab(app) {
           className: 'cluster-card',
           onClick: () => app.emit('sidebar:openTab', { tab: 'movies', clusterMovieIds: [m.id] }),
         },
-          el('div', { className: 'cluster-card-fallback' }, '🎬'),
+          m.coverImage
+            ? el('img', { className: 'cluster-card-img', src: m.coverImage, alt: m.title, loading: 'lazy' })
+            : el('div', { className: 'cluster-card-fallback' }, '🎬'),
           el('div', { className: 'cluster-card-body' },
             el('span', { className: 'video-tag' }, `Movie · ${m.year || ''}`),
             el('strong', { className: 'cluster-card-title' }, m.title)

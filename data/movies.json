@@ -5,16 +5,31 @@
     "year": 2008,
     "language": "English / Hindi",
     "rating": "8.0/10",
-    "actors": ["Dev Patel", "Freida Pinto", "Anil Kapoor"],
-    "genres": ["Drama", "Crime"],
+    "actors": [
+      "Dev Patel",
+      "Freida Pinto",
+      "Anil Kapoor"
+    ],
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
     "stateId": "maharashtra",
     "cityId": "mumbai",
     "locationLabel": "Mumbai",
-    "lat": 19.0760,
+    "lat": 19.076,
     "lon": 72.8777,
     "description": "A Mumbai teen from the Juhu slums reflects on the remarkable life events that helped him answer every question on India's Who Wants to Be a Millionaire.",
     "wikipedia": "https://en.wikipedia.org/wiki/Slumdog_Millionaire",
-    "platforms": { "us": ["HBO / Max"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "HBO / Max"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    },
+    "coverImage": "assets/movies/slumdog-millionaire-2008.jpg"
   },
   {
     "id": "lunchbox-2013",
@@ -22,16 +37,31 @@
     "year": 2013,
     "language": "Hindi",
     "rating": "7.8/10",
-    "actors": ["Irrfan Khan", "Nimrat Kaur", "Nawazuddin Siddiqui"],
-    "genres": ["Drama", "Romance"],
+    "actors": [
+      "Irrfan Khan",
+      "Nimrat Kaur",
+      "Nawazuddin Siddiqui"
+    ],
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
     "stateId": "maharashtra",
     "cityId": "mumbai",
     "locationLabel": "Mumbai",
-    "lat": 19.0550,
-    "lon": 72.8650,
+    "lat": 19.055,
+    "lon": 72.865,
     "description": "A rare misdelivery in Mumbai's famous dabbawala lunch system sparks an unexpected epistolary friendship between a lonely housewife and an aging clerk.",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Lunchbox",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/lunchbox-2013.jpg"
   },
   {
     "id": "all-we-imagine-as-light-2024",
@@ -39,8 +69,14 @@
     "year": 2024,
     "language": "Malayalam / Hindi",
     "rating": "7.6/10",
-    "actors": ["Kani Kusruti", "Divya Prabha", "Chhaya Kadam"],
-    "genres": ["Drama"],
+    "actors": [
+      "Kani Kusruti",
+      "Divya Prabha",
+      "Chhaya Kadam"
+    ],
+    "genres": [
+      "Drama"
+    ],
     "stateId": "maharashtra",
     "cityId": "mumbai",
     "locationLabel": "Mumbai / Ratnagiri",
@@ -48,7 +84,16 @@
     "lon": 72.8478,
     "description": "Cannes Grand Prix winner following two migrant nurses navigating friendship, longing, and city life in monsoon-soaked Mumbai.",
     "wikipedia": "https://en.wikipedia.org/wiki/All_We_Imagine_as_Light",
-    "platforms": { "us": ["New Theatre Release", "Apple"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "New Theatre Release",
+        "Apple"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    },
+    "coverImage": "assets/movies/all-we-imagine-as-light-2024.jpg"
   },
   {
     "id": "tumbbad-2018",
@@ -56,16 +101,30 @@
     "year": 2018,
     "language": "Marathi / Hindi",
     "rating": "8.2/10",
-    "actors": ["Sohum Shah", "Jyoti Malshe"],
-    "genres": ["Horror", "Fantasy"],
+    "actors": [
+      "Sohum Shah",
+      "Jyoti Malshe"
+    ],
+    "genres": [
+      "Horror",
+      "Fantasy"
+    ],
     "stateId": "maharashtra",
     "cityId": null,
     "locationLabel": "Konkan, Maharashtra",
-    "lat": 18.2300,
-    "lon": 73.2100,
+    "lat": 18.23,
+    "lon": 73.21,
     "description": "Atmospheric folk-horror fable set across a rain-drenched ancestral mansion in rural Maharashtra, exploring greed and myth.",
     "wikipedia": "https://en.wikipedia.org/wiki/Tumbbad",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/tumbbad-2018.jpg"
   },
   {
     "id": "rrr-2022",
@@ -73,16 +132,32 @@
     "year": 2022,
     "language": "Telugu",
     "rating": "7.8/10",
-    "actors": ["N. T. Rama Rao Jr.", "Ram Charan", "Alia Bhatt"],
-    "genres": ["Action", "Historical", "Drama"],
+    "actors": [
+      "N. T. Rama Rao Jr.",
+      "Ram Charan",
+      "Alia Bhatt"
+    ],
+    "genres": [
+      "Action",
+      "Historical",
+      "Drama"
+    ],
     "stateId": "telangana",
     "cityId": "hyderabad",
     "locationLabel": "Hyderabad / 1920s India",
-    "lat": 17.3850,
+    "lat": 17.385,
     "lon": 78.4867,
     "description": "High-octane fictionalized epic imagining the friendship of two real 1920s revolutionaries battling British colonial rule.",
     "wikipedia": "https://en.wikipedia.org/wiki/RRR",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/rrr-2022.jpg"
   },
   {
     "id": "masaan-2015",
@@ -90,8 +165,14 @@
     "year": 2015,
     "language": "Hindi",
     "rating": "8.1/10",
-    "actors": ["Vicky Kaushal", "Richa Chadha", "Sanjay Mishra"],
-    "genres": ["Drama"],
+    "actors": [
+      "Vicky Kaushal",
+      "Richa Chadha",
+      "Sanjay Mishra"
+    ],
+    "genres": [
+      "Drama"
+    ],
     "stateId": "uttar-pradesh",
     "cityId": "varanasi",
     "locationLabel": "Varanasi",
@@ -99,7 +180,15 @@
     "lon": 82.9739,
     "description": "Two interwoven stories of grief, love, and caste along the timeless ghats of Varanasi.",
     "wikipedia": "https://en.wikipedia.org/wiki/Masaan",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/masaan-2015.jpg"
   },
   {
     "id": "lapataa-ladies-2023",
@@ -107,8 +196,15 @@
     "year": 2023,
     "language": "Hindi",
     "rating": "8.4/10",
-    "actors": ["Nitanshi Goel", "Pratibha Ranta", "Sparsh Shrivastava"],
-    "genres": ["Comedy", "Drama"],
+    "actors": [
+      "Nitanshi Goel",
+      "Pratibha Ranta",
+      "Sparsh Shrivastava"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "stateId": "madhya-pradesh",
     "cityId": "bhopal",
     "locationLabel": "Rural Madhya Pradesh",
@@ -116,7 +212,15 @@
     "lon": 77.4126,
     "description": "Warm, witty satire about two newlywed brides accidentally swapped on a crowded rural train in 2001 central India.",
     "wikipedia": "https://en.wikipedia.org/wiki/Laapataa_Ladies",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/lapataa-ladies-2023.jpg"
   },
   {
     "id": "gangs-of-wasseypur-2012",
@@ -124,8 +228,15 @@
     "year": 2012,
     "language": "Hindi",
     "rating": "8.2/10",
-    "actors": ["Manoj Bajpayee", "Nawazuddin Siddiqui", "Richa Chadha"],
-    "genres": ["Crime", "Drama"],
+    "actors": [
+      "Manoj Bajpayee",
+      "Nawazuddin Siddiqui",
+      "Richa Chadha"
+    ],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
     "stateId": "jharkhand",
     "cityId": "dhanbad",
     "locationLabel": "Wasseypur, Dhanbad",
@@ -133,7 +244,15 @@
     "lon": 86.4304,
     "description": "Sprawling multi-generational crime saga chronicling coal-mafia rivalries in Dhanbad from the 1940s onward.",
     "wikipedia": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/gangs-of-wasseypur-2012.jpg"
   },
   {
     "id": "kumbalangi-nights-2019",
@@ -141,8 +260,15 @@
     "year": 2019,
     "language": "Malayalam",
     "rating": "8.5/10",
-    "actors": ["Fahadh Faasil", "Soubin Shahir", "Shane Nigam"],
-    "genres": ["Drama", "Comedy"],
+    "actors": [
+      "Fahadh Faasil",
+      "Soubin Shahir",
+      "Shane Nigam"
+    ],
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
     "stateId": "kerala",
     "cityId": "kochi",
     "locationLabel": "Kumbalangi, Kochi",
@@ -150,7 +276,15 @@
     "lon": 76.2836,
     "description": "Luminous portrait of four estranged brothers learning empathy and manhood amid Kerala's serene backwater island life.",
     "wikipedia": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/kumbalangi-nights-2019.jpg"
   },
   {
     "id": "drishyam-2013",
@@ -158,8 +292,14 @@
     "year": 2013,
     "language": "Malayalam",
     "rating": "8.4/10",
-    "actors": ["Mohanlal", "Meena"],
-    "genres": ["Thriller", "Drama"],
+    "actors": [
+      "Mohanlal",
+      "Meena"
+    ],
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
     "stateId": "kerala",
     "cityId": "munnar",
     "locationLabel": "Idukki Hills, Kerala",
@@ -167,7 +307,15 @@
     "lon": 77.1025,
     "description": "Gripping suspense drama about a film-loving cable operator in the misty Kerala hills protecting his family at all costs.",
     "wikipedia": "https://en.wikipedia.org/wiki/Drishyam_(2013_film)",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    },
+    "coverImage": "assets/movies/drishyam-2013.jpg"
   },
   {
     "id": "kantara-2022",
@@ -175,8 +323,15 @@
     "year": 2022,
     "language": "Kannada",
     "rating": "8.2/10",
-    "actors": ["Rishab Shetty", "Sapthami Gowda"],
-    "genres": ["Action", "Drama", "Fantasy"],
+    "actors": [
+      "Rishab Shetty",
+      "Sapthami Gowda"
+    ],
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
     "stateId": "karnataka",
     "cityId": "mangaluru",
     "locationLabel": "Coastal Karnataka",
@@ -184,7 +339,15 @@
     "lon": 74.6897,
     "description": "Visceral coastal Karnataka drama weaving forest land rights with the ancient Bhuta Kola spirit-worship tradition.",
     "wikipedia": "https://en.wikipedia.org/wiki/Kantara_(film)",
-    "platforms": { "us": ["Netflix"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/kantara-2022.jpg"
   },
   {
     "id": "super-deluxe-2019",
@@ -192,8 +355,16 @@
     "year": 2019,
     "language": "Tamil",
     "rating": "8.3/10",
-    "actors": ["Vijay Sethupathi", "Fahadh Faasil", "Samantha"],
-    "genres": ["Drama", "Thriller", "Comedy"],
+    "actors": [
+      "Vijay Sethupathi",
+      "Fahadh Faasil",
+      "Samantha"
+    ],
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Comedy"
+    ],
     "stateId": "tamil-nadu",
     "cityId": "chennai",
     "locationLabel": "Chennai",
@@ -201,7 +372,15 @@
     "lon": 80.2707,
     "description": "Genre-bending Chennai anthology colliding four wildly unpredictable stories of morality, grace, and chance over one day.",
     "wikipedia": "https://en.wikipedia.org/wiki/Super_Deluxe_(film)",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/super-deluxe-2019.jpg"
   },
   {
     "id": "vikram-vedha-2017",
@@ -209,16 +388,29 @@
     "year": 2017,
     "language": "Tamil",
     "rating": "8.2/10",
-    "actors": ["R. Madhavan", "Vijay Sethupathi"],
-    "genres": ["Crime", "Thriller"],
+    "actors": [
+      "R. Madhavan",
+      "Vijay Sethupathi"
+    ],
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
     "stateId": "tamil-nadu",
     "cityId": "chennai",
     "locationLabel": "North Chennai",
-    "lat": 13.1200,
-    "lon": 80.2850,
+    "lat": 13.12,
+    "lon": 80.285,
     "description": "Modern neo-noir retelling of the ancient Vikram-Betal folklore pitting a principled cop against a razor-sharp gangster.",
     "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Vedha",
-    "platforms": { "us": ["Unknown"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
   },
   {
     "id": "lion-2016",
@@ -226,8 +418,15 @@
     "year": 2016,
     "language": "English / Hindi",
     "rating": "8.0/10",
-    "actors": ["Dev Patel", "Sunny Pawar", "Nicole Kidman"],
-    "genres": ["Drama", "Biography"],
+    "actors": [
+      "Dev Patel",
+      "Sunny Pawar",
+      "Nicole Kidman"
+    ],
+    "genres": [
+      "Drama",
+      "Biography"
+    ],
     "stateId": "west-bengal",
     "cityId": "kolkata",
     "locationLabel": "Kolkata & Khandwa",
@@ -235,7 +434,15 @@
     "lon": 88.3639,
     "description": "True story of a young boy lost on a train from central India to Kolkata who uses Google Earth decades later to find home.",
     "wikipedia": "https://en.wikipedia.org/wiki/Lion_(2016_film)",
-    "platforms": { "us": ["Apple"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Apple"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/lion-2016.jpg"
   },
   {
     "id": "piku-2015",
@@ -243,8 +450,15 @@
     "year": 2015,
     "language": "Hindi",
     "rating": "7.6/10",
-    "actors": ["Deepika Padukone", "Amitabh Bachchan", "Irrfan Khan"],
-    "genres": ["Comedy", "Drama"],
+    "actors": [
+      "Deepika Padukone",
+      "Amitabh Bachchan",
+      "Irrfan Khan"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "stateId": "west-bengal",
     "cityId": "kolkata",
     "locationLabel": "Delhi → Kolkata",
@@ -252,7 +466,15 @@
     "lon": 88.3426,
     "description": "Endearing road-trip comedy-drama following an architect driving her eccentric aging father from Delhi back to his beloved Kolkata.",
     "wikipedia": "https://en.wikipedia.org/wiki/Piku",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    },
+    "coverImage": "assets/movies/piku-2015.jpg"
   },
   {
     "id": "darjeeling-limited-2007",
@@ -260,8 +482,15 @@
     "year": 2007,
     "language": "English",
     "rating": "7.2/10",
-    "actors": ["Owen Wilson", "Adrien Brody", "Jason Schwartzman"],
-    "genres": ["Comedy", "Drama"],
+    "actors": [
+      "Owen Wilson",
+      "Adrien Brody",
+      "Jason Schwartzman"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "stateId": "rajasthan",
     "cityId": "jodhpur",
     "locationLabel": "Jodhpur / Rajasthan",
@@ -269,7 +498,15 @@
     "lon": 73.0243,
     "description": "Wes Anderson's pastel rail journey following three estranged brothers attempting to reconnect across Rajasthan.",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Darjeeling_Limited",
-    "platforms": { "us": ["Apple"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Apple"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    },
+    "coverImage": "assets/movies/darjeeling-limited-2007.jpg"
   },
   {
     "id": "monsoon-wedding-2001",
@@ -277,16 +514,31 @@
     "year": 2001,
     "language": "Hindi / English / Punjabi",
     "rating": "7.3/10",
-    "actors": ["Naseeruddin Shah", "Lillete Dubey", "Shefali Shah"],
-    "genres": ["Drama", "Romance", "Comedy"],
+    "actors": [
+      "Naseeruddin Shah",
+      "Lillete Dubey",
+      "Shefali Shah"
+    ],
+    "genres": [
+      "Drama",
+      "Romance",
+      "Comedy"
+    ],
     "stateId": "delhi",
     "cityId": "delhi",
     "locationLabel": "New Delhi",
     "lat": 28.6139,
-    "lon": 77.2090,
+    "lon": 77.209,
     "description": "Vibrant, bittersweet family tapestry set across four days of preparations for a Punjabi wedding in monsoon Delhi.",
     "wikipedia": "https://en.wikipedia.org/wiki/Monsoon_Wedding",
-    "platforms": { "us": ["Apple"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Apple"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    }
   },
   {
     "id": "rang-de-basanti-2006",
@@ -294,16 +546,31 @@
     "year": 2006,
     "language": "Hindi",
     "rating": "8.1/10",
-    "actors": ["Aamir Khan", "Siddharth", "Soha Ali Khan"],
-    "genres": ["Drama", "Historical"],
+    "actors": [
+      "Aamir Khan",
+      "Siddharth",
+      "Soha Ali Khan"
+    ],
+    "genres": [
+      "Drama",
+      "Historical"
+    ],
     "stateId": "delhi",
     "cityId": "delhi",
     "locationLabel": "New Delhi / Punjab",
-    "lat": 28.6900,
-    "lon": 77.2100,
+    "lat": 28.69,
+    "lon": 77.21,
     "description": "Carefree Delhi university students cast in a documentary about 1920s freedom fighters awaken to civic responsibility.",
     "wikipedia": "https://en.wikipedia.org/wiki/Rang_De_Basanti",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/rang-de-basanti-2006.jpg"
   },
   {
     "id": "udta-punjab-2016",
@@ -311,16 +578,30 @@
     "year": 2016,
     "language": "Hindi / Punjabi",
     "rating": "7.7/10",
-    "actors": ["Shahid Kapoor", "Alia Bhatt", "Diljit Dosanjh"],
-    "genres": ["Crime", "Drama"],
+    "actors": [
+      "Shahid Kapoor",
+      "Alia Bhatt",
+      "Diljit Dosanjh"
+    ],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
     "stateId": "punjab",
     "cityId": "amritsar",
     "locationLabel": "Punjab",
-    "lat": 31.6340,
+    "lat": 31.634,
     "lon": 74.8723,
     "description": "Hard-hitting ensemble drama tracing Punjab's drug crisis through a rockstar, a migrant laborer, a cop, and a doctor.",
     "wikipedia": "https://en.wikipedia.org/wiki/Udta_Punjab",
-    "platforms": { "us": ["Unknown"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
   },
   {
     "id": "haider-2014",
@@ -328,8 +609,16 @@
     "year": 2014,
     "language": "Hindi / Urdu",
     "rating": "8.0/10",
-    "actors": ["Shahid Kapoor", "Tabu", "Kay Kay Menon"],
-    "genres": ["Drama", "Crime", "Historical"],
+    "actors": [
+      "Shahid Kapoor",
+      "Tabu",
+      "Kay Kay Menon"
+    ],
+    "genres": [
+      "Drama",
+      "Crime",
+      "Historical"
+    ],
     "stateId": "jammu-kashmir",
     "cityId": "srinagar",
     "locationLabel": "Srinagar, Kashmir",
@@ -337,7 +626,15 @@
     "lon": 74.7973,
     "description": "Vishal Bhardwaj's haunting wintertime adaptation of Shakespeare's Hamlet set amid 1990s Kashmir.",
     "wikipedia": "https://en.wikipedia.org/wiki/Haider_(film)",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/haider-2014.jpg"
   },
   {
     "id": "3-idiots-2009",
@@ -345,8 +642,15 @@
     "year": 2009,
     "language": "Hindi",
     "rating": "8.4/10",
-    "actors": ["Aamir Khan", "R. Madhavan", "Sharman Joshi"],
-    "genres": ["Comedy", "Drama"],
+    "actors": [
+      "Aamir Khan",
+      "R. Madhavan",
+      "Sharman Joshi"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "stateId": "ladakh",
     "cityId": "leh",
     "locationLabel": "Ladakh (Pangong Tso) & Delhi",
@@ -354,7 +658,14 @@
     "lon": 78.6674,
     "description": "Beloved comedy-drama questioning India's rote engineering education system, culminating at Ladakh's stunning Pangong Tso.",
     "wikipedia": "https://en.wikipedia.org/wiki/3_Idiots",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
   },
   {
     "id": "hellaro-2019",
@@ -362,8 +673,14 @@
     "year": 2019,
     "language": "Gujarati",
     "rating": "8.5/10",
-    "actors": ["Shraddha Dangar", "Jayesh More"],
-    "genres": ["Drama", "Historical"],
+    "actors": [
+      "Shraddha Dangar",
+      "Jayesh More"
+    ],
+    "genres": [
+      "Drama",
+      "Historical"
+    ],
     "stateId": "gujarat",
     "cityId": "bhuj",
     "locationLabel": "Rann of Kutch, Gujarat",
@@ -371,7 +688,14 @@
     "lon": 69.8597,
     "description": "National Film Award winner set in a 1975 Kutch village where oppressed women find liberation through traditional Garba dance.",
     "wikipedia": "https://en.wikipedia.org/wiki/Hellaro",
-    "platforms": { "us": ["Unknown"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    }
   },
   {
     "id": "dil-chahta-hai-2001",
@@ -379,8 +703,16 @@
     "year": 2001,
     "language": "Hindi",
     "rating": "8.1/10",
-    "actors": ["Aamir Khan", "Saif Ali Khan", "Akshaye Khanna"],
-    "genres": ["Comedy", "Drama", "Romance"],
+    "actors": [
+      "Aamir Khan",
+      "Saif Ali Khan",
+      "Akshaye Khanna"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
     "stateId": "goa",
     "cityId": "panaji",
     "locationLabel": "Chapora Fort, Goa",
@@ -388,7 +720,15 @@
     "lon": 73.7364,
     "description": "Watershed coming-of-age classic capturing three inseparable friends and immortalizing Goa's Chapora Fort road trip.",
     "wikipedia": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/dil-chahta-hai-2001.jpg"
   },
   {
     "id": "newton-2017",
@@ -396,8 +736,15 @@
     "year": 2017,
     "language": "Hindi",
     "rating": "7.7/10",
-    "actors": ["Rajkummar Rao", "Pankaj Tripathi", "Anjali Patil"],
-    "genres": ["Comedy", "Drama"],
+    "actors": [
+      "Rajkummar Rao",
+      "Pankaj Tripathi",
+      "Anjali Patil"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "stateId": "chhattisgarh",
     "cityId": "raipur",
     "locationLabel": "Dandakaranya Forest, Chhattisgarh",
@@ -405,7 +752,15 @@
     "lon": 81.7001,
     "description": "Sharp political comedy following an idealistic clerk determined to run a fair election in remote forested Chhattisgarh.",
     "wikipedia": "https://en.wikipedia.org/wiki/Newton_(film)",
-    "platforms": { "us": ["Amazon Prime US"], "in": ["Amazon Prime IN"] }
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/newton-2017.jpg"
   },
   {
     "id": "village-rockstars-2017",
@@ -413,16 +768,28 @@
     "year": 2017,
     "language": "Assamese",
     "rating": "7.5/10",
-    "actors": ["Bhanita Das", "Basanti Das"],
-    "genres": ["Drama"],
+    "actors": [
+      "Bhanita Das",
+      "Basanti Das"
+    ],
+    "genres": [
+      "Drama"
+    ],
     "stateId": "assam",
     "cityId": "guwahati",
     "locationLabel": "Chaygaon, Assam",
-    "lat": 26.0500,
-    "lon": 91.2200,
+    "lat": 26.05,
+    "lon": 91.22,
     "description": "India's Oscar entry from director Rima Das, following a spirited ten-year-old girl in rural Assam dreaming of owning a real guitar.",
     "wikipedia": "https://en.wikipedia.org/wiki/Village_Rockstars",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    }
   },
   {
     "id": "axone-2019",
@@ -430,8 +797,15 @@
     "year": 2019,
     "language": "Hindi / English / Nagamese",
     "rating": "7.1/10",
-    "actors": ["Sayani Gupta", "Lin Laishram", "Tenzin Dalha"],
-    "genres": ["Comedy", "Drama"],
+    "actors": [
+      "Sayani Gupta",
+      "Lin Laishram",
+      "Tenzin Dalha"
+    ],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "stateId": "nagaland",
     "cityId": "kohima",
     "locationLabel": "Nagaland / Delhi",
@@ -439,7 +813,14 @@
     "lon": 94.1086,
     "description": "Warm, observant dramedy following Northeastern migrants in Delhi trying to cook a traditional Naga fermented soybean wedding dish.",
     "wikipedia": "https://en.wikipedia.org/wiki/Axone_(film)",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    }
   },
   {
     "id": "barfi-2012",
@@ -447,16 +828,31 @@
     "year": 2012,
     "language": "Hindi",
     "rating": "8.1/10",
-    "actors": ["Ranbir Kapoor", "Priyanka Chopra", "Ileana D'Cruz"],
-    "genres": ["Romance", "Comedy", "Drama"],
+    "actors": [
+      "Ranbir Kapoor",
+      "Priyanka Chopra",
+      "Ileana D'Cruz"
+    ],
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
     "stateId": "west-bengal",
     "cityId": "darjeeling",
     "locationLabel": "Darjeeling",
-    "lat": 27.0410,
+    "lat": 27.041,
     "lon": 88.2663,
     "description": "Luminous silent-era-inspired love story winding through the misty tea hills and Toy Train streets of 1970s Darjeeling.",
     "wikipedia": "https://en.wikipedia.org/wiki/Barfi!",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    }
   },
   {
     "id": "daman-2022",
@@ -464,8 +860,14 @@
     "year": 2022,
     "language": "Odia",
     "rating": "8.5/10",
-    "actors": ["Babushaan Mohanty", "Dipanwit Dashmohapatra"],
-    "genres": ["Drama", "Biography"],
+    "actors": [
+      "Babushaan Mohanty",
+      "Dipanwit Dashmohapatra"
+    ],
+    "genres": [
+      "Drama",
+      "Biography"
+    ],
     "stateId": "odisha",
     "cityId": "bhubaneswar",
     "locationLabel": "Malkangiri, Odisha",
@@ -473,7 +875,14 @@
     "lon": 81.8842,
     "description": "Inspiring true story of a young doctor posted to remote tribal hills of Odisha working to eradicate malaria.",
     "wikipedia": "https://en.wikipedia.org/wiki/Daman_(2022_film)",
-    "platforms": { "us": ["YouTube"], "in": ["YouTube"] }
+    "platforms": {
+      "us": [
+        "YouTube"
+      ],
+      "in": [
+        "YouTube"
+      ]
+    }
   },
   {
     "id": "dangal-2016",
@@ -481,16 +890,31 @@
     "year": 2016,
     "language": "Hindi",
     "rating": "8.3/10",
-    "actors": ["Aamir Khan", "Fatima Sana Shaikh", "Sanya Malhotra"],
-    "genres": ["Biography", "Drama", "Sports"],
+    "actors": [
+      "Aamir Khan",
+      "Fatima Sana Shaikh",
+      "Sanya Malhotra"
+    ],
+    "genres": [
+      "Biography",
+      "Drama",
+      "Sports"
+    ],
     "stateId": "haryana",
     "cityId": "hisar",
     "locationLabel": "Rural Haryana",
-    "lat": 28.5900,
-    "lon": 76.2700,
+    "lat": 28.59,
+    "lon": 76.27,
     "description": "Record-breaking biographical sports drama about a former wrestler in Haryana training his daughters into world-class champions.",
     "wikipedia": "https://en.wikipedia.org/wiki/Dangal_(film)",
-    "platforms": { "us": ["Netflix"], "in": ["Netflix"] }
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    }
   },
   {
     "id": "12th-fail-2023",
@@ -498,8 +922,14 @@
     "year": 2023,
     "language": "Hindi",
     "rating": "8.8/10",
-    "actors": ["Vikrant Massey", "Medha Shankr"],
-    "genres": ["Biography", "Drama"],
+    "actors": [
+      "Vikrant Massey",
+      "Medha Shankr"
+    ],
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
     "stateId": "madhya-pradesh",
     "cityId": "gwalior",
     "locationLabel": "Chambal / Gwalior → Delhi",
@@ -507,7 +937,15 @@
     "lon": 78.1828,
     "description": "Deeply moving true story of a village student from Chambal overcoming poverty and setbacks to pass India's toughest civil service exam.",
     "wikipedia": "https://en.wikipedia.org/wiki/12th_Fail",
-    "platforms": { "us": ["Unknown"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    },
+    "coverImage": "assets/movies/12th-fail-2023.jpg"
   },
   {
     "id": "life-of-pi-2012",
@@ -515,8 +953,16 @@
     "year": 2012,
     "language": "English / Tamil / French",
     "rating": "7.9/10",
-    "actors": ["Suraj Sharma", "Irrfan Khan", "Tabu"],
-    "genres": ["Adventure", "Drama", "Fantasy"],
+    "actors": [
+      "Suraj Sharma",
+      "Irrfan Khan",
+      "Tabu"
+    ],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "stateId": "puducherry",
     "cityId": "puducherry",
     "locationLabel": "Puducherry",
@@ -524,7 +970,14 @@
     "lon": 79.8083,
     "description": "Visually dazzling Oscar-winning survival fable beginning in the pastel French Quarter and botanical zoo of Puducherry.",
     "wikipedia": "https://en.wikipedia.org/wiki/Life_of_Pi_(film)",
-    "platforms": { "us": ["Apple"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Apple"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    }
   },
   {
     "id": "bhediya-2022",
@@ -532,8 +985,15 @@
     "year": 2022,
     "language": "Hindi",
     "rating": "6.7/10",
-    "actors": ["Varun Dhawan", "Kriti Sanon", "Abhishek Banerjee"],
-    "genres": ["Comedy", "Horror"],
+    "actors": [
+      "Varun Dhawan",
+      "Kriti Sanon",
+      "Abhishek Banerjee"
+    ],
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
     "stateId": "arunachal-pradesh",
     "cityId": "ziro",
     "locationLabel": "Ziro Valley, Arunachal Pradesh",
@@ -541,6 +1001,589 @@
     "lon": 93.8384,
     "description": "Playful creature-comedy set amid the misty pine valleys and vibrant local communities of Ziro, Arunachal Pradesh.",
     "wikipedia": "https://en.wikipedia.org/wiki/Bhediya_(film)",
-    "platforms": { "us": ["Unknown"], "in": ["Unknown"] }
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    }
+  },
+  {
+    "id": "baahubali-2015",
+    "title": "Baahubali: The Beginning",
+    "year": 2015,
+    "language": "Telugu / Tamil",
+    "rating": "8.0/10",
+    "actors": [
+      "Prabhas",
+      "Rana Daggubati",
+      "Anushka Shetty"
+    ],
+    "genres": [
+      "Action",
+      "Historical",
+      "Fantasy"
+    ],
+    "stateId": "andhra-pradesh",
+    "cityId": null,
+    "locationLabel": "Athirappilly & Ramoji (Mahishmati)",
+    "lat": 10.2851,
+    "lon": 76.5698,
+    "description": "Monumental fantasy-action epic following a young warrior discovering his royal heritage beneath a towering waterfall.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/baahubali-2015.jpg"
+  },
+  {
+    "id": "baahubali-2-2017",
+    "title": "Baahubali 2: The Conclusion",
+    "year": 2017,
+    "language": "Telugu / Tamil",
+    "rating": "8.2/10",
+    "actors": [
+      "Prabhas",
+      "Rana Daggubati",
+      "Anushka Shetty"
+    ],
+    "genres": [
+      "Action",
+      "Historical",
+      "Fantasy"
+    ],
+    "stateId": "telangana",
+    "cityId": "hyderabad",
+    "locationLabel": "Hyderabad (Ramoji Film City)",
+    "lat": 17.2543,
+    "lon": 78.6808,
+    "description": "Record-shattering blockbuster concluding the royal saga of Amarendra Baahubali and his son Mahendra.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion",
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/baahubali-2-2017.jpg"
+  },
+  {
+    "id": "kgf-chapter-1-2018",
+    "title": "K.G.F: Chapter 1",
+    "year": 2018,
+    "language": "Kannada",
+    "rating": "8.2/10",
+    "actors": [
+      "Yash",
+      "Srinidhi Shetty"
+    ],
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "stateId": "karnataka",
+    "cityId": null,
+    "locationLabel": "Kolar Gold Fields, Karnataka",
+    "lat": 12.9585,
+    "lon": 78.2712,
+    "description": "Stylized period action saga charting an ambitious orphan's rise inside the brutal Kolar Gold Fields.",
+    "wikipedia": "https://en.wikipedia.org/wiki/K.G.F:_Chapter_1",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
+  },
+  {
+    "id": "kgf-chapter-2-2022",
+    "title": "K.G.F: Chapter 2",
+    "year": 2022,
+    "language": "Kannada",
+    "rating": "8.3/10",
+    "actors": [
+      "Yash",
+      "Sanjay Dutt",
+      "Raveena Tandon"
+    ],
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "stateId": "karnataka",
+    "cityId": null,
+    "locationLabel": "Kolar Gold Fields, Karnataka",
+    "lat": 12.971,
+    "lon": 78.285,
+    "description": "Explosive sequel expanding Rocky's empire across the gold mines of Kolar against powerful political rivals.",
+    "wikipedia": "https://en.wikipedia.org/wiki/K.G.F:_Chapter_2",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
+  },
+  {
+    "id": "pushpa-2021",
+    "title": "Pushpa: The Rise",
+    "year": 2021,
+    "language": "Telugu",
+    "rating": "7.6/10",
+    "actors": [
+      "Allu Arjun",
+      "Rashmika Mandanna",
+      "Fahadh Faasil"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "stateId": "andhra-pradesh",
+    "cityId": "tirupati",
+    "locationLabel": "Seshachalam Forests, Tirupati",
+    "lat": 13.733,
+    "lon": 79.35,
+    "description": "Swaggering action blockbuster set in the red sandalwood smuggling syndicate of the Seshachalam hills.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
+  },
+  {
+    "id": "pushpa-2-2024",
+    "title": "Pushpa 2: The Rule",
+    "year": 2024,
+    "language": "Telugu",
+    "rating": "6.5/10",
+    "actors": [
+      "Allu Arjun",
+      "Rashmika Mandanna",
+      "Fahadh Faasil"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "stateId": "andhra-pradesh",
+    "cityId": "tirupati",
+    "locationLabel": "Tirupati / Seshachalam",
+    "lat": 13.6288,
+    "lon": 79.4192,
+    "description": "Highest-grossing Indian sequel pitting Pushpa Raj against rival syndicates and police chief Bhanwar Singh.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/pushpa-2-2024.jpg"
+  },
+  {
+    "id": "jawan-2023",
+    "title": "Jawan",
+    "year": 2023,
+    "language": "Hindi",
+    "rating": "7.0/10",
+    "actors": [
+      "Shah Rukh Khan",
+      "Nayanthara",
+      "Vijay Sethupathi"
+    ],
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "stateId": "maharashtra",
+    "cityId": "mumbai",
+    "locationLabel": "Mumbai (Pan-India)",
+    "lat": 19.1,
+    "lon": 72.88,
+    "description": "High-energy vigilante blockbuster uniting a dual-role Shah Rukh Khan against systemic corruption.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jawan_(film)",
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/jawan-2023.jpg"
+  },
+  {
+    "id": "pathaan-2023",
+    "title": "Pathaan",
+    "year": 2023,
+    "language": "Hindi",
+    "rating": "5.9/10",
+    "actors": [
+      "Shah Rukh Khan",
+      "Deepika Padukone",
+      "John Abraham"
+    ],
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "stateId": "delhi",
+    "cityId": "delhi",
+    "locationLabel": "New Delhi (Pan-India)",
+    "lat": 28.6,
+    "lon": 77.22,
+    "description": "Globe-trotting spy thriller marking Shah Rukh Khan's massive box-office return.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pathaan_(film)",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/pathaan-2023.jpg"
+  },
+  {
+    "id": "animal-2023",
+    "title": "Animal",
+    "year": 2023,
+    "language": "Hindi",
+    "rating": "6.2/10",
+    "actors": [
+      "Ranbir Kapoor",
+      "Anil Kapoor",
+      "Bobby Deol"
+    ],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "stateId": "delhi",
+    "cityId": "delhi",
+    "locationLabel": "Delhi NCR & Punjab",
+    "lat": 28.52,
+    "lon": 77.18,
+    "description": "Intense, polarizing family crime blockbuster exploring a son's obsessive devotion to his industrialist father.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Animal_(2023_Indian_film)",
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Netflix"
+      ]
+    },
+    "coverImage": "assets/movies/animal-2023.jpg"
+  },
+  {
+    "id": "stree-2-2024",
+    "title": "Stree 2",
+    "year": 2024,
+    "language": "Hindi",
+    "rating": "7.0/10",
+    "actors": [
+      "Rajkummar Rao",
+      "Shraddha Kapoor",
+      "Pankaj Tripathi"
+    ],
+    "genres": [
+      "Horror",
+      "Comedy"
+    ],
+    "stateId": "madhya-pradesh",
+    "cityId": null,
+    "locationLabel": "Chanderi, Madhya Pradesh",
+    "lat": 24.7161,
+    "lon": 78.1337,
+    "description": "Massive horror-comedy hit returning to Chanderi as townsfolk unite to defeat the headless phantom Sarkata.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stree_2",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/stree-2-2024.jpg"
+  },
+  {
+    "id": "kalki-2898-ad-2024",
+    "title": "Kalki 2898 AD",
+    "year": 2024,
+    "language": "Telugu",
+    "rating": "7.1/10",
+    "actors": [
+      "Prabhas",
+      "Amitabh Bachchan",
+      "Deepika Padukone"
+    ],
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "stateId": "telangana",
+    "cityId": "hyderabad",
+    "locationLabel": "Hyderabad (Kashi / Future India)",
+    "lat": 17.42,
+    "lon": 78.44,
+    "description": "Ambitious sci-fi mythology blockbuster fusing Mahabharata legends with a dystopian future.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+    "platforms": {
+      "us": [
+        "Netflix"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/kalki-2898-ad-2024.jpg"
+  },
+  {
+    "id": "vikram-2022",
+    "title": "Vikram",
+    "year": 2022,
+    "language": "Tamil",
+    "rating": "8.3/10",
+    "actors": [
+      "Kamal Haasan",
+      "Vijay Sethupathi",
+      "Fahadh Faasil"
+    ],
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "stateId": "tamil-nadu",
+    "cityId": "chennai",
+    "locationLabel": "Chennai",
+    "lat": 13.06,
+    "lon": 80.24,
+    "description": "Electrifying Tamil action thriller anchoring the Lokesh Cinematic Universe with a masked vigilante mystery.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Vikram_(2022_film)",
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    },
+    "coverImage": "assets/movies/vikram-2022.jpg"
+  },
+  {
+    "id": "ponniyin-selvan-1-2022",
+    "title": "Ponniyin Selvan: I",
+    "year": 2022,
+    "language": "Tamil",
+    "rating": "7.6/10",
+    "actors": [
+      "Vikram",
+      "Aishwarya Rai",
+      "Karthi"
+    ],
+    "genres": [
+      "Historical",
+      "Drama",
+      "Action"
+    ],
+    "stateId": "tamil-nadu",
+    "cityId": "thanjavur",
+    "locationLabel": "Thanjavur (Chola Empire)",
+    "lat": 10.787,
+    "lon": 79.1378,
+    "description": "Mani Ratnam's sweeping historical epic bringing the 10th-century Chola dynasty and Thanjavur court intrigue to life.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_I",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
+  },
+  {
+    "id": "jailer-2023",
+    "title": "Jailer",
+    "year": 2023,
+    "language": "Tamil",
+    "rating": "7.1/10",
+    "actors": [
+      "Rajinikanth",
+      "Mohanlal",
+      "Shiva Rajkumar"
+    ],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "stateId": "tamil-nadu",
+    "cityId": "chennai",
+    "locationLabel": "Chennai",
+    "lat": 13.04,
+    "lon": 80.25,
+    "description": "Crowd-pleasing Rajinikanth blockbuster about a mild-mannered retired jailer unleashing his past to avenge his son.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
+  },
+  {
+    "id": "gully-boy-2019",
+    "title": "Gully Boy",
+    "year": 2019,
+    "language": "Hindi",
+    "rating": "7.9/10",
+    "actors": [
+      "Ranveer Singh",
+      "Alia Bhatt",
+      "Siddhant Chaturvedi"
+    ],
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "stateId": "maharashtra",
+    "cityId": "mumbai",
+    "locationLabel": "Dharavi, Mumbai",
+    "lat": 19.0436,
+    "lon": 72.853,
+    "description": "Pulsing coming-of-age drama following a Dharavi street rapper rising through Mumbai's underground hip-hop scene.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gully_Boy",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    }
+  },
+  {
+    "id": "andhadhun-2018",
+    "title": "Andhadhun",
+    "year": 2018,
+    "language": "Hindi",
+    "rating": "8.2/10",
+    "actors": [
+      "Ayushmann Khurrana",
+      "Tabu",
+      "Radhika Apte"
+    ],
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Comedy"
+    ],
+    "stateId": "maharashtra",
+    "cityId": "pune",
+    "locationLabel": "Pune",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "description": "Razor-sharp black-comedy thriller about a pianist pretending to be blind who witnesses a shocking murder in Pune.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Andhadhun",
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    }
+  },
+  {
+    "id": "padmaavat-2018",
+    "title": "Padmaavat",
+    "year": 2018,
+    "language": "Hindi",
+    "rating": "7.1/10",
+    "actors": [
+      "Deepika Padukone",
+      "Ranveer Singh",
+      "Shahid Kapoor"
+    ],
+    "genres": [
+      "Historical",
+      "Drama"
+    ],
+    "stateId": "rajasthan",
+    "cityId": null,
+    "locationLabel": "Chittorgarh, Rajasthan",
+    "lat": 24.8879,
+    "lon": 74.6451,
+    "description": "Lavish period spectacle dramatizing the legend of Queen Padmavati of Mewar at Chittorgarh Fort.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Padmaavat",
+    "platforms": {
+      "us": [
+        "Amazon Prime US"
+      ],
+      "in": [
+        "Amazon Prime IN"
+      ]
+    },
+    "coverImage": "assets/movies/padmaavat-2018.jpg"
+  },
+  {
+    "id": "uri-2019",
+    "title": "Uri: The Surgical Strike",
+    "year": 2019,
+    "language": "Hindi",
+    "rating": "8.2/10",
+    "actors": [
+      "Vicky Kaushal",
+      "Paresh Rawal",
+      "Yami Gautam"
+    ],
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "stateId": "jammu-kashmir",
+    "cityId": null,
+    "locationLabel": "Uri, Jammu & Kashmir",
+    "lat": 34.083,
+    "lon": 74.041,
+    "description": "Blockbuster military thriller dramatizing India's 2016 cross-border surgical strikes following the Uri attack.",
+    "wikipedia": "https://en.wikipedia.org/wiki/Uri:_The_Surgical_Strike",
+    "platforms": {
+      "us": [
+        "Unknown"
+      ],
+      "in": [
+        "Unknown"
+      ]
+    }
   }
 ]
