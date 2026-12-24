@@ -131,13 +131,36 @@ function createApp() {
     infoRendererRegistered = true;
   }
 
+  const SYNC_URL = 'https://script.google.com/macros/s/AKfycbxq1wTofWw94Rao7rufjbXoMyhlbhD_FjKNGJFU0g37dUrXCfZFLc6Z5OEbfv8tl00hGg/exec';
+  let cloudVideoCount = 0;
+
   async function loadJSON(path) {
     if (dataCache.has(path)) return dataCache.get(path);
     const resp = await fetch(path, { cache: 'no-store' });
     if (!resp.ok) {
       throw new Error(`Failed to load ${path} (HTTP ${resp.status})`);
     }
-    const data = await resp.json();
+    let data = await resp.json();
+    // Merge live cloud videos from Google Sheet Videos tab transparently for all modules
+    if (path === 'data/videos.json' && Array.isArray(data) && SYNC_URL) {
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 4500);
+        const sResp = await fetch(SYNC_URL, { cache: 'no-store', signal: ctrl.signal });
+        clearTimeout(timer);
+        if (sResp.ok) {
+          const sJson = await sResp.json();
+          if (Array.isArray(sJson.videos) && sJson.videos.length > 0) {
+            const seen = new Set(data.map((v) => v.id));
+            const extras = sJson.videos.filter((v) => v && v.id && !seen.has(v.id));
+            cloudVideoCount = extras.length;
+            if (extras.length > 0) data = [...data, ...extras];
+          }
+        }
+      } catch (err) {
+        console.warn('Cloud Videos tab fetch skipped:', err);
+      }
+    }
     dataCache.set(path, data);
     return data;
   }
@@ -236,6 +259,7 @@ function createApp() {
     getMapContext,
     markInfoRendererRegistered,
     loadJSON,
+    getCloudVideoCount: () => cloudVideoCount,
     el,
     renderFallbackInfo,
   };

@@ -154,6 +154,7 @@
     <div class="btn-row">
       <a href="./overview.html" class="btn" style="text-decoration:none;">Full Video Overview ↗</a>
       <button id="btn-save-prefs" type="button">Save preferences.json</button>
+      <button id="btn-push-cloud" class="approve" type="button">☁ Push Approved to Sheet</button>
       <button id="btn-download-videos" class="primary" type="button">Download Updated videos.json</button>
     </div>
   </header>
@@ -192,6 +193,8 @@
   </main>
 
   <script type="module">
+    const SYNC_URL = 'https://script.google.com/macros/s/AKfycbxq1wTofWw94Rao7rufjbXoMyhlbhD_FjKNGJFU0g37dUrXCfZFLc6Z5OEbfv8tl00hGg/exec';
+    const SHARED_TOKEN = 'change-this-secret-word';
     const CURATOR_KEY = 'india_explorer_curator_v1';
     let prefs = {
       version: 1,
@@ -201,6 +204,7 @@
       rejectedVideoIds: [],
     };
     let existingVideos = [];
+    let cloudVideoCount = 0;
     let pendingApproved = []; // persists across multiple pasted batches until saved
     let candidates = [];
     let showFiltered = false;
@@ -306,6 +310,19 @@
         bdEl.textContent = `⚠ Failed to read ../data/videos.json: ${err.message}`;
         return;
       }
+      // Also merge cloud Videos tab from Google Sheet for deduplication
+      try {
+        const sResp = await fetch(SYNC_URL, { cache: 'no-store' });
+        if (sResp.ok) {
+          const sJson = await sResp.json();
+          if (Array.isArray(sJson.videos)) {
+            const seen = new Set(existingVideos.map((e) => e.id));
+            const extras = sJson.videos.filter((v) => v && v.id && !seen.has(v.id));
+            cloudVideoCount = extras.length;
+            if (extras.length > 0) existingVideos = [...existingVideos, ...extras];
+          }
+        }
+      } catch {}
       loadCuratorState();
       updateStats();
     }
@@ -415,7 +432,8 @@
       if (!existingVideos.length) {
         bdEl.textContent = 'Existing catalog is empty (0 videos loaded from ../data/videos.json).';
       } else {
-        bdEl.textContent = `Loaded from videos.json (${existingVideos.length}): ${buildBreakdown(existingVideos)}`;
+        const cloudNote = cloudVideoCount > 0 ? ` · ☁ ${cloudVideoCount} unbaked in Sheet (bake into data/videos.json periodically!)` : '';
+        bdEl.textContent = `Loaded (${existingVideos.length})${cloudNote}: ${buildBreakdown(existingVideos)}`;
       }
 
       const pdEl = $('st-pending');
@@ -638,6 +656,37 @@
       render();
     };
     $('btn-save-prefs').onclick = () => saveJsonFile('preferences.json', prefs);
+    $('btn-push-cloud').onclick = async () => {
+      if (pendingApproved.length === 0) {
+        showNotice('No approved videos in Pending Save to push.', false);
+        return;
+      }
+      showNotice(`Pushing ${pendingApproved.length} video(s) to Google Sheet Videos tab…`);
+      try {
+        const resp = await fetch(SYNC_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            token: SHARED_TOKEN,
+            action: 'add_videos',
+            videos: pendingApproved,
+          }),
+        });
+        const res = await resp.json();
+        if (!res.ok) throw new Error(res.error || 'Sheet rejected write');
+        const added = res.added ?? pendingApproved.length;
+        const existingIds = new Set(existingVideos.map((e) => e.id));
+        const newOnes = pendingApproved.filter((a) => !existingIds.has(a.id));
+        existingVideos = [...existingVideos, ...newOnes];
+        cloudVideoCount += newOnes.length;
+        pendingApproved = [];
+        saveCuratorState();
+        showNotice(`✓ Added ${added} video(s) straight to the live Google Sheet! They appear on the site immediately.`);
+        updateStats();
+      } catch (err) {
+        showNotice(`Could not push to Sheet: ${err.message}`, false);
+      }
+    };
     $('btn-download-videos').onclick = () => {
       if (pendingApproved.length === 0) {
         const proceed = confirm('0 videos are in Pending Save. Nothing new will be added to videos.json. Continue anyway?');

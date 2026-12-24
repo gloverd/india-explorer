@@ -283,6 +283,7 @@
   </header>
 
   <main>
+    <div id="bake-reminder" class="panel" style="background:#fef3c7; border-color:#fcd34d; color:#92400e; font-size:0.84rem; font-weight:600;" hidden></div>
     <section class="panel">
       <div class="stats-grid" id="stats-grid"></div>
     </section>
@@ -746,12 +747,36 @@
       renderGrid();
     }
 
+    let staticVideoIds = new Set();
+    let cloudVideoCount = 0;
+
     async function pullSheet() {
       try {
         const resp = await fetch(SYNC_URL, { cache: 'no-store' });
         const json = await resp.json();
         if (Array.isArray(json.ratings)) remoteRatings = json.ratings;
-        toast(`Synced ${remoteRatings.length} rows from Google Sheet`);
+        if (Array.isArray(json.videos) && json.videos.length > 0) {
+          const base = videos.filter((v) => staticVideoIds.has(v.id));
+          const extras = json.videos.filter((v) => v && v.id && !staticVideoIds.has(v.id));
+          cloudVideoCount = extras.length;
+          videos = [...base, ...extras];
+          // Refresh channel dropdown with any newly added cloud channels
+          const curCh = $('f-channel').value;
+          const channels = [...new Set(videos.map((v) => v.channel).filter(Boolean))].sort();
+          $('f-channel').replaceChildren(
+            Object.assign(document.createElement('option'), { value: 'all', textContent: 'All Channels' }),
+            ...channels.map((ch) => Object.assign(document.createElement('option'), { value: ch, textContent: ch }))
+          );
+          $('f-channel').value = curCh;
+        }
+        const rem = $('bake-reminder');
+        if (cloudVideoCount > 0) {
+          rem.hidden = false;
+          rem.textContent = `☁ ${cloudVideoCount} video(s) currently live in your Google Sheet Videos tab — remember to bake them into data/videos.json periodically so the static catalog stays fast and backed up.`;
+        } else {
+          rem.hidden = true;
+        }
+        toast(`Synced ${remoteRatings.length} ratings · ${cloudVideoCount} cloud video(s)`);
       } catch (err) {
         toast(`Sheet sync failed: ${err.message}`);
       }
@@ -767,6 +792,7 @@
         fetch('../data/places.json', { cache: 'no-store' }),
       ]);
       videos = await vResp.json();
+      staticVideoIds = new Set(videos.map((v) => v.id));
       places = await pResp.json();
       places.states.forEach((s) => stateById.set(s.id, s));
       places.cities.forEach((c) => cityById.set(c.id, c));

@@ -435,6 +435,11 @@ export function createStorage(app) {
 
           el('section', { className: 'infobox' },
             el('h3', { className: 'info-section-title', style: 'margin-bottom:6px;' }, 'Video Management Pages'),
+            (app.getCloudVideoCount && app.getCloudVideoCount() > 0)
+              ? el('div', { className: 'partition-note', style: 'margin-bottom:8px; font-size:0.78rem;' },
+                  `☁ ${app.getCloudVideoCount()} video(s) currently live in your Google Sheet — remember to bake them into data/videos.json periodically.`
+                )
+              : null,
             el('div', { className: 'menu-links' },
               el('a', { href: 'curator/overview.html', className: 'menu-link-card' },
                 el('strong', {}, 'Full Video Overview & Discovery Hub ↗'),
