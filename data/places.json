@@ -1035,7 +1035,8 @@
           "lat": 33.0308,
           "lon": 74.949,
           "description": "Mountain cave shrine high in the Trikuta Hills, among India's most visited pilgrimage trails.",
-          "wikipedia": "https://en.wikipedia.org/wiki/Vaishno_Devi"
+          "wikipedia": "https://en.wikipedia.org/wiki/Vaishno_Devi",
+          "image": "assets/landmarks/vaishno-devi-temple.jpg"
         }
       ],
       "coverImage": "assets/covers/state-jammu-kashmir.jpg"
@@ -1527,7 +1528,8 @@
           "cityId": "sambhajinagar",
           "description": "Monumental rock-cut complex uniting Buddhist, Hindu, and Jain shrines, crowned by the monolithic Kailasa Temple.",
           "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves",
-          "iconicIcon": "assets/icons/ellora-caves.svg"
+          "iconicIcon": "assets/icons/ellora-caves.svg",
+          "image": "assets/landmarks/ellora-caves.jpg"
         },
         {
           "name": "Elephanta Caves",
@@ -1933,7 +1935,8 @@
           "wikipedia": "https://en.wikipedia.org/wiki/Auroville",
           "image": "assets/landmarks/auroville-matrimandir.jpg"
         }
-      ]
+      ],
+      "coverImage": "assets/covers/state-puducherry.jpg"
     },
     {
       "id": "punjab",
@@ -4229,7 +4232,8 @@
           "lat": 9.9679,
           "lon": 76.2428,
           "description": "Notable landmark (Fort Kochi & Fishing Nets) in India.",
-          "wikipedia": "https://en.wikipedia.org/wiki/Fort_Kochi_%26_Fishing_Nets"
+          "wikipedia": "https://en.wikipedia.org/wiki/Fort_Kochi_%26_Fishing_Nets",
+          "image": "assets/landmarks/fort-kochi-fishing-nets.jpg"
         },
         {
           "name": "Mattancherry Palace",
@@ -4663,7 +4667,8 @@
           "lat": 26.9154,
           "lon": 70.9144,
           "description": "Cluster of five intricately carved golden sandstone merchant mansions in Jaisalmer.",
-          "wikipedia": "https://en.wikipedia.org/wiki/Patwon_Ki_Haveli"
+          "wikipedia": "https://en.wikipedia.org/wiki/Patwon_Ki_Haveli",
+          "image": "assets/landmarks/patwon-ki-haveli.jpg"
         }
       ],
       "coverImage": "assets/covers/city-jaisalmer.jpg"
@@ -4889,7 +4894,8 @@
           "lon": 75.178,
           "description": "Monumental rock-cut complex uniting Buddhist, Hindu, and Jain shrines, crowned by the monolithic Kailasa Temple.",
           "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves",
-          "iconicIcon": "assets/icons/ellora-caves.svg"
+          "iconicIcon": "assets/icons/ellora-caves.svg",
+          "image": "assets/landmarks/ellora-caves.jpg"
         },
         {
           "name": "Bibi Ka Maqbara",
@@ -4937,7 +4943,8 @@
           "lat": 15.3418,
           "lon": 76.475,
           "description": "Notable landmark (Vittala Temple & Stone Chariot) in India.",
-          "wikipedia": "https://en.wikipedia.org/wiki/Vittala_Temple_%26_Stone_Chariot"
+          "wikipedia": "https://en.wikipedia.org/wiki/Vittala_Temple_%26_Stone_Chariot",
+          "image": "assets/landmarks/vittala-temple-stone-chariot.jpg"
         },
         {
           "name": "Lotus Mahal",
@@ -5440,7 +5447,8 @@
       "summary": [
         "Coastal pilgrimage city famous for the 12th-century Jagannath Temple, monumental Rath Yatra, and Bay of Bengal beaches.",
         "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
-      ]
+      ],
+      "coverImage": "assets/covers/city-puri.jpg"
     },
     {
       "id": "konark",
@@ -5469,7 +5477,8 @@
       "summary": [
         "Coastal heritage town housing the 13th-century UNESCO Sun Temple sculpted as a giant stone chariot.",
         "Fronting the Bay of Bengal on India's eastern coast, Odisha unites broad river deltas, the vast brackish lagoon of Chilika Lake, and forested Eastern Ghats highlands. It preserves the ancient maritime and artistic legacy of Kalinga."
-      ]
+      ],
+      "coverImage": "assets/covers/city-konark.jpg"
     },
     {
       "id": "nalanda",
@@ -5768,7 +5777,8 @@
       "summary": [
         "Historic city founded by Firoz Shah Tughlaq near the major Indus Valley archaeological site of Rakhigarhi.",
         "Wrapping around three sides of Delhi, Haryana lies across the historic plains of the Indo-Gangetic divide. Sites such as Kurukshetra and Rakhigarhi tie the state to both ancient epics and the Indus Valley Civilization."
-      ]
+      ],
+      "coverImage": "assets/covers/city-hisar.jpg"
     },
     {
       "id": "patiala",
@@ -6188,7 +6198,8 @@
       "summary": [
         "Major western Tamil Nadu industrial and textile hub nestled beneath the Yercaud hills.",
         "Covering India's southeastern tip along the Coromandel Coast, Tamil Nadu is home to one of the world's longest-surviving classical languages and literary traditions. Towering polychrome temple gopurams rise above ancient towns like Madurai and Thanjavur."
-      ]
+      ],
+      "coverImage": "assets/covers/city-salem.jpg"
     },
     {
       "id": "vellore",
@@ -6278,7 +6289,8 @@
       "summary": [
         "Chambal River city known for Kota Doria textiles, sandstone palaces, and its large educational coaching sector.",
         "India's largest state by area stretches across the golden dunes of the Thar Desert, the ancient Aravalli Hills, and the forested southern plains. Dramatic hilltop forts and lakeside palaces dominate nearly every major city."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kota.jpg"
     },
     {
       "id": "rajkot",
@@ -6606,7 +6618,8 @@
       "summary": [
         "Major central railway zone headquarters and agricultural center in northern Chhattisgarh.",
         "Carved out of Madhya Pradesh in 2000, Chhattisgarh spans lush forested plateaus, river basins, and mineral-rich highlands in central India. Rice cultivation in the central plain earned it the nickname 'Rice Bowl of Central India.'"
-      ]
+      ],
+      "coverImage": "assets/covers/city-bilaspur.jpg"
     },
     {
       "id": "bareilly",
@@ -6884,7 +6897,8 @@
       "summary": [
         "Popular high-altitude Himalayan resort town ringed by deodar forests, apple orchards, and Rohtang Pass.",
         "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain."
-      ]
+      ],
+      "coverImage": "assets/covers/city-manali.jpg"
     },
     {
       "id": "dharamshala",
@@ -6945,7 +6959,8 @@
       "summary": [
         "High-altitude cold desert valley dotted with stark cliffside Buddhist monasteries and starlit skies.",
         "Cradled in the Western Himalayas, Himachal Pradesh ascends from apple-orchard river valleys to stark high-altitude deserts like Spiti and Lahaul. Its timber-and-stone Kath-Kuni architecture reflects centuries of adaptation to mountain terrain."
-      ]
+      ],
+      "coverImage": "assets/covers/city-kaza.jpg"
     },
     {
       "id": "munnar",
@@ -7002,7 +7017,8 @@
       "summary": [
         "Heart of Kerala's palm-lined backwaters, renowned for traditional kettuvallam houseboats and snake-boat races.",
         "Tucked between the Arabian Sea and the lush Western Ghats along India's southwestern tip, Kerala is famous for its palm-fringed backwaters, spice hills, monsoon greenery, and high literacy and public-health indicators."
-      ]
+      ],
+      "coverImage": "assets/covers/city-alappuzha.jpg"
     },
     {
       "id": "ooty",
@@ -7090,7 +7106,8 @@
       "summary": [
         "Misty Western Ghats coffee-and-spice highland celebrated for waterfalls, Kodava cuisine, and lush estates.",
         "Spanning the Arabian Sea coast, the misty Western Ghats, and the Deccan Plateau, Karnataka offers remarkable historical and ecological range—from coffee estates in Coorg to boulder-strewn royal ruins at Hampi."
-      ]
+      ],
+      "coverImage": "assets/covers/city-madikeri.jpg"
     },
     {
       "id": "cherrapunji",
@@ -7120,7 +7137,8 @@
       "summary": [
         "Rain-swept Khasi plateau famous for dramatic plunge waterfalls, limestone caves, and living root bridges.",
         "Meaning 'Abode of Clouds,' Meghalaya rises over the Khasi, Jaintia, and Garo Hills above the plains of Bangladesh. Towns like Cherrapunji and Mawsynram receive some of the heaviest monsoon rainfall on Earth."
-      ]
+      ],
+      "coverImage": "assets/covers/city-cherrapunji.jpg"
     },
     {
       "id": "tawang",
@@ -7185,7 +7203,8 @@
       "summary": [
         "Lush pine-ringed valley renowned for sustainable rice-fish farming and the annual Ziro Music Festival.",
         "India's easternmost state, nicknamed the 'Land of the Dawn-Lit Mountains,' rises from Brahmaputra foothills into snowbound Eastern Himalayan passes. More than twenty major tribes preserve distinct languages, weaving traditions, and harvest festivals."
-      ]
+      ],
+      "coverImage": "assets/covers/city-ziro.jpg"
     },
     {
       "id": "mount-abu",

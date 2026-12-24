@@ -410,7 +410,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/vikram-vedha-2017.jpg"
   },
   {
     "id": "lion-2016",
@@ -538,7 +539,8 @@
       "in": [
         "Unknown"
       ]
-    }
+    },
+    "coverImage": "assets/movies/monsoon-wedding-2001.jpg"
   },
   {
     "id": "rang-de-basanti-2006",
@@ -601,7 +603,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/udta-punjab-2016.jpg"
   },
   {
     "id": "haider-2014",
@@ -665,7 +668,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/3-idiots-2009.jpg"
   },
   {
     "id": "hellaro-2019",
@@ -695,7 +699,8 @@
       "in": [
         "Unknown"
       ]
-    }
+    },
+    "coverImage": "assets/movies/hellaro-2019.jpg"
   },
   {
     "id": "dil-chahta-hai-2001",
@@ -789,7 +794,8 @@
       "in": [
         "Netflix"
       ]
-    }
+    },
+    "coverImage": "assets/movies/village-rockstars-2017.jpg"
   },
   {
     "id": "axone-2019",
@@ -820,7 +826,8 @@
       "in": [
         "Netflix"
       ]
-    }
+    },
+    "coverImage": "assets/movies/axone-2019.jpg"
   },
   {
     "id": "barfi-2012",
@@ -852,7 +859,8 @@
       "in": [
         "Netflix"
       ]
-    }
+    },
+    "coverImage": "assets/movies/barfi-2012.jpg"
   },
   {
     "id": "daman-2022",
@@ -882,7 +890,8 @@
       "in": [
         "YouTube"
       ]
-    }
+    },
+    "coverImage": "assets/movies/daman-2022.jpg"
   },
   {
     "id": "dangal-2016",
@@ -914,7 +923,8 @@
       "in": [
         "Netflix"
       ]
-    }
+    },
+    "coverImage": "assets/movies/dangal-2016.jpg"
   },
   {
     "id": "12th-fail-2023",
@@ -977,7 +987,8 @@
       "in": [
         "Unknown"
       ]
-    }
+    },
+    "coverImage": "assets/movies/life-of-pi-2012.jpg"
   },
   {
     "id": "bhediya-2022",
@@ -1008,7 +1019,8 @@
       "in": [
         "Unknown"
       ]
-    }
+    },
+    "coverImage": "assets/movies/bhediya-2022.jpg"
   },
   {
     "id": "baahubali-2015",
@@ -1104,7 +1116,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/kgf-chapter-1-2018.jpg"
   },
   {
     "id": "kgf-chapter-2-2022",
@@ -1135,7 +1148,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/kgf-chapter-2-2022.jpg"
   },
   {
     "id": "pushpa-2021",
@@ -1167,7 +1181,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/pushpa-2021.jpg"
   },
   {
     "id": "pushpa-2-2024",
@@ -1426,7 +1441,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/ponniyin-selvan-1-2022.jpg"
   },
   {
     "id": "jailer-2023",
@@ -1458,7 +1474,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/jailer-2023.jpg"
   },
   {
     "id": "gully-boy-2019",
@@ -1489,7 +1506,8 @@
       "in": [
         "Amazon Prime IN"
       ]
-    }
+    },
+    "coverImage": "assets/movies/gully-boy-2019.jpg"
   },
   {
     "id": "andhadhun-2018",
@@ -1521,7 +1539,8 @@
       "in": [
         "Unknown"
       ]
-    }
+    },
+    "coverImage": "assets/movies/andhadhun-2018.jpg"
   },
   {
     "id": "padmaavat-2018",
@@ -1584,6 +1603,7 @@
       "in": [
         "Unknown"
       ]
-    }
+    },
+    "coverImage": "assets/movies/uri-2019.jpg"
   }
 ]
