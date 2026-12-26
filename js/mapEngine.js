@@ -133,7 +133,7 @@ export async function initMapEngine(app) {
       const city = cityById.get(target.id);
       const st = city ? stateById.get(city.stateId) : null;
       tooltipEl.textContent = city
-        ? `${city.name}${st ? `, ${st.shortName || st.name}` : ''} (Tier ${city.tier})`
+        ? `${city.name}${st ? `, ${st.shortName || st.name}` : ''} (${city.category ? 'SITES' : `Tier ${city.tier}`})`
         : target.id;
       tooltipEl.hidden = false;
     }
@@ -222,12 +222,13 @@ export async function initMapEngine(app) {
   const pinRadiusByTier = { 1: 6.2, 2: 4.8, 3: 3.8 };
   const fontSizeByTier = { 1: 13.2, 2: 11.8, 3: 10.6 };
   const STATE_LABEL_BASE_PX = 13.5;
+  const mobileFontBoost = window.matchMedia('(max-width: 768px)').matches ? 1.95 : 1;
 
   const cityGroups = citiesGroup
     .selectAll('g.city-group')
     .data(places.cities)
     .join('g')
-    .attr('class', (d) => `city-group tier-${d.tier}`)
+    .attr('class', (d) => d.category ? `city-group cat-${d.category}` : `city-group tier-${d.tier}`)
     .attr('data-city-id', (d) => d.id)
     .attr('data-state-id', (d) => d.stateId)
     .attr('transform', (d) => {
@@ -262,13 +263,13 @@ export async function initMapEngine(app) {
   let currentTransform = d3.zoomIdentity;
 
   function applyZoomScale(k) {
-    const labelScale = 1 / Math.pow(k, 0.72);
+    const labelScale = (1 / Math.pow(k, 0.72)) * mobileFontBoost;
     const pinScale = 1 / Math.pow(k, 0.75);
     stateLabels.style('font-size', `${(STATE_LABEL_BASE_PX * labelScale).toFixed(2)}px`);
     cityGroups.selectAll('.city-dot').attr('r', (d) => (pinRadiusByTier[d.tier] || 3.8) * pinScale);
     cityGroups
       .selectAll('.city-label')
-      .style('font-size', (d) => `${((fontSizeByTier[d.tier] || 9.6) * labelScale).toFixed(2)}px`)
+      .style('font-size', (d) => `${((fontSizeByTier[d.tier] || 10.4) * labelScale).toFixed(2)}px`)
       .attr('x', (d) => ((pinRadiusByTier[d.tier] || 3.8) + 4) * pinScale);
   }
 
@@ -288,6 +289,7 @@ export async function initMapEngine(app) {
     });
 
   svg.call(zoom);
+  applyZoomScale(1);
 
   function zoomToCoords(lon, lat, scale = 4) {
     const [px, py] = projection([lon, lat]);

@@ -229,7 +229,8 @@ export async function initLandmarksLayer(app) {
 
     const k = ctx.getTransform().k || 1;
     const invScale = 1 / Math.pow(k, 0.75);
-    const labelScale = 1 / Math.pow(k, 0.72);
+    const mobileFontBoost = window.matchMedia('(max-width: 768px)').matches ? 1.85 : 1;
+    const labelScale = (1 / Math.pow(k, 0.72)) * mobileFontBoost;
     const cityLabelsOn = Boolean(app.getState().layers.cityLabels);
     const clusters = buildClusters(activeItems, k);
 
@@ -483,7 +484,8 @@ export async function initLandmarksLayer(app) {
 
     const k = ctx.getTransform().k || 1;
     const invScale = 1 / Math.pow(k, 0.75);
-    const labelScale = 1 / Math.pow(k, 0.72);
+    const mobileFontBoost = window.matchMedia('(max-width: 768px)').matches ? 1.85 : 1;
+    const labelScale = (1 / Math.pow(k, 0.72)) * mobileFontBoost;
     const size = 6.0 * invScale;
 
     const nodes = tempStateGroup
@@ -534,7 +536,8 @@ export async function initLandmarksLayer(app) {
 
     const k = ctx.getTransform().k || 1;
     const invScale = 1 / Math.pow(k, 0.75);
-    const labelScale = 1 / Math.pow(k, 0.72);
+    const mobileFontBoost = window.matchMedia('(max-width: 768px)').matches ? 1.85 : 1;
+    const labelScale = (1 / Math.pow(k, 0.72)) * mobileFontBoost;
 
     if (previewCityId) {
       const city = cityById.get(previewCityId);
@@ -594,7 +597,8 @@ export async function initLandmarksLayer(app) {
 
     const k = ctx.getTransform().k || 1;
     const invScale = 1 / Math.pow(k, 0.75);
-    const labelScale = 1 / Math.pow(k, 0.72);
+    const mobileFontBoost = window.matchMedia('(max-width: 768px)').matches ? 1.85 : 1;
+    const labelScale = (1 / Math.pow(k, 0.72)) * mobileFontBoost;
     const [px, py] = ctx.projection([activeFocus.lon, activeFocus.lat]);
     const size = 7.4 * invScale;
 

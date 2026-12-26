@@ -1,12 +1,12 @@
-// Enhances the existing "City Pins" section in #layer-panel without modifying locked mapEngine.js:
-// 1. Adds a right-aligned "Labels" column + independent label checkboxes for Tier 1/2/3.
-// 2. Appends Historic+Temple (gray), Regional Hubs (dark gray), and Nature & Scenic (dark green)
-//    directly to the bottom of "City Pins", decoupled from Tier 2/3 toggles.
+// Enhances #layer-panel without bloating mapEngine.js:
+// 1. Adds a right-aligned "Labels" column + independent label checkboxes for Tier 1/2/3 in "City Pins".
+// 2. Creates a dedicated "SITES" section (below City Pins, above Landmarks) with ONE row of
+//    three toggle buttons side-by-side: Historic + Temples, Nature+Scenic, Regional Hubs.
 
 const GROUPS = [
-  { id: 'historic', label: 'Historic+Temple', color: '#64748b' },
+  { id: 'historic', label: 'Historic + Temples', color: '#64748b' },
+  { id: 'nature', label: 'Nature+Scenic', color: '#166534' },
   { id: 'hub', label: 'Regional Hubs', color: '#334155' },
-  { id: 'nature', label: 'Nature & Scenic', color: '#166534' },
 ];
 
 export async function initCityGroupsLayer(app) {
@@ -26,9 +26,7 @@ export async function initCityGroupsLayer(app) {
     }
   }
 
-  // Group pin & label states (start visible only when user checks them so Tier 1/2/3 stay clean by default)
   const groupPins = { historic: false, hub: false, nature: false };
-  const groupLabels = { historic: false, hub: false, nature: false };
   const tierLabels = { 1: true, 2: true, 3: true };
 
   // Find the existing "City Pins" section created by mapEngine.js
@@ -38,7 +36,7 @@ export async function initCityGroupsLayer(app) {
   );
   if (!pinsSection) return;
 
-  // Upgrade section title to a header row with right-aligned "Labels" column
+  // Upgrade City Pins title to a header row with right-aligned "Labels" column
   const oldTitle = pinsSection.querySelector('.layer-section-title');
   if (oldTitle) {
     oldTitle.replaceWith(
@@ -67,39 +65,33 @@ export async function initCityGroupsLayer(app) {
     wrap.append(row, lblCb);
   });
 
-  // Append Historic+Temple, Regional Hubs, and Nature & Scenic rows to bottom of City Pins
+  // New "SITES" section positioned directly below City Pins and above Landmarks
+  const btnRow = app.el('div', { className: 'sites-toggle-row' });
   GROUPS.forEach((g) => {
-    const count = idsByCat[g.id].size;
-    const lblCb = app.el('input', {
-      type: 'checkbox',
-      checked: groupLabels[g.id],
-      disabled: !groupPins[g.id],
-      title: `Show ${g.label} labels`,
-      onChange: (e) => {
-        groupLabels[g.id] = e.target.checked;
+    const btn = app.el('button', {
+      type: 'button',
+      className: 'sites-toggle-btn',
+      title: `${g.label} (${idsByCat[g.id].size})`,
+      style: `--site-color:${g.color};`,
+      onClick: () => {
+        groupPins[g.id] = !groupPins[g.id];
+        btn.classList.toggle('is-active', groupPins[g.id]);
+        btn.setAttribute('aria-pressed', String(groupPins[g.id]));
         applyAll();
+        app.emit('layers:changed', app.getState().layers);
       },
-    });
-    const pinCb = app.el('input', {
-      type: 'checkbox',
-      checked: groupPins[g.id],
-      onChange: (e) => {
-        groupPins[g.id] = e.target.checked;
-        lblCb.disabled = !groupPins[g.id];
-        applyAll();
-      },
-    });
-    pinsSection.append(
-      app.el('div', { className: 'layer-row-split' },
-        app.el('label', { className: 'layer-row' },
-          pinCb,
-          app.el('span', { className: 'pin-swatch', style: `background:${g.color};` }),
-          `${g.label} (${count})`
-        ),
-        lblCb
-      )
-    );
+    }, g.label);
+    btn.setAttribute('aria-pressed', 'false');
+    btnRow.append(btn);
   });
+
+  const sitesSection = app.el(
+    'div',
+    { className: 'layer-section sites-layer-section' },
+    app.el('h3', { className: 'layer-section-title' }, 'SITES'),
+    btnRow
+  );
+  pinsSection.insertAdjacentElement('afterend', sitesSection);
 
   function applyAll() {
     if (app.getState().mode === '1911') return;
@@ -131,7 +123,7 @@ export async function initCityGroupsLayer(app) {
         }
         if (labelEl) {
           if (isPrimary) labelEl.style.display = '';
-          else labelEl.style.display = (layers.cityLabels && groupLabels[cat]) ? '' : 'none';
+          else labelEl.style.display = (layers.cityLabels && groupPins[cat]) ? '' : 'none';
         }
       } else {
         if (labelEl) {

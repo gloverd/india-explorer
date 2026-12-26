@@ -284,7 +284,11 @@ export async function initSidebarInfo(app) {
           )
         );
       }
-      badges.push(el('span', { className: `info-badge tier-badge tier-${item.tier}` }, `Tier ${item.tier}`));
+      badges.push(
+        item.category
+          ? el('span', { className: `info-badge site-badge cat-${item.category}` }, 'SITES')
+          : el('span', { className: `info-badge tier-badge tier-${item.tier}` }, `Tier ${item.tier}`)
+      );
     } else if (regionInfo) {
       const rv = REGION_VIEWS[parentState.region];
       badges.push(
@@ -312,7 +316,8 @@ export async function initSidebarInfo(app) {
           onClick: () => app.emit('map:focusPlace', { type: 'state', id: parentState.id, zoom: true }),
         }, parentState.name),
       ]);
-      infoboxRows.push(['Tier', `Tier ${item.tier}`]);
+      const siteLabel = { historic: 'Historic + Temples', hub: 'Regional Hubs', nature: 'Nature+Scenic' }[item.category];
+      infoboxRows.push(item.category ? ['Category', `SITES · ${siteLabel || item.category}`] : ['Tier', `Tier ${item.tier}`]);
     } else if (!isCity && item.capital) {
       const capCity = cityById.get(item.capital);
       infoboxRows.push([
@@ -355,7 +360,7 @@ export async function initSidebarInfo(app) {
     if (!isCity) {
       const childCities = places.cities
         .filter((c) => c.stateId === item.id)
-        .sort((a, b) => a.tier - b.tier || a.name.localeCompare(b.name));
+        .sort((a, b) => (a.tier ?? 9) - (b.tier ?? 9) || a.name.localeCompare(b.name));
       if (childCities.length > 0) {
         citiesSection = el('section', { className: 'info-section' },
           el('h3', { className: 'info-section-title' }, `Mapped Cities (${childCities.length})`),
@@ -363,7 +368,7 @@ export async function initSidebarInfo(app) {
             ...childCities.map((c) =>
               el('button', {
                 type: 'button',
-                className: `city-chip tier-${c.tier}`,
+                className: c.category ? `city-chip cat-${c.category}` : `city-chip tier-${c.tier}`,
                 onPointerenter: () => app.emit('preview:city', { id: c.id }),
                 onPointerleave: () => app.emit('preview:city', null),
                 onClick: () => {
@@ -565,7 +570,9 @@ export async function initSidebarInfo(app) {
             ),
             el('div', { className: 'info-badges' },
               city
-                ? el('span', { className: `info-badge tier-badge tier-${city.tier}` }, `Tier ${city.tier}`)
+                ? (city.category
+                    ? el('span', { className: `info-badge site-badge cat-${city.category}` }, 'SITES')
+                    : el('span', { className: `info-badge tier-badge tier-${city.tier}` }, `Tier ${city.tier}`))
                 : el('span', { className: 'info-badge unesco-badge' }, 'Landmarks')
             )
           ),

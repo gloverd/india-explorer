@@ -47,7 +47,7 @@ export async function initSearch(app) {
         type: 'city',
         id: c.id,
         title: c.name,
-        sub: `${st?.shortName || st?.name || ''} · Tier ${c.tier}`,
+        sub: `${st?.shortName || st?.name || ''} · ${c.category ? 'SITES' : `Tier ${c.tier}`}`,
         haystack: normalizeText([
           c.name,
           c.transliteration,

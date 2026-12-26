@@ -90,8 +90,8 @@ export async function initNeighborsLayer(app) {
     .join('path')
     .attr('class', 'neighbor-poly')
     .attr('d', path)
-    .attr('fill', '#cbd5e1')
-    .attr('stroke', '#475569')
+    .attr('fill', '#64748b')
+    .attr('stroke', '#334155')
     .attr('stroke-width', 1.1)
     .attr('stroke-linejoin', 'round')
     .attr('pointer-events', 'none');
@@ -137,49 +137,6 @@ export async function initNeighborsLayer(app) {
     const labelScale = 1 / Math.pow(k, 0.72);
     neighborPaths.attr('stroke-width', (1.1 * strokeScale).toFixed(2));
     labelNodes.style('font-size', `${(10.5 * labelScale).toFixed(2)}px`);
-  }
-
-  const layerPanel = document.getElementById('layer-panel');
-  if (layerPanel) {
-    const cbLabels = app.el('input', {
-      type: 'checkbox',
-      checked: showLabels,
-      disabled: !enabled,
-      title: 'Show dim neighbor country names',
-      onChange: (e) => {
-        showLabels = e.target.checked;
-        applyToggle();
-      },
-    });
-
-    const cbEnable = app.el('input', {
-      type: 'checkbox',
-      checked: enabled,
-      onChange: (e) => {
-        enabled = e.target.checked;
-        cbLabels.disabled = !enabled;
-        applyToggle();
-      },
-    });
-
-    const section = app.el(
-      'div',
-      { className: 'layer-section' },
-      app.el('div', { className: 'layer-header-row' },
-        app.el('h3', { className: 'layer-section-title' }, 'Neighbors'),
-        app.el('span', { className: 'layer-col-label' }, 'Labels')
-      ),
-      app.el('div', { className: 'layer-row-split' },
-        app.el('label', { className: 'layer-row' },
-          cbEnable,
-          app.el('span', { className: 'pin-swatch', style: 'background:#94a3b8; border-radius:2px;' }),
-          'Bordering Countries'
-        ),
-        cbLabels
-      )
-    );
-
-    layerPanel.append(section);
   }
 
   applyToggle();

@@ -11,6 +11,7 @@ import { initSidebarMovies } from './sidebarMovies.js';
 import { initMoviesMapLayer } from './moviesMapLayer.js';
 import { initClusterTab } from './clusterTab.js';
 import { initNeighborsLayer } from './neighborsLayer.js';
+import { initInterestingLayer } from './interestingLayer.js';
 
 const DEFAULT_LAYERS = {
   regions: {
@@ -348,6 +349,7 @@ async function bootstrap() {
     await initMoviesMapLayer(app);
     await initClusterTab(app);
     await initNeighborsLayer(app);
+    await initInterestingLayer(app);
   } catch (err) {
     console.error('India Explorer initialization failed:', err);
     const canvas = document.getElementById('map-canvas');

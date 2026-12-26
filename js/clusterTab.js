@@ -106,7 +106,9 @@ export async function initClusterTab(app) {
             el('h2', { className: 'info-title' }, heading),
             city
               ? el('div', { className: 'info-badges' },
-                  el('span', { className: `info-badge tier-badge tier-${city.tier}` }, `Tier ${city.tier}`)
+                  city.category
+                    ? el('span', { className: `info-badge site-badge cat-${city.category}` }, 'SITES')
+                    : el('span', { className: `info-badge tier-badge tier-${city.tier}` }, `Tier ${city.tier}`)
                 )
               : null
           ),
