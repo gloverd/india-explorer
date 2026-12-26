@@ -96,9 +96,10 @@ export async function initInterestingLayer(app) {
               })
             )
           : null,
-        site.description
+        site.description || site.excerpt
           ? el('section', { className: 'info-section' },
-              el('p', { className: 'info-para' }, site.description)
+              site.description ? el('p', { className: 'info-para', style: 'font-weight:500;' }, site.description) : null,
+              site.excerpt ? el('p', { className: 'info-para' }, site.excerpt) : null
             )
           : null,
         el('div', { className: 'info-links-row', style: 'display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;' },
