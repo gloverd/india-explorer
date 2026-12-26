@@ -19,6 +19,9 @@ export async function initInterestingLayer(app) {
   }
   if (!Array.isArray(items) || !items.length) return;
 
+  const places = await app.loadJSON('data/places.json').catch(() => ({ cities: [] }));
+  const cityById = new Map((places.cities || []).map((c) => [c.id, c]));
+
   const layerGroup = ctx.getOverlayGroup('interesting');
   const tooltipEl = document.getElementById('map-tooltip');
   const layerPanel = document.getElementById('layer-panel');
@@ -84,7 +87,7 @@ export async function initInterestingLayer(app) {
           )
         ),
         site.image
-          ? el('div', { className: 'cover-banner' },
+          ? el('div', { className: 'place-cover-wrap' },
               el('img', {
                 src: site.image,
                 alt: site.name,
@@ -226,10 +229,12 @@ export async function initInterestingLayer(app) {
         const shouldShow = showLabels && k >= SHOW_LABEL_ZOOM;
         const lbl = g
           .append('text')
-          .attr('class', 'unesco-label')
+          .attr('class', 'unesco-label interesting-label')
           .attr('y', r + 9.5 * labelScale)
           .style('font-size', `${(9.2 * labelScale).toFixed(2)}px`)
           .style('display', shouldShow ? null : 'none')
+          .style('pointer-events', 'auto')
+          .style('cursor', 'pointer')
           .text(site.name);
 
         g.on('pointerenter', () => {
@@ -300,6 +305,85 @@ export async function initInterestingLayer(app) {
     layerPanel.append(section);
   }
 
+  function appendOverviewCards(sel) {
+    if (app.getState().mode === '1911' || !sel) return;
+    const panel = document.getElementById('sidebar-info');
+    if (!panel) return;
+    const article = panel.querySelector('.info-article');
+    if (!article) return;
+
+    // Remove any previously injected section before re-appending
+    article.querySelector('.interesting-overview-section')?.remove();
+
+    let matched = [];
+    if (sel.type === 'state') {
+      matched = items.filter((s) => s.stateId === sel.id);
+    } else if (sel.type === 'city') {
+      const city = cityById.get(sel.id);
+      if (!city) return;
+      const cname = city.name.toLowerCase();
+      matched = items.filter((s) => {
+        if (s.city && s.city.toLowerCase() === cname) return true;
+        if (s.stateId === city.stateId && typeof s.lat === 'number' && typeof s.lon === 'number') {
+          return Math.hypot(s.lat - city.lat, s.lon - city.lon) <= 0.3;
+        }
+        return false;
+      });
+    }
+    if (!matched.length) return;
+
+    const el = app.el;
+    const cards = matched.map((site) =>
+      el('div', { className: 'landmark-card', style: 'cursor:pointer;' },
+        el('div', {
+          onClick: () => {
+            openDetail(site);
+            app.emit('map:zoomToCoords', { lon: site.lon, lat: site.lat, scale: Math.max(ctx.getTransform().k || 1, 6.0) });
+          },
+        },
+          site.image
+            ? el('div', { className: 'landmark-img-wrap' },
+                el('img', {
+                  src: site.image,
+                  alt: site.name,
+                  loading: 'lazy',
+                  onError: (e) => { e.currentTarget.parentElement.style.display = 'none'; },
+                })
+              )
+            : null,
+          el('div', { className: 'landmark-body' },
+            el('div', { className: 'landmark-name' }, site.name),
+            site.city && sel.type === 'state'
+              ? el('div', { className: 'landmark-meta' }, site.city)
+              : null,
+            site.description
+              ? el('p', { className: 'landmark-desc', style: 'font-size:0.74rem;margin:4px 0 0;color:var(--text-muted);' }, site.description)
+              : null
+          )
+        ),
+        site.url
+          ? el('div', { style: 'padding:0 8px 8px;' },
+              el('a', {
+                href: site.url,
+                target: '_blank',
+                rel: 'noopener noreferrer',
+                className: 'inline-link-btn',
+                style: 'font-size:0.74rem;text-decoration:none;color:#c2410c;font-weight:600;',
+                onClick: (e) => e.stopPropagation(),
+              }, 'Atlas Obscura ↗')
+            )
+          : null
+      )
+    );
+
+    const section = el('section', { className: 'info-section interesting-overview-section' },
+      el('h3', { className: 'info-section-title' }, `Interesting · Atlas Obscura (${matched.length})`),
+      el('div', { className: 'landmarks-grid' }, ...cards)
+    );
+    article.append(section);
+  }
+
   app.on('map:zoomChanged', renderThrottled);
   app.on('mode:changed', render);
+  app.on('place:selected', (sel) => setTimeout(() => appendOverviewCards(sel), 0));
 }
