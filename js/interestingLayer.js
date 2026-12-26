@@ -144,7 +144,7 @@ export async function initInterestingLayer(app) {
         },
       },
         site.image
-          ? el('div', { className: 'landmark-img-wrap' },
+          ? el('div', { className: 'landmark-thumb' },
               el('img', {
                 src: site.image,
                 alt: site.name,
@@ -343,7 +343,7 @@ export async function initInterestingLayer(app) {
           },
         },
           site.image
-            ? el('div', { className: 'landmark-img-wrap' },
+            ? el('div', { className: 'landmark-thumb' },
                 el('img', {
                   src: site.image,
                   alt: site.name,
@@ -358,7 +358,10 @@ export async function initInterestingLayer(app) {
               ? el('div', { className: 'landmark-meta' }, site.city)
               : null,
             site.description
-              ? el('p', { className: 'landmark-desc', style: 'font-size:0.74rem;margin:4px 0 0;color:var(--text-muted);' }, site.description)
+              ? el('p', {
+                  className: 'landmark-desc',
+                  style: 'font-size:0.74rem;margin:4px 0 0;color:var(--text-muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;',
+                }, site.description)
               : null
           )
         ),
